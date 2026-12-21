@@ -1,24 +1,24 @@
 ---
 type: weekly-plan
 week: 11
-theme: "Vector spaces, span, linear independence, and basis."
-courses: "18.06"
+theme: "Double and triple integrals, coordinate changes, and applications."
+courses: "18.02"
 status: planned
 hours_target: 25
 ---
 
-# Week 11 — Linear algebra
+# Week 11 — Multivariable calculus preparation
 
-**Courses:** [[02 - Courses/16]]
+**Courses:** [[02 - Courses/18.02 - Multivariable Calculus]]
 
 ## Focus
-Vector spaces, span, linear independence, and basis.
+Double and triple integrals, coordinate changes, and applications.
 
 ## Weekly outcomes
 - [ ] Complete assigned lectures and readings.
 - [ ] Solve problems independently before consulting solutions.
-- [ ] Write at least one proof, derivation, or technical explanation from memory.
-- [ ] Implement or verify a computational example where relevant.
+- [ ] Write explanations, derivations, or proofs from memory.
+- [ ] Complete the week's mathematical deliverable.
 - [ ] Update course notes and mistake log.
 - [ ] Complete retrieval practice and weekly review.
 
@@ -29,7 +29,7 @@ Vector spaces, span, linear independence, and basis.
 | Tuesday | Problem solving | 0 | |
 | Wednesday | Lecture and examples | 0 | |
 | Thursday | Problem set / proofs | 0 | |
-| Friday | Implementation / writing | 0 | |
+| Friday | Derivations / applications | 0 | |
 | Saturday | Assessment and review | 0 | |
 | **Total** | | **0 / 25** | |
 
