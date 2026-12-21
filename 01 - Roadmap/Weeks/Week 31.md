@@ -1,18 +1,19 @@
 ---
 type: weekly-plan
 week: 31
-theme: "Computation structures bridge"
+theme: "Computation structures"
 courses: "6.1910"
 status: planned
 hours_target: 42
 ---
 
-# Week 31 — Computation structures bridge
+# Week 31 — Computation structures
 
 **Courses:** 6.1910
 
 ## Focus
-Digital logic, state machines, processors, memory hierarchy
+Digital logic, state machines, processor datapaths, memory and computer organization.
+
 
 ## Weekly outcomes
 - [ ] Complete assigned lectures/readings.
@@ -35,7 +36,7 @@ Digital logic, state machines, processors, memory hierarchy
 | **Total** | | **0** | |
 
 ## Deliverables
-- [ ] Problem-set submission
+- [ ] Course deliverable submitted
 - [ ] Notes updated
 - [ ] Assessment or project milestone
 
