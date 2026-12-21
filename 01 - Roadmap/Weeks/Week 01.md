@@ -1,32 +1,28 @@
 ---
 type: weekly-plan
 week: 1
-theme: "Python environment, expressions, variables, types, and functions; algebra and functions diagnostic."
-courses: "6.100A, 18.01"
+theme: "Python environment, expressions, variables, types, and functions; calculus readiness diagnostic."
+courses: "6.100A + 18.01"
 status: planned
 hours_target: 25
 ---
 
-# Week 01 — Programming foundations and calculus preparation
+# Week 01 — Programming foundations and calculus refresher
 
 **Courses:** [[02 - Courses/6.100A - Introduction to Computer Science and Programming]], [[02 - Courses/18.01 - Single Variable Calculus]]
 
 ## Focus
-
-Python environment, expressions, variables, types, and functions; algebra and functions diagnostic.
+Python environment, expressions, variables, types, and functions; calculus readiness diagnostic.
 
 ## Weekly outcomes
-
 - [ ] Complete assigned lectures and readings.
 - [ ] Solve problems independently before consulting solutions.
-- [ ] Write at least one proof, derivation, or technical explanation from memory.
-- [ ] Implement or verify a computational example where relevant.
+- [ ] Write explanations or derivations from memory.
+- [ ] Complete the week's programming or mathematical deliverable.
 - [ ] Update course notes and mistake log.
 - [ ] Complete retrieval practice and weekly review.
-- [ ] Complete the weekly problem set or written deliverable.
 
 ## Study log
-
 | Day | Focus | Hours | Notes |
 |---|---|---:|---|
 | Monday | Lecture and reading | 0 | |
@@ -38,13 +34,11 @@ Python environment, expressions, variables, types, and functions; algebra and fu
 | **Total** | | **0 / 25** | |
 
 ## Deliverables
-
 - [ ] Weekly problem-set work
 - [ ] Notes and mistake log updated
 - [ ] Assessment or project milestone
 
 ## Weekly review
-
 - What can I now do without notes?
 - Which concept or proof remains difficult?
 - What mistake repeated?
