@@ -1,18 +1,18 @@
 ---
 type: weekly-plan
 week: 52
-theme: "Differentiation, mean value theorem, and applications."
-courses: "18.100P"
+theme: "Shortest paths, spanning trees, and greedy algorithms."
+courses: "6.1210"
 status: planned
 hours_target: 25
 ---
 
-# Week 52 — Real Analysis — CI-M Option B
+# Week 52 — Introduction to Algorithms
 
-**Courses:** [[02 - Courses/56]]
+**Courses:** [[02 - Courses/6.1210 - Introduction to Algorithms]]
 
 ## Focus
-Differentiation, mean value theorem, and applications.
+Shortest paths, spanning trees, and greedy algorithms.
 
 ## Weekly outcomes
 - [ ] Complete assigned lectures and readings.
