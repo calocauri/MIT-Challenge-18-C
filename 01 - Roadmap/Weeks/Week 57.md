@@ -1,18 +1,18 @@
 ---
 type: weekly-plan
 week: 57
-theme: "Algorithm design methodology and proof of correctness."
-courses: "18.410J"
+theme: "Continuity, compactness basics, and uniform continuity."
+courses: "18.100P"
 status: planned
 hours_target: 25
 ---
 
-# Week 57 — Design and Analysis of Algorithms
+# Week 57 — Real Analysis — CI-M Option B
 
-**Courses:** [[02 - Courses/64]]
+**Courses:** [[02 - Courses/18.100P - Real Analysis]]
 
 ## Focus
-Algorithm design methodology and proof of correctness.
+Continuity, compactness basics, and uniform continuity.
 
 ## Weekly outcomes
 - [ ] Complete assigned lectures and readings.
