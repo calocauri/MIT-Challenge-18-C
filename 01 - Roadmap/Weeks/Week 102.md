@@ -38,6 +38,12 @@ Convergence analysis, computational experiments, and assessment.
 - [ ] Proof / implementation / written milestone
 - [ ] Notes and mistake log updated
 
+
+## Capstone milestone
+
+- [ ] Capstone milestone: reproduce numerical experiments and submit error/convergence analysis.
+- [ ] Update [[05 - Projects/06 - Capstone_ Computational Mathematics Laboratory]].
+
 ## Weekly review
 - What can I now do without notes?
 - Which concept or proof remains difficult?
