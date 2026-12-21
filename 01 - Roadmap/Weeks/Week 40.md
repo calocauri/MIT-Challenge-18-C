@@ -1,18 +1,19 @@
 ---
 type: weekly-plan
 week: 40
-theme: "ML/algebra checkpoint"
-courses: "6.3900, 18.701"
+theme: "Discrete mathematics seminar: communication"
+courses: "18.204"
 status: planned
 hours_target: 42
 ---
 
-# Week 40 — ML/algebra checkpoint
+# Week 40 — Discrete mathematics seminar: communication
 
 **Courses:** 6.3900, 18.701
 
 ## Focus
-ML implementation and algebra exam
+Present the work, respond to critique, revise the report and complete the seminar assessment.
+
 
 ## Weekly outcomes
 - [ ] Complete assigned lectures/readings.
@@ -35,9 +36,10 @@ ML implementation and algebra exam
 | **Total** | | **0** | |
 
 ## Deliverables
-- [ ] Problem-set submission
-- [ ] Notes updated
-- [ ] Assessment or project milestone
+- [ ] Research/writing milestone for 18.204
+- [ ] Mathematical sources and proof notes updated
+- [ ] Presentation, critique, or revision milestone
+
 
 ## Weekly review
 - What did I learn?
