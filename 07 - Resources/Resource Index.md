@@ -5,14 +5,13 @@ type: resource-index
 # Resource Index
 
 ## Primary sources
-
 - [MIT OpenCourseWare](https://ocw.mit.edu/)
 - [MIT Course 18-C degree chart](https://catalog.mit.edu/degree-charts/mathematics-computer-science-course-18-c/)
 - [MIT Course 18 catalog](https://catalog.mit.edu/subjects/18/)
 - [MIT Course 6 catalog](https://catalog.mit.edu/subjects/6/)
+- [MIT Course 24 catalog](https://catalog.mit.edu/subjects/24/)
 
 ## OCW course starting points
-
 - [18.01SC Single Variable Calculus](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/)
 - [18.02SC Multivariable Calculus](https://ocw.mit.edu/courses/18-02sc-multivariable-calculus-fall-2010/)
 - [18.03 Differential Equations](https://ocw.mit.edu/courses/18-03-differential-equations-spring-2010/)
@@ -24,8 +23,16 @@ type: resource-index
 - [6.031 Software Construction](https://ocw.mit.edu/courses/6-031-software-construction-spring-2016/)
 - [18.404J Theory of Computation](https://ocw.mit.edu/courses/18-404j-theory-of-computation-fall-2020/)
 
-## Resource-record template
+## Logic I: current catalog and historical OCW edition
+- [Current MIT catalog: 24.141 Logic I](https://catalog.mit.edu/subjects/24/)
+- [MIT OCW: 24.241 Logic I, Fall 2009](https://ocw.mit.edu/courses/24-241-logic-i-fall-2009/)
+- [OCW syllabus](https://ocw.mit.edu/courses/24-241-logic-i-fall-2009/pages/syllabus/)
+- [OCW calendar](https://ocw.mit.edu/courses/24-241-logic-i-fall-2009/pages/calendar/)
+- [OCW lecture notes](https://ocw.mit.edu/courses/24-241-logic-i-fall-2009/pages/lecture-notes/)
+- [OCW assignments and solutions](https://ocw.mit.edu/courses/24-241-logic-i-fall-2009/pages/assignments/)
+- [OCW exams](https://ocw.mit.edu/courses/24-241-logic-i-fall-2009/resources/exams/)
 
+## Resource-record template
 For each course edition, record:
 - Current catalog subject:
 - OCW subject / term:
