@@ -1,24 +1,24 @@
 ---
 type: weekly-plan
 week: 50
-theme: "Series, convergence tests, and proof techniques."
-courses: "18.100P"
+theme: "Graph traversal, connectivity, and topological ordering."
+courses: "6.1210"
 status: planned
 hours_target: 25
 ---
 
-# Week 50 — Real Analysis — CI-M Option B
+# Week 50 — Introduction to Algorithms
 
-**Courses:** [[02 - Courses/56]]
+**Courses:** [[02 - Courses/6.1210 - Introduction to Algorithms]]
 
 ## Focus
-Series, convergence tests, and proof techniques.
+Graph traversal, connectivity, and topological ordering.
 
 ## Weekly outcomes
 - [ ] Complete assigned lectures and readings.
-- [ ] Solve problems independently before consulting solutions.
-- [ ] Write rigorous proofs or algorithm analyses from memory.
-- [ ] Complete the week's written or computational deliverable.
+- [ ] Solve exercises independently before consulting solutions.
+- [ ] Write correctness proofs or technical explanations from memory.
+- [ ] Implement and test the week's algorithms or programming techniques.
 - [ ] Update course notes and mistake log.
 - [ ] Complete retrieval practice and weekly review.
 
@@ -29,18 +29,18 @@ Series, convergence tests, and proof techniques.
 | Tuesday | Problem solving | 0 | |
 | Wednesday | Lecture and examples | 0 | |
 | Thursday | Problem set / proofs | 0 | |
-| Friday | Writing / implementation | 0 | |
+| Friday | Implementation / testing | 0 | |
 | Saturday | Assessment and review | 0 | |
 | **Total** | | **0 / 25** | |
 
 ## Deliverables
 - [ ] Weekly problem-set work
-- [ ] Proof / analysis / written communication deliverable
+- [ ] Proof / implementation / tests
 - [ ] Notes and mistake log updated
 
 ## Weekly review
 - What can I now do without notes?
-- Which concept or proof remains difficult?
+- Which concept or implementation remains difficult?
 - What mistake repeated?
 - Should I advance, remediate, or extend?
 - Actual hours:
