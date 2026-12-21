@@ -15,30 +15,25 @@ Primary sources:
 - [MIT Course 6 subjects](https://catalog.mit.edu/subjects/6/)
 - [MIT OpenCourseWare](https://ocw.mit.edu/)
 
-## Structure: 14 departmental subjects
+## Departmental structure and subject-counting note
 
-The current chart specifies six required subjects, one selection from each of three groups, and five restricted electives: four additional Course 18 subjects and one additional Course 6 subject. The program must include at least five Course 18 subjects with first decimal digit one or higher, and subjects must have essentially different content.
+The current chart specifies: (1) foundational subjects 18.03 and one linear algebra choice; (2) one discrete mathematics choice; (3) five computation-and-algorithms subjects (6.100A, 6.1010, 6.1210, 18.400[J]/18.404, and 18.410[J]); (4) one additional computer-science choice; (5) four additional Course 18 restricted electives; and (6) one additional Course 6 subject of at least 12 units. This is a category structure, not a simple count of 14 full subjects: 6.100A is a 6-unit half-subject. The degree chart lists 162–168 units in the major. The program must include at least five Course 18 subjects with first decimal digit one or higher, and subjects must have essentially different content.
 
-### A. Six required subjects
+### A. Foundational and computation-and-algorithms requirements
 
-| Requirement | Selected subject | Vault status |
+| Category | Selected subject | Vault status |
 |---|---|---|
 | Differential equations | 18.03 — Differential Equations | Planned |
 | Linear algebra | 18.06 — Linear Algebra | Planned |
-| Introductory programming | 6.100A — Introduction to Computer Science and Programming | Planned |
-| Programming fundamentals | 6.1010 — Fundamentals of Programming | Planned |
-| Introductory algorithms | 6.1210 — Introduction to Algorithms | Planned |
+| Discrete mathematics (one selection) | 18.062J — Mathematics for Computer Science | Planned; verify current joint number/edition |
+| Programming | 6.100A — Introduction to Computer Science Programming in Python (6 units) | Planned |
+| Programming | 6.1010 — Fundamentals of Programming | Planned |
+| Algorithms | 6.1210 — Introduction to Algorithms | Planned |
+| Computability and complexity | 18.400J — Computability and Complexity Theory | Planned; verify current joint number/edition |
 | Design and analysis of algorithms | 18.410J — Design and Analysis of Algorithms | Planned |
+| One additional CS area (selection) | 6.1020 — Software Construction | Planned |
 
-### B. One subject from each group
-
-| Group | Selected subject | Vault status |
-|---|---|---|
-| Discrete mathematics | 18.062J — Mathematics for Computer Science | Planned; verify edition and current cross-listing |
-| Computability / complexity | 18.400J — Computability and Complexity Theory | Planned; verify current edition |
-| Additional computer science area | 6.1020 — Software Construction | Planned |
-
-### C. Four additional Course 18 subjects
+### B. Four additional Course 18 subjects
 
 | Selected subject | Role |
 |---|---|
@@ -49,7 +44,7 @@ The current chart specifies six required subjects, one selection from each of th
 
 These are intended to be four distinct Course 18 subjects. 18.100P carries 15 units in the catalog; the degree chart lists it as an eligible CI-M subject. Confirm the applicable unit treatment and enrollment rules against the current chart before treating this as formal credit equivalence.
 
-### D. One additional Course 6 subject
+### C. One additional Course 6 subject
 
 - **6.1910 — Computation Structures** is selected as the additional Course 6 subject (subject to confirming its current catalog unit value is at least 12).
 - 6.1800 and 6.3900 remain optional enrichment subjects in this vault; they are not counted in the 14-subject baseline.
@@ -62,9 +57,9 @@ The 18-C major requires two CI-M subjects. This plan selects the chart's Option 
 
 The CI-M requirement is distinct from the general MIT GIR communication requirements. This self-study plan can reproduce writing, presentation, and feedback activities, but cannot award MIT CI-M credit.
 
-## Additional Course 18 subject count
+## Course 18 subject-number rule
 
-The four Course 18 restricted electives above are all numbered 18.1xx or higher, satisfying the chart's minimum of five advanced Course 18 subjects when combined with the advanced core subjects (18.400J and 18.410J). The exact counting and non-overlap rules should be rechecked if any selected subject changes.
+The overall program must include at least five Course 18 subjects with a first decimal digit of 1 or higher, and the subjects must have essentially different content. The selected set includes 18.062J, 18.400J, 18.410J and the four additional Course 18 electives; this exceeds the minimum, subject to the chart's distinct-content rule.
 
 ## Enrichment and preparation — not counted among the 14
 
