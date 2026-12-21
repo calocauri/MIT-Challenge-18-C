@@ -12,6 +12,8 @@ hours_target: 25
 **Courses:** [[02 - Courses/78]]
 
 ## Focus
+[[01 - Roadmap/6.1910 Prerequisite Bridge]] — reserve 7–10 hours this week for Physics II and C/assembly preparation before 6.1910.
+
 Integrated software project, code review, and release.
 
 ## Weekly outcomes
@@ -19,6 +21,7 @@ Integrated software project, code review, and release.
 - [ ] Solve problems independently before consulting solutions.
 - [ ] Write rigorous proofs or technical design explanations.
 - [ ] Complete the week's programming deliverable and tests.
+- [ ] Complete Physics II problem solving and C/assembly practice for 6.1910.
 - [ ] Update course notes and mistake log.
 - [ ] Complete retrieval practice and weekly review.
 
