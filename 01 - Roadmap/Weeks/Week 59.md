@@ -1,23 +1,23 @@
 ---
 type: weekly-plan
 week: 59
-theme: "Minimum spanning trees, flows, and cuts."
-courses: "18.410J"
+theme: "Riemann integration and the fundamental theorem."
+courses: "18.100P"
 status: planned
 hours_target: 25
 ---
 
-# Week 59 — Design and Analysis of Algorithms
+# Week 59 — Real Analysis — CI-M Option B
 
-**Courses:** [[02 - Courses/64]]
+**Courses:** [[02 - Courses/18.100P - Real Analysis]]
 
 ## Focus
-Minimum spanning trees, flows, and cuts.
+Riemann integration and the fundamental theorem.
 
 ## Weekly outcomes
 - [ ] Complete assigned lectures and readings.
 - [ ] Solve problems independently before consulting solutions.
-- [ ] Write rigorous proofs or reductions from memory.
+- [ ] Write rigorous proofs or algorithm analyses from memory.
 - [ ] Complete the week's written or computational deliverable.
 - [ ] Update course notes and mistake log.
 - [ ] Complete retrieval practice and weekly review.
@@ -35,7 +35,7 @@ Minimum spanning trees, flows, and cuts.
 
 ## Deliverables
 - [ ] Weekly problem-set work
-- [ ] Proof / reduction / analysis deliverable
+- [ ] Proof / analysis / written communication deliverable
 - [ ] Notes and mistake log updated
 
 ## Weekly review
