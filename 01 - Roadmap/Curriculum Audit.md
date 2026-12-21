@@ -1,53 +1,97 @@
 ---
 type: reference
-status: verify-before-start
+status: audited-against-2026-2027-catalog
+audit_date: 2026-12-20
 ---
 
-# Curriculum Audit & Important Caveats
+# Course 18-C Departmental Curriculum Audit
 
-This page exists to prevent the self-study roadmap from being mistaken for an official MIT degree plan.
+This audit aligns the **departmental major component** of this independent self-study program with the MIT Course 18-C chart applicable to students entering from Fall 2026 onward. It does not reproduce the full MIT bachelor's degree, award MIT credit, or certify equivalence.
 
-## Verify against primary sources
-
+Primary sources:
 - [MIT Course 18-C degree chart](https://catalog.mit.edu/degree-charts/mathematics-computer-science-course-18-c/)
-- [MIT Course 18 subject listings](https://catalog.mit.edu/subjects/18/)
-- [MIT Course 6 subject listings](https://catalog.mit.edu/subjects/6/)
-- [MIT Course 24 subject listings](https://catalog.mit.edu/subjects/24/)
+- [MIT Department of Mathematics: Course 18-C](https://math.mit.edu/academics/undergrad/major/course18c)
+- [MIT Course 18 subjects](https://catalog.mit.edu/subjects/18/)
+- [MIT Course 6 subjects](https://catalog.mit.edu/subjects/6/)
 - [MIT OpenCourseWare](https://ocw.mit.edu/)
 
-## Logic I: current catalog vs. OCW archive
+## Structure: 14 departmental subjects
 
-The current MIT catalog lists **24.141 Logic I**. The available OCW course used in this vault is the historical **24.241 Logic I, Fall 2009**. The numbering difference must remain visible in notes and references: use 24.141 when referring to the current catalog subject and 24.241 when citing the actual OCW course package.
+The current chart specifies six required subjects, one selection from each of three groups, and five restricted electives: four additional Course 18 subjects and one additional Course 6 subject. The program must include at least five Course 18 subjects with first decimal digit one or higher, and subjects must have essentially different content.
 
-Logic I is an enrichment course in this independent plan. It is not a Course 18 requirement and does not automatically count toward the 18-C degree chart. It replaces the previously proposed self-designed 18.204 seminar enrichment in this roadmap; it does not replace any core mathematics or computer-science course.
+### A. Six required subjects
 
-- [Current MIT catalog: 24.141 Logic I](https://catalog.mit.edu/subjects/24/)
-- [OCW: 24.241 Logic I, Fall 2009](https://ocw.mit.edu/courses/24-241-logic-i-fall-2009/)
+| Requirement | Selected subject | Vault status |
+|---|---|---|
+| Differential equations | 18.03 — Differential Equations | Planned |
+| Linear algebra | 18.06 — Linear Algebra | Planned |
+| Introductory programming | 6.100A — Introduction to Computer Science and Programming | Planned |
+| Programming fundamentals | 6.1010 — Fundamentals of Programming | Planned |
+| Introductory algorithms | 6.1210 — Introduction to Algorithms | Planned |
+| Design and analysis of algorithms | 18.410J — Design and Analysis of Algorithms | Planned |
 
-## Other items requiring verification
+### B. One subject from each group
 
-- Current course numbers and titles may differ from older OCW editions.
-- Joint subjects (J-subjects) may have cross-listed numbers and different editions.
-- Course prerequisites may have changed.
-- The exact number and category of restricted electives must be taken from the current degree chart.
-- A seminar may not have a complete public OCW package or a conventional exam.
-- Some advanced subjects may not be offered every term.
-- A course listed here as enrichment does not automatically count toward a formal degree requirement.
+| Group | Selected subject | Vault status |
+|---|---|---|
+| Discrete mathematics | 18.062J — Mathematics for Computer Science | Planned; verify edition and current cross-listing |
+| Computability / complexity | 18.400J — Computability and Complexity Theory | Planned; verify current edition |
+| Additional computer science area | 6.1020 — Software Construction | Planned |
 
-## Course mapping rule
+### C. Four additional Course 18 subjects
 
-When an OCW edition uses an older number, record both:
-- the current catalog subject you intend to approximate;
-- the OCW edition actually used.
+| Selected subject | Role |
+|---|---|
+| 18.100P — Real Analysis | Restricted elective; also CI-M Option B |
+| 18.701 — Algebra I | Restricted elective; 18.06 remains the selected linear algebra subject |
+| 18.330 — Introduction to Numerical Analysis | Proposed restricted elective; add full course materials and assessments |
+| 18.204 — Undergraduate Seminar in Discrete Mathematics | Restricted elective; CI-M Option A; self-designed seminar format if complete OCW materials are unavailable |
 
-Do not silently treat two subjects as equivalent. Add a note describing differences in syllabus, prerequisites, and assessment.
+These are intended to be four distinct Course 18 subjects. 18.100P carries 15 units in the catalog; the degree chart lists it as an eligible CI-M subject. Confirm the applicable unit treatment and enrollment rules against the current chart before treating this as formal credit equivalence.
 
-## Suggested audit workflow
+### D. One additional Course 6 subject
 
-- [ ] Open the current 18-C degree chart.
-- [ ] Record each required subject category.
-- [ ] Confirm the current course number and title.
-- [ ] Confirm prerequisites.
-- [ ] Confirm which OCW edition best matches the subject.
-- [ ] Mark any unavailable material as `self-designed`.
-- [ ] Revisit this audit before claiming the plan is degree-chart complete.
+- **6.1910 — Computation Structures** is selected as the additional Course 6 subject (subject to confirming its current catalog unit value is at least 12).
+- 6.1800 and 6.3900 remain optional enrichment subjects in this vault; they are not counted in the 14-subject baseline.
+
+## CI-M communication requirement
+
+The 18-C major requires two CI-M subjects. This plan selects the chart's Option B combination:
+- **18.204** — Option A (Undergraduate Seminar in Discrete Mathematics).
+- **18.100P** — Option B (Real Analysis).
+
+The CI-M requirement is distinct from the general MIT GIR communication requirements. This self-study plan can reproduce writing, presentation, and feedback activities, but cannot award MIT CI-M credit.
+
+## Additional Course 18 subject count
+
+The four Course 18 restricted electives above are all numbered 18.1xx or higher, satisfying the chart's minimum of five advanced Course 18 subjects when combined with the advanced core subjects (18.400J and 18.410J). The exact counting and non-overlap rules should be rechecked if any selected subject changes.
+
+## Enrichment and preparation — not counted among the 14
+
+- 18.01 and 18.02: preparatory calculus; useful prerequisites, not part of the 14-subject departmental count.
+- 18.05: additional probability and statistics enrichment; not needed to fill the four selected restricted electives in this mapping.
+- 24.141 Logic I: enrichment. The study material is the historical [24.241 Logic I, Fall 2009 OCW package](https://ocw.mit.edu/courses/24-241-logic-i-fall-2009/). It is not a Course 18 subject and does not count toward the 14.
+- 6.1800 and 6.3900: optional CS enrichment, not counted in the baseline 14.
+- 6.1910 is counted as the additional Course 6 subject, not merely as an uncounted bridge.
+
+## Important course-edition caveats
+
+- The current chart and catalog are authoritative for subject numbers, prerequisites, units, and approved substitutions.
+- An older OCW edition can be a learning resource, but is not automatically identical to the current MIT subject.
+- The current Course 18-C chart lists 18.062J or 18.200 (including 18.200A), 18.400J or 18.404J, and the current CS options. This plan selects one option from each group; it does not claim that all alternatives are required.
+- 18.701 is being used as an additional algebra subject, not as the linear algebra substitute, because this plan selects 18.06.
+- 18.204 is retained as a CI-M subject. Logic I (24.141/24.241) is separate enrichment and does not replace it.
+
+## Scope boundary
+
+This vault targets the **14-subject departmental program and its two CI-M experiences**, not the full SB degree. It intentionally excludes the 17 General Institute Requirement subjects, HASS, science GIRs, physical education, swimming, REST outside what may overlap with the major, unrestricted electives, and the full institute-wide communication requirement.
+
+## Verification checklist before starting each course
+
+- [ ] Confirm current catalog number, title, units, prerequisites, and term availability.
+- [ ] Confirm the chosen OCW edition matches the intended subject sufficiently for self-study.
+- [ ] Record syllabus differences and missing material.
+- [ ] For 18.204, create seminar-style writing, presentation, peer-review, and revision deliverables.
+- [ ] For 18.100P, include substantial written mathematical exposition and oral presentation practice.
+- [ ] Confirm 6.1910 is at least 12 units in the applicable catalog year.
+- [ ] Revisit this audit if MIT changes the degree chart.
