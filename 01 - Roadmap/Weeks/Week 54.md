@@ -1,18 +1,18 @@
 ---
 type: weekly-plan
 week: 54
-theme: "Sequences and series of functions; pointwise convergence."
-courses: "18.100P"
+theme: "Algorithm design portfolio, timed assessment, and review."
+courses: "6.1210"
 status: planned
 hours_target: 25
 ---
 
-# Week 54 — Real Analysis — CI-M Option B
+# Week 54 — Introduction to Algorithms
 
-**Courses:** [[02 - Courses/56]]
+**Courses:** [[02 - Courses/6.1210 - Introduction to Algorithms]]
 
 ## Focus
-Sequences and series of functions; pointwise convergence.
+Algorithm design portfolio, timed assessment, and review.
 
 ## Weekly outcomes
 - [ ] Complete assigned lectures and readings.
