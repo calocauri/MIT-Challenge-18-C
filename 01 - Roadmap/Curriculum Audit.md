@@ -47,7 +47,7 @@ These are intended to be four distinct Course 18 subjects. The catalog lists 18.
 ### C. One additional Course 6 subject
 
 - **6.1910 — Computation Structures** is selected as the additional Course 6 subject; the current catalog lists it as 4-0-8 units (12 total), satisfying the minimum.
-- Prerequisite bridge: the current catalog lists 6.100A, Physics II, and 6.1903 or 6.1904 (or instructor permission) as prerequisites. Physics II and 6.1903/6.1904 are not part of the departmental 18-C subject list here, so study the relevant physics and low-level C/assembly material as uncounted preparation before attempting 6.1910.
+- Prerequisite bridge: the current catalog lists 6.100A and Physics II as prerequisites, with 6.1903 or 6.1904 as a corequisite (or instructor permission). Physics II and 6.1903/6.1904 are not part of the departmental 18-C subject list here, so study the relevant physics and low-level C/assembly material as uncounted preparation before attempting 6.1910.
 - 6.1800 and 6.3900 remain optional enrichment subjects in this vault; they are not counted in the 14-subject baseline.
 
 ## CI-M communication requirement
@@ -64,7 +64,9 @@ The overall program must include at least five Course 18 subjects with a first d
 
 ## Enrichment and preparation — not counted among the 14
 
-- 18.01 and 18.02: preparatory calculus; useful prerequisites, not part of the 14-subject departmental count.
+- 18.01 and 18.02: preparatory calculus; useful prerequisites, not part of the departmental subject count.
+- 6.100B: prerequisite for 6.1010 on the 6.100A path; not a separate selected departmental requirement.
+- Physics II and 6.1904: prerequisite/corequisite preparation for 6.1910; not selected departmental requirements.
 - 18.05: additional probability and statistics enrichment; not needed to fill the four selected restricted electives in this mapping.
 - 24.141 Logic I: enrichment. The study material is the historical [24.241 Logic I, Fall 2009 OCW package](https://ocw.mit.edu/courses/24-241-logic-i-fall-2009/). It is not a Course 18 subject and does not count toward the 14.
 - 6.1800 and 6.3900: optional CS enrichment, not counted in the baseline 14.
@@ -74,7 +76,7 @@ The overall program must include at least five Course 18 subjects with a first d
 
 - The current chart and catalog are authoritative for subject numbers, prerequisites, units, and approved substitutions.
 - An older OCW edition can be a learning resource, but is not automatically identical to the current MIT subject.
-- The current Course 18-C chart lists 18.062J or 18.200 (including 18.200A), 18.400J or 18.404J, and the current CS options. This plan selects one option from each group; it does not claim that all alternatives are required.
+- The current Course 18-C chart lists 18.062J or 18.200 (including 18.200A), 18.400J or 18.404, and the current CS options. This plan selects one option from each group; it does not claim that all alternatives are required.
 - 18.701 is being used as an additional algebra subject, not as the linear algebra substitute, because this plan selects 18.06.
 - 18.204 is retained as a CI-M subject. Logic I (24.141/24.241) is separate enrichment and does not replace it.
 
