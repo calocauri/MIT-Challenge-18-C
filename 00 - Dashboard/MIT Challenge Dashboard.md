@@ -2,29 +2,72 @@
 type: dashboard
 program: MIT-18C-inspired
 status: active
-start_date: January 4
-target_weeks: 48
-weekly_hours_target: 42
+start_date: 2027-01-04
+target_weeks: 104
+weekly_hours_target: 25
 ---
 
 # MIT Challenge 18-C
 
-> A rigorous self-study challenge combining mathematics and computer science. This is an independent learning project, not an MIT credential.
+> A two-year independent self-study curriculum aligned with the departmental structure of MIT Course 18-C. It does not award MIT credit or reproduce the full SB degree and its General Institute Requirements.
 
 ## At a glance
-- **Duration:** 12 months / 48 study weeks
-- **Target workload:** 42 hours per week
+
+- **Duration:** 24 months / 104 study weeks
+- **Target workload:** 25 hours per week
 - **Primary language:** English
-- **Notes and reflections:** English by default; add bilingual explanations when useful
-- **Core method:** lectures/readings → independent problem solving → implementation/proofs → timed assessment → review
+- **Method:** lectures/readings → independent problem solving → proofs/implementation → assessment → review
+- **Scope:** 18-C departmental subjects, two CI-M-style communication experiences, prerequisite preparation, and optional enrichment
+
+## 18-C requirement map
+
+The table below mirrors the categories in the official MIT Course 18-C degree chart. Each row shows which planned subject is assigned to each requirement. The progress column is drawn from each course note's `status` property.
+
+[Official MIT Course 18-C degree chart](https://catalog.mit.edu/degree-charts/mathematics-computer-science-course-18-c/)
+
+```dataview
+TABLE WITHOUT ID
+  requirement_group AS "Academic requirement",
+  course_code AS "Subject",
+  course_name AS "Course",
+  requirement_detail AS "How it counts",
+  ci_m AS "CI-M",
+  status AS "Progress"
+FROM "02 - Courses"
+WHERE type = "course" AND counts_toward_major = true
+SORT requirement_order ASC
+```
+
+### CI-M communication requirement
+
+The selected combination is **Option B**: one subject from Option A plus one from the Option B list.
+
+```dataview
+TABLE WITHOUT ID
+  course_code AS "Subject",
+  course_name AS "Course",
+  ci_m AS "Selected CI-M option",
+  weeks AS "Scheduled weeks",
+  status AS "Progress"
+FROM "02 - Courses"
+WHERE type = "course" AND (ci_m = "Option A" OR ci_m = "Option B")
+SORT requirement_order ASC
+```
+
+### Enrichment — not counted toward the 18-C departmental baseline
+
+```dataview
+TABLE course_code AS "Subject", course_name AS "Course", requirement_detail AS "Role", weeks AS "Schedule"
+FROM "02 - Courses"
+WHERE type = "course" AND requirement_group = "Optional enrichment"
+SORT requirement_order ASC
+```
 
 ## Program progress
 
 ### Courses by status
 ```dataview
-TABLE WITHOUT ID
-  status AS "Status",
-  length(rows) AS "Courses"
+TABLE WITHOUT ID status AS "Status", length(rows) AS "Courses"
 FROM "02 - Courses"
 WHERE type = "course"
 GROUP BY status
@@ -64,10 +107,12 @@ WHERE type = "project"
 SORT start_week ASC
 ```
 
-## Current week
-Open [[01 - Roadmap/Program Settings|Program Settings]] and use [[01 - Roadmap/48-Week Calendar|48-Week Calendar]] to locate the current week. The calendar is a relative plan; update dates after choosing a start date.
+## Current week and calendar
+
+Open [[01 - Roadmap/Program Settings|Program Settings]] to set or change the start date. Use [[01 - Roadmap/104-Week Calendar|104-Week Calendar]] to locate the current phase.
 
 ## Weekly routine
+
 - [ ] Complete scheduled lectures/readings.
 - [ ] Attempt problem sets before looking at solutions.
 - [ ] Record mistakes in the relevant course note.
@@ -75,14 +120,13 @@ Open [[01 - Roadmap/Program Settings|Program Settings]] and use [[01 - Roadmap/4
 - [ ] Update study hours and weekly review.
 - [ ] Decide whether to advance, review, or defer.
 
-## Featured enrichment
-- [[02 - Courses/24.141 - Logic I|24.141 Logic I]] — formal logic, proof systems, predicate logic, soundness and completeness. The course note distinguishes the current catalog number from the historical 24.241 OCW package.
-
 ## Quick links
+
 - [[01 - Roadmap/Program Specification|Program Specification]]
-- [[01 - Roadmap/Curriculum Audit|Curriculum Audit & caveats]]
-- [[01 - Roadmap/48-Week Calendar|48-Week Calendar]]
+- [[01 - Roadmap/Curriculum Audit|Curriculum Audit]]
+- [[01 - Roadmap/104-Week Calendar|104-Week Calendar]]
 - [[01 - Roadmap/Weekly Study System|Weekly Study System]]
+- [[02 - Courses/Course Index|Course Index]]
 - [[06 - Knowledge Base/Knowledge Base Index|Knowledge Base]]
 - [[07 - Resources/Resource Index|Resource Index]]
 - [[08 - Reviews/Assessment Policy|Assessment Policy]]
