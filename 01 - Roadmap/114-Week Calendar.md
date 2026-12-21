@@ -147,6 +147,10 @@ The schedule is relative. Set the start date in [[Program Settings]]. At approxi
 | 103–108 | 18.300 | Course 18 restricted elective |
 | 109–114 | 18.204 | Course 18 restricted elective and CI-M Option A |
 
+## Capstone integration
+
+The capstone runs alongside Weeks 79–114; see [[05 - Projects/06 - Capstone_ Computational Mathematics Laboratory]]. Its milestones are distributed across software construction, computation structures, numerical analysis, continuum applied mathematics, and the final seminar/defense period.
+
 ## Enrichment
 
 - 24.141 Logic I (historical OCW package 24.241) can be studied lightly alongside weeks 109–114, after discrete mathematics and proof-based subjects.
