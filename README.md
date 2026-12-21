@@ -1,6 +1,6 @@
 # MIT Challenge 18-C — Obsidian Vault
 
-An English-language, Dataview-oriented workspace for a 12-month self-study challenge inspired by MIT's Mathematics with Computer Science (Course 18-C).
+An English-language, Dataview-oriented workspace for a approximately 26-month self-study challenge inspired by MIT's Mathematics with Computer Science (Course 18-C).
 
 > **Important academic-status note:** This vault is a self-study plan, not an MIT degree, transcript, accreditation, or a verified reproduction of every current 18-C degree requirement. Course numbers, names, prerequisites, and degree rules can change. Verify every course against the current [MIT Course 18-C degree chart](https://catalog.mit.edu/degree-charts/mathematics-computer-science-course-18-c/) before treating it as a formal curriculum checklist.
 
@@ -26,7 +26,7 @@ The dashboard uses Dataview queries. If Dataview is not installed, the notes and
 
 ## Weekly workload
 
-The original target is approximately **42 hours/week**. This is an aggressive full-time workload. If your sustainable availability is lower, extend the timeline rather than compressing problem-solving and exam practice.
+The revised target is approximately **25 focused hours/week** over six study days, for 114 weeks (about 26 months). If your sustainable availability is lower, extend the timeline rather than compressing problem-solving and exam practice.
 
 ## Course-status convention
 
