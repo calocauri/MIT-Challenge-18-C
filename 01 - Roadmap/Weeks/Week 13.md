@@ -1,24 +1,24 @@
 ---
 type: weekly-plan
 week: 13
-theme: "Linear transformations, matrix representations, and change of basis."
-courses: "18.06"
+theme: "Surface integrals, divergence theorem, and Stokes' theorem."
+courses: "18.02"
 status: planned
 hours_target: 25
 ---
 
-# Week 13 — Linear algebra
+# Week 13 — Multivariable calculus preparation
 
-**Courses:** [[02 - Courses/16]]
+**Courses:** [[02 - Courses/18.02 - Multivariable Calculus]]
 
 ## Focus
-Linear transformations, matrix representations, and change of basis.
+Surface integrals, divergence theorem, and Stokes' theorem.
 
 ## Weekly outcomes
 - [ ] Complete assigned lectures and readings.
 - [ ] Solve problems independently before consulting solutions.
-- [ ] Write at least one proof, derivation, or technical explanation from memory.
-- [ ] Implement or verify a computational example where relevant.
+- [ ] Write explanations, derivations, or proofs from memory.
+- [ ] Complete the week's mathematical deliverable.
 - [ ] Update course notes and mistake log.
 - [ ] Complete retrieval practice and weekly review.
 
@@ -29,7 +29,7 @@ Linear transformations, matrix representations, and change of basis.
 | Tuesday | Problem solving | 0 | |
 | Wednesday | Lecture and examples | 0 | |
 | Thursday | Problem set / proofs | 0 | |
-| Friday | Implementation / writing | 0 | |
+| Friday | Derivations / applications | 0 | |
 | Saturday | Assessment and review | 0 | |
 | **Total** | | **0 / 25** | |
 
