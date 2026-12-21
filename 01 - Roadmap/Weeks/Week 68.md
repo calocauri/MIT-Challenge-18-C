@@ -1,23 +1,23 @@
 ---
 type: weekly-plan
 week: 68
-theme: "Decidability, recognizability, and undecidable problems."
-courses: "18.400J"
+theme: "Randomized algorithms and probabilistic analysis."
+courses: "18.410J"
 status: planned
 hours_target: 25
 ---
 
-# Week 68 — Computability and Complexity Theory
+# Week 68 — Design and Analysis of Algorithms
 
-**Courses:** [[02 - Courses/72]]
+**Courses:** [[02 - Courses/18.410J - Design and Analysis of Algorithms]]
 
 ## Focus
-Decidability, recognizability, and undecidable problems.
+Randomized algorithms and probabilistic analysis.
 
 ## Weekly outcomes
 - [ ] Complete assigned lectures and readings.
 - [ ] Solve problems independently before consulting solutions.
-- [ ] Write rigorous proofs or reductions from memory.
+- [ ] Write rigorous proofs or algorithm analyses from memory.
 - [ ] Complete the week's written or computational deliverable.
 - [ ] Update course notes and mistake log.
 - [ ] Complete retrieval practice and weekly review.
@@ -35,7 +35,7 @@ Decidability, recognizability, and undecidable problems.
 
 ## Deliverables
 - [ ] Weekly problem-set work
-- [ ] Proof / reduction / analysis deliverable
+- [ ] Proof / analysis / written communication deliverable
 - [ ] Notes and mistake log updated
 
 ## Weekly review
