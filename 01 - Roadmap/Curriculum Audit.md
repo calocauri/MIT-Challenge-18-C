@@ -25,11 +25,11 @@ The current chart specifies: (1) foundational subjects 18.03 and one linear alge
 |---|---|---|
 | Differential equations | 18.03 — Differential Equations | Planned |
 | Linear algebra | 18.06 — Linear Algebra | Planned |
-| Discrete mathematics (one selection) | 18.062J — Mathematics for Computer Science | Planned; verify current joint number/edition |
+| Discrete mathematics (one selection) | 18.062[J] — Mathematics for Computer Science (same subject as 6.1200J) | Planned |
 | Programming | 6.100A — Introduction to Computer Science Programming in Python (6 units) | Planned |
 | Programming | 6.1010 — Fundamentals of Programming | Planned |
 | Algorithms | 6.1210 — Introduction to Algorithms | Planned |
-| Computability and complexity | 18.400J — Computability and Complexity Theory | Planned; verify current joint number/edition |
+| Computability and complexity | 18.400[J] — Computability and Complexity Theory (same subject as 6.1400J) | Planned |
 | Design and analysis of algorithms | 18.410J — Design and Analysis of Algorithms | Planned |
 | One additional CS area (selection) | 6.1020 — Software Construction | Planned |
 
@@ -39,10 +39,10 @@ The current chart specifies: (1) foundational subjects 18.03 and one linear alge
 |---|---|
 | 18.100P — Real Analysis | Restricted elective; also CI-M Option B |
 | 18.701 — Algebra I | Restricted elective; 18.06 remains the selected linear algebra subject |
-| 18.330 — Introduction to Numerical Analysis | Proposed restricted elective; add full course materials and assessments |
+| 18.330 — Introduction to Numerical Analysis | Selected restricted elective; use catalog syllabus and supplemental materials because it is not offered regularly |
 | 18.204 — Undergraduate Seminar in Discrete Mathematics | Restricted elective; CI-M Option A; self-designed seminar format if complete OCW materials are unavailable |
 
-These are intended to be four distinct Course 18 subjects. The catalog lists 18.100P as 15 units, 18.204 as 12 units, 18.330 as 12 units, and 18.701 as 12 units; all meet the subject-size threshold in the chart. 18.701 is also selected as an additional Course 18 subject, not as the linear algebra option. These are self-study mappings, not formal credit equivalencies.
+These are intended to be four distinct Course 18 subjects. The catalog lists 18.100P as 15 units, 18.204 as 12 units, 18.330 as 12 units, and 18.701 as 12 units; all meet the subject-size threshold in the chart. 18.701 is also selected as an additional Course 18 subject, not as the linear algebra option. Using current catalog unit values, the selected departmental subjects sum to 168 units, within the chart's 162–168-unit range. These are self-study mappings, not formal credit equivalencies.
 
 ### C. One additional Course 6 subject
 
