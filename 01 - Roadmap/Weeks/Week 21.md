@@ -1,24 +1,24 @@
 ---
 type: weekly-plan
 week: 21
-theme: "Counting, permutations, combinations, and binomial identities."
-courses: "18.062J"
+theme: "Orthogonality, projections, least squares, and singular value decomposition."
+courses: "18.06"
 status: planned
 hours_target: 25
 ---
 
-# Week 21 — Mathematics for Computer Science
+# Week 21 — Linear algebra
 
-**Courses:** [[02 - Courses/24]]
+**Courses:** [[02 - Courses/18.06 - Linear Algebra]]
 
 ## Focus
-Counting, permutations, combinations, and binomial identities.
+Orthogonality, projections, least squares, and singular value decomposition.
 
 ## Weekly outcomes
 - [ ] Complete assigned lectures and readings.
 - [ ] Solve problems independently before consulting solutions.
-- [ ] Write at least one proof, derivation, or technical explanation from memory.
-- [ ] Implement or verify a computational example where relevant.
+- [ ] Write explanations, derivations, or proofs from memory.
+- [ ] Complete the week's mathematical deliverable.
 - [ ] Update course notes and mistake log.
 - [ ] Complete retrieval practice and weekly review.
 
@@ -29,7 +29,7 @@ Counting, permutations, combinations, and binomial identities.
 | Tuesday | Problem solving | 0 | |
 | Wednesday | Lecture and examples | 0 | |
 | Thursday | Problem set / proofs | 0 | |
-| Friday | Implementation / writing | 0 | |
+| Friday | Derivations / applications | 0 | |
 | Saturday | Assessment and review | 0 | |
 | **Total** | | **0 / 25** | |
 
