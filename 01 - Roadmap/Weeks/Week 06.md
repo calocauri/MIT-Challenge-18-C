@@ -1,48 +1,36 @@
 ---
 type: weekly-plan
 week: 6
-theme: "Linear transformations"
-courses: "18.06, 18.062J"
+theme: "Linear transformations and sentential logic"
+courses: "18.06, 18.062J, 24.141"
 status: planned
 hours_target: 42
 ---
 
-# Week 06 — Linear transformations
+# Week 06 — Linear transformations and sentential logic
 
-**Courses:** 18.06, 18.062J
+**Courses:** 18.06, 18.062J, [[02 - Courses/24.141 - Logic I]]
 
 ## Focus
-Matrix transformations, rank, span; logic and proof language
+Matrix transformations, rank, span; basic logical language, arguments, truth-functional connectives, translation, and truth tables.
+
+## Logic I study block
+- Read the OCW syllabus and first lecture notes.
+- Identify premises and conclusions in ordinary-language arguments.
+- Translate simple arguments into sentential logic.
+- Construct truth tables and classify tautologies, contradictions, and contingencies.
+- Test validity and entailment using truth tables.
 
 ## Weekly outcomes
-- [ ] Complete assigned lectures/readings.
-- [ ] Complete the week's problem-set work.
-- [ ] Write at least one explanation or proof from memory.
-- [ ] Complete a retrieval-practice session.
+- [ ] Complete assigned 18.06 / 18.062J lectures and problem-set work.
+- [ ] Complete Logic I lectures/notes for sentential logic.
+- [ ] Solve a set of truth-table and validity problems without notes.
+- [ ] Write at least one mathematical explanation or proof from memory.
 - [ ] Update course notes and mistake log.
 - [ ] Complete weekly review.
 
-## Study log
-
-| Day | Focus | Hours | Notes |
-|---|---|---:|---|
-| Monday | Mathematics | 0 | |
-| Tuesday | Programming | 0 | |
-| Wednesday | Mathematics | 0 | |
-| Thursday | Computer science | 0 | |
-| Friday | Integration | 0 | |
-| Saturday | Assessment/project | 0 | |
-| **Total** | | **0** | |
-
 ## Deliverables
-- [ ] Problem-set submission
+- [ ] Linear algebra problem-set submission
+- [ ] Logic translation and truth-table worksheet
 - [ ] Notes updated
-- [ ] Assessment or project milestone
-
-## Weekly review
-- What did I learn?
-- What remains unclear?
-- What will I review next week?
-- Actual hours:
-- Assessment score:
-- Decision: advance / remediate / defer
+- [ ] Weekly review
