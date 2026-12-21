@@ -42,7 +42,7 @@ The current chart specifies: (1) foundational subjects 18.03 and one linear alge
 | 18.330 — Introduction to Numerical Analysis | Proposed restricted elective; add full course materials and assessments |
 | 18.204 — Undergraduate Seminar in Discrete Mathematics | Restricted elective; CI-M Option A; self-designed seminar format if complete OCW materials are unavailable |
 
-These are intended to be four distinct Course 18 subjects. The catalog lists 18.100P as 15 units, 18.204 as 12 units, and 18.330 as 12 units; all meet the subject-size threshold in the chart. 18.701 is also selected as an additional Course 18 subject, not as the linear algebra option. These are self-study mappings, not formal credit equivalencies.
+These are intended to be four distinct Course 18 subjects. The catalog lists 18.100P as 15 units, 18.204 as 12 units, 18.330 as 12 units, and 18.701 as 12 units; all meet the subject-size threshold in the chart. 18.701 is also selected as an additional Course 18 subject, not as the linear algebra option. These are self-study mappings, not formal credit equivalencies.
 
 ### C. One additional Course 6 subject
 
@@ -60,7 +60,7 @@ The CI-M requirement is distinct from the general MIT GIR communication requirem
 
 ## Course 18 subject-number rule
 
-The overall program must include at least five Course 18 subjects with a first decimal digit of 1 or higher, and the subjects must have essentially different content. The selected set includes 18.062J, 18.400J, 18.410J and the four additional Course 18 electives; this exceeds the minimum, subject to the chart's distinct-content rule.
+The overall program must include at least five Course 18 subjects with a first decimal digit of 1 or higher, and the subjects must have essentially different content. The selected set includes 18.400J, 18.410J and the four additional Course 18 electives; these six subjects meet the five-subject threshold, subject to the chart's distinct-content rule.
 
 ## Enrichment and preparation — not counted among the 14
 
