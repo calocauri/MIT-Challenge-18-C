@@ -1,6 +1,6 @@
 # MIT Challenge 18-C — Obsidian Vault
 
-An English-language, Dataview-oriented workspace for a approximately 26-month self-study challenge inspired by MIT's Mathematics with Computer Science (Course 18-C).
+An English-language, Dataview-oriented workspace for an approximately 26-month self-study challenge inspired by MIT's Mathematics with Computer Science (Course 18-C).
 
 > **Important academic-status note:** This vault is a self-study plan, not an MIT degree, transcript, accreditation, or a verified reproduction of every current 18-C degree requirement. Course numbers, names, prerequisites, and degree rules can change. Verify every course against the current [MIT Course 18-C degree chart](https://catalog.mit.edu/degree-charts/mathematics-computer-science-course-18-c/) before treating it as a formal curriculum checklist.
 
@@ -8,7 +8,7 @@ An English-language, Dataview-oriented workspace for a approximately 26-month se
 
 1. Open this folder as an Obsidian vault.
 2. Install and enable the **Dataview** community plugin.
-3. Open `00 - Dashboard/MIT Challenge Dashboard.md`.
+3. Open `00 - Dashboard/MIT Challenge Dashboard.md` to see the 18-C requirement mapping, CI-M selection, and study progress.
 4. Read `01 - Roadmap/Program Specification.md` and `01 - Roadmap/Curriculum Audit.md`.
 5. Set your actual start date in `01 - Roadmap/Program Settings.md`.
 6. Use the weekly notes in `01 - Roadmap/Weeks/` and course notes in `02 - Courses/`.
