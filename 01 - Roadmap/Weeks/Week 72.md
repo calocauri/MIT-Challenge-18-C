@@ -1,7 +1,7 @@
 ---
 type: weekly-plan
 week: 72
-theme: "Proof portfolio, reductions, timed assessment, and synthesis."
+theme: "Context-free grammars, pushdown automata, and language hierarchies."
 courses: "18.400J"
 status: planned
 hours_target: 25
@@ -9,16 +9,16 @@ hours_target: 25
 
 # Week 72 — Computability and Complexity Theory
 
-**Courses:** [[02 - Courses/72]]
+**Courses:** [[02 - Courses/18.400J - Computability and Complexity Theory]]
 
 ## Focus
-Proof portfolio, reductions, timed assessment, and synthesis.
+Context-free grammars, pushdown automata, and language hierarchies.
 
 ## Weekly outcomes
 - [ ] Complete assigned lectures and readings.
 - [ ] Solve problems independently before consulting solutions.
-- [ ] Write rigorous proofs or technical design explanations.
-- [ ] Complete the week's programming deliverable and tests.
+- [ ] Write rigorous proofs, reductions, or technical design explanations.
+- [ ] Complete the week's written or programming deliverable.
 - [ ] Update course notes and mistake log.
 - [ ] Complete retrieval practice and weekly review.
 
@@ -28,14 +28,14 @@ Proof portfolio, reductions, timed assessment, and synthesis.
 | Monday | Lecture and reading | 0 | |
 | Tuesday | Problem solving | 0 | |
 | Wednesday | Lecture and examples | 0 | |
-| Thursday | Problem set / design | 0 | |
-| Friday | Implementation / testing | 0 | |
+| Thursday | Problem set / proofs | 0 | |
+| Friday | Implementation / writing | 0 | |
 | Saturday | Assessment and review | 0 | |
 | **Total** | | **0 / 25** | |
 
 ## Deliverables
 - [ ] Weekly problem-set work
-- [ ] Implementation / design / testing milestone
+- [ ] Proof / implementation / tests
 - [ ] Notes and mistake log updated
 
 ## Weekly review
