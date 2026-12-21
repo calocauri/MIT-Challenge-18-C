@@ -1,27 +1,24 @@
 ---
 type: weekly-plan
 week: 77
-theme: "APIs, documentation, and design for change."
-courses: "6.1020"
+theme: "Space complexity, hierarchy theorems, and advanced topics."
+courses: "18.400J"
 status: planned
 hours_target: 25
 ---
 
-# Week 77 — Software Construction
+# Week 77 — Computability and Complexity Theory
 
-**Courses:** [[02 - Courses/78]]
+**Courses:** [[02 - Courses/18.400J - Computability and Complexity Theory]]
 
 ## Focus
-[[01 - Roadmap/6.1910 Prerequisite Bridge]] — reserve 7–10 hours this week for Physics II and C/assembly preparation before 6.1910.
-
-APIs, documentation, and design for change.
+Space complexity, hierarchy theorems, and advanced topics.
 
 ## Weekly outcomes
 - [ ] Complete assigned lectures and readings.
 - [ ] Solve problems independently before consulting solutions.
-- [ ] Write rigorous proofs or technical design explanations.
-- [ ] Complete the week's programming deliverable and tests.
-- [ ] Complete Physics II problem solving and C/assembly practice for 6.1910.
+- [ ] Write rigorous proofs, reductions, or technical design explanations.
+- [ ] Complete the week's written or programming deliverable.
 - [ ] Update course notes and mistake log.
 - [ ] Complete retrieval practice and weekly review.
 
@@ -31,14 +28,14 @@ APIs, documentation, and design for change.
 | Monday | Lecture and reading | 0 | |
 | Tuesday | Problem solving | 0 | |
 | Wednesday | Lecture and examples | 0 | |
-| Thursday | Problem set / design | 0 | |
-| Friday | Implementation / testing | 0 | |
+| Thursday | Problem set / proofs | 0 | |
+| Friday | Implementation / writing | 0 | |
 | Saturday | Assessment and review | 0 | |
 | **Total** | | **0 / 25** | |
 
 ## Deliverables
 - [ ] Weekly problem-set work
-- [ ] Implementation / design / testing milestone
+- [ ] Proof / implementation / tests
 - [ ] Notes and mistake log updated
 
 ## Weekly review
