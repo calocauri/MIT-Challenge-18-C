@@ -38,6 +38,12 @@ Specifications, abstraction functions, and representation invariants.
 - [ ] Proof / implementation / tests
 - [ ] Notes and mistake log updated
 
+
+## Capstone milestone
+
+- [ ] Capstone kickoff: define the research question, scope, stakeholders/users, requirements, and acceptance criteria.
+- [ ] Update [[05 - Projects/06 - Capstone_ Computational Mathematics Laboratory]].
+
 ## Weekly review
 - What can I now do without notes?
 - Which concept or implementation remains difficult?
