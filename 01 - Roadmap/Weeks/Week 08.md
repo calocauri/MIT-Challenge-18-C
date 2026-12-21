@@ -1,32 +1,28 @@
 ---
 type: weekly-plan
 week: 8
-theme: "Vector fields, line/surface integrals overview, and multivariable calculus checkpoint."
-courses: "18.02"
+theme: "Data analysis mini-project, code review, and prerequisite assessment."
+courses: "6.100B"
 status: planned
 hours_target: 25
 ---
 
-# Week 08 — Multivariable calculus preparation
+# Week 08 — Computational thinking and data science prerequisite
 
-**Courses:** [[02 - Courses/18.02 - Multivariable Calculus]]
+**Courses:** [[02 - Courses/6.100B - Introduction to Computational Thinking and Data Science]]
 
 ## Focus
-
-Vector fields, line/surface integrals overview, and multivariable calculus checkpoint.
+Data analysis mini-project, code review, and prerequisite assessment.
 
 ## Weekly outcomes
-
 - [ ] Complete assigned lectures and readings.
 - [ ] Solve problems independently before consulting solutions.
-- [ ] Write at least one proof, derivation, or technical explanation from memory.
-- [ ] Implement or verify a computational example where relevant.
+- [ ] Write explanations or derivations from memory.
+- [ ] Complete the week's programming or mathematical deliverable.
 - [ ] Update course notes and mistake log.
 - [ ] Complete retrieval practice and weekly review.
-- [ ] Complete course-level assessment and retrospective.
 
 ## Study log
-
 | Day | Focus | Hours | Notes |
 |---|---|---:|---|
 | Monday | Lecture and reading | 0 | |
@@ -38,13 +34,11 @@ Vector fields, line/surface integrals overview, and multivariable calculus check
 | **Total** | | **0 / 25** | |
 
 ## Deliverables
-
 - [ ] Weekly problem-set work
 - [ ] Notes and mistake log updated
 - [ ] Assessment or project milestone
 
 ## Weekly review
-
 - What can I now do without notes?
 - Which concept or proof remains difficult?
 - What mistake repeated?
