@@ -38,6 +38,12 @@ Present, critique, revise report, and complete seminar portfolio and capstone de
 - [ ] Written communication / proof milestone
 - [ ] Notes and mistake log updated
 
+
+## Capstone milestone
+
+- [ ] Capstone final: defend the project, respond to critique, revise deliverables, and complete the retrospective.
+- [ ] Update [[05 - Projects/06 - Capstone_ Computational Mathematics Laboratory]].
+
 ## Weekly review
 - What can I now explain rigorously?
 - Which proof or source remains difficult?
