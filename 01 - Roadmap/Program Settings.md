@@ -1,7 +1,7 @@
 ---
 type: settings
 start_date: 2027-01-04
-target_end_date: 2029-01-01
+target_end_date: 2029-03-12
 weekly_hours_target: 25
 timezone: UTC-05:00
 study_days: 6
@@ -14,7 +14,7 @@ Edit the values in the frontmatter above.
 
 ## Schedule
 
-The revised plan spans 104 study weeks (approximately 24 months). The dates above are an example start date and can be changed. The calendar is relative: if you change the start date, the week numbers remain the same.
+The revised plan spans 114 study weeks (approximately 26 months), including the prerequisite bridges for 6.1010 and 6.1910. The dates above are an example start date and can be changed. The calendar is relative: if you change the start date, the week numbers remain the same.
 
 ## Weekly capacity
 
