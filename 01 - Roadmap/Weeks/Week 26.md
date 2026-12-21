@@ -1,33 +1,48 @@
 ---
 type: weekly-plan
 week: 26
-theme: "Computability and proof structure"
-courses: "18.400J, 24.141"
+theme: "Linear first-order equations, exact equations, and qualitative analysis."
+courses: "18.03"
 status: planned
-hours_target: 42
+hours_target: 25
 ---
 
-# Week 26 — Computability and proof structure
+# Week 26 — Differential equations
 
-**Courses:** 18.400J, [[02 - Courses/24.141 - Logic I]]
+**Courses:** [[02 - Courses/32]]
 
 ## Focus
-Turing machines, decidability, reductions; formalize proof assumptions and use contradiction and induction carefully.
-
-## Logic reinforcement
-- Identify the exact proposition being proved in a decidability argument.
-- Separate definitions, lemmas, and conclusions.
-- Practice proof by contradiction and contrapositive.
-- Use quantified statements precisely when defining a machine's behavior.
+Linear first-order equations, exact equations, and qualitative analysis.
 
 ## Weekly outcomes
-- [ ] Complete assigned computability lectures/readings.
-- [ ] Solve Turing-machine and decidability problems.
-- [ ] Write at least two complete proofs with explicit logical structure.
-- [ ] Annotate one reduction proof, identifying each implication.
-- [ ] Update mistake log and weekly review.
+- [ ] Complete assigned lectures and readings.
+- [ ] Solve problems independently before consulting solutions.
+- [ ] Write at least one proof, derivation, or technical explanation from memory.
+- [ ] Implement or verify a computational example where relevant.
+- [ ] Update course notes and mistake log.
+- [ ] Complete retrieval practice and weekly review.
+
+## Study log
+| Day | Focus | Hours | Notes |
+|---|---|---:|---|
+| Monday | Lecture and reading | 0 | |
+| Tuesday | Problem solving | 0 | |
+| Wednesday | Lecture and examples | 0 | |
+| Thursday | Problem set / proofs | 0 | |
+| Friday | Implementation / writing | 0 | |
+| Saturday | Assessment and review | 0 | |
+| **Total** | | **0 / 25** | |
 
 ## Deliverables
-- [ ] Computability problem set
-- [ ] Annotated reduction proof
-- [ ] Weekly review
+- [ ] Weekly problem-set work
+- [ ] Notes and mistake log updated
+- [ ] Assessment or project milestone
+
+## Weekly review
+- What can I now do without notes?
+- Which concept or proof remains difficult?
+- What mistake repeated?
+- Should I advance, remediate, or extend?
+- Actual hours:
+- Assessment score:
+- Decision:
