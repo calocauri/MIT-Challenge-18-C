@@ -1,47 +1,47 @@
 ---
 type: weekly-plan
 week: 92
-theme: "Subgroups, cyclic groups, and permutation groups."
-courses: "18.701"
+theme: "Sequential logic, state machines, and timing."
+courses: "6.1910"
 status: planned
 hours_target: 25
 ---
 
-# Week 92 — Algebra I
+# Week 92 — Computation Structures
 
-**Courses:** [[02 - Courses/18.701 - Algebra I]]
+**Courses:** [[02 - Courses/6.1910 - Computation Structures]]
 
 ## Focus
-Subgroups, cyclic groups, and permutation groups.
+Sequential logic, state machines, and timing.
 
 ## Weekly outcomes
 - [ ] Complete assigned lectures and readings.
-- [ ] Solve the week's problems independently.
-- [ ] Develop a proof, mathematical exposition, or research note.
-- [ ] Complete the scheduled written/oral communication milestone.
-- [ ] Update course notes, bibliography, and mistake log.
+- [ ] Solve the week's technical problems independently.
+- [ ] Explain the key derivation or architecture decision from memory.
+- [ ] Complete the lab or numerical implementation.
+- [ ] Update course notes and mistake log.
 - [ ] Complete retrieval practice and weekly review.
 
 ## Study log
 | Day | Focus | Hours | Notes |
 |---|---|---:|---|
-| Monday | Reading and lecture | 0 | |
-| Tuesday | Proofs / problem solving | 0 | |
-| Wednesday | Reading and source analysis | 0 | |
-| Thursday | Writing / derivations | 0 | |
-| Friday | Presentation / revision | 0 | |
+| Monday | Lecture and reading | 0 | |
+| Tuesday | Problem solving | 0 | |
+| Wednesday | Lecture and examples | 0 | |
+| Thursday | Problem set / proofs | 0 | |
+| Friday | Lab / implementation | 0 | |
 | Saturday | Assessment and review | 0 | |
 | **Total** | | **0 / 25** | |
 
 ## Deliverables
-- [ ] Weekly problem-set or seminar work
-- [ ] Written communication / proof milestone
+- [ ] Weekly problem-set work
+- [ ] Lab / numerical experiment
 - [ ] Notes and mistake log updated
 
 ## Weekly review
-- What can I now explain rigorously?
-- Which proof or source remains difficult?
-- What feedback did I receive and how will I use it?
+- What can I now do without notes?
+- Which concept or implementation remains difficult?
+- What mistake repeated?
 - Should I advance, remediate, or extend?
 - Actual hours:
 - Assessment score:
