@@ -1,24 +1,24 @@
 ---
 type: weekly-plan
 week: 33
-theme: "Programming workflow, abstraction, specifications, and decomposition."
-courses: "6.1010"
+theme: "Second-order linear ODEs and characteristic equations."
+courses: "18.03"
 status: planned
 hours_target: 25
 ---
 
-# Week 33 — Fundamentals of programming
+# Week 33 — Differential equations
 
-**Courses:** [[02 - Courses/40]]
+**Courses:** [[02 - Courses/18.03 - Differential Equations]]
 
 ## Focus
-Programming workflow, abstraction, specifications, and decomposition.
+Second-order linear ODEs and characteristic equations.
 
 ## Weekly outcomes
 - [ ] Complete assigned lectures and readings.
-- [ ] Solve problems independently before consulting solutions.
-- [ ] Write at least one proof, derivation, or technical explanation from memory.
-- [ ] Implement or verify a computational example where relevant.
+- [ ] Solve problems or programming exercises independently.
+- [ ] Write proofs, derivations, or technical explanations from memory.
+- [ ] Complete the week's modeling or programming deliverable.
 - [ ] Update course notes and mistake log.
 - [ ] Complete retrieval practice and weekly review.
 
@@ -40,7 +40,7 @@ Programming workflow, abstraction, specifications, and decomposition.
 
 ## Weekly review
 - What can I now do without notes?
-- Which concept or proof remains difficult?
+- Which concept or implementation remains difficult?
 - What mistake repeated?
 - Should I advance, remediate, or extend?
 - Actual hours:
