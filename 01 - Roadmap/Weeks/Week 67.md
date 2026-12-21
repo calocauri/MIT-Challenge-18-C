@@ -1,23 +1,23 @@
 ---
 type: weekly-plan
 week: 67
-theme: "Turing machines and models of computation."
-courses: "18.400J"
+theme: "Greedy algorithms, matroids, and exchange arguments."
+courses: "18.410J"
 status: planned
 hours_target: 25
 ---
 
-# Week 67 — Computability and Complexity Theory
+# Week 67 — Design and Analysis of Algorithms
 
-**Courses:** [[02 - Courses/72]]
+**Courses:** [[02 - Courses/18.410J - Design and Analysis of Algorithms]]
 
 ## Focus
-Turing machines and models of computation.
+Greedy algorithms, matroids, and exchange arguments.
 
 ## Weekly outcomes
 - [ ] Complete assigned lectures and readings.
 - [ ] Solve problems independently before consulting solutions.
-- [ ] Write rigorous proofs or reductions from memory.
+- [ ] Write rigorous proofs or algorithm analyses from memory.
 - [ ] Complete the week's written or computational deliverable.
 - [ ] Update course notes and mistake log.
 - [ ] Complete retrieval practice and weekly review.
@@ -35,7 +35,7 @@ Turing machines and models of computation.
 
 ## Deliverables
 - [ ] Weekly problem-set work
-- [ ] Proof / reduction / analysis deliverable
+- [ ] Proof / analysis / written communication deliverable
 - [ ] Notes and mistake log updated
 
 ## Weekly review
