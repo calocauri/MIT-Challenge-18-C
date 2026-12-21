@@ -1,24 +1,24 @@
 ---
 type: weekly-plan
 week: 14
-theme: "Eigenvalues, eigenvectors, diagonalization, and applications."
-courses: "18.06"
+theme: "Synthesis, problem-set review, and multivariable calculus checkpoint."
+courses: "18.02"
 status: planned
 hours_target: 25
 ---
 
-# Week 14 — Linear algebra
+# Week 14 — Multivariable calculus preparation
 
-**Courses:** [[02 - Courses/16]]
+**Courses:** [[02 - Courses/18.02 - Multivariable Calculus]]
 
 ## Focus
-Eigenvalues, eigenvectors, diagonalization, and applications.
+Synthesis, problem-set review, and multivariable calculus checkpoint.
 
 ## Weekly outcomes
 - [ ] Complete assigned lectures and readings.
 - [ ] Solve problems independently before consulting solutions.
-- [ ] Write at least one proof, derivation, or technical explanation from memory.
-- [ ] Implement or verify a computational example where relevant.
+- [ ] Write explanations, derivations, or proofs from memory.
+- [ ] Complete the week's mathematical deliverable.
 - [ ] Update course notes and mistake log.
 - [ ] Complete retrieval practice and weekly review.
 
@@ -29,7 +29,7 @@ Eigenvalues, eigenvectors, diagonalization, and applications.
 | Tuesday | Problem solving | 0 | |
 | Wednesday | Lecture and examples | 0 | |
 | Thursday | Problem set / proofs | 0 | |
-| Friday | Implementation / writing | 0 | |
+| Friday | Derivations / applications | 0 | |
 | Saturday | Assessment and review | 0 | |
 | **Total** | | **0 / 25** | |
 
