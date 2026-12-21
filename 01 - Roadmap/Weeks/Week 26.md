@@ -1,24 +1,24 @@
 ---
 type: weekly-plan
 week: 26
-theme: "Linear first-order equations, exact equations, and qualitative analysis."
-courses: "18.03"
+theme: "Number theory, divisibility, modular arithmetic, and cryptographic examples."
+courses: "18.062J"
 status: planned
 hours_target: 25
 ---
 
-# Week 26 — Differential equations
+# Week 26 — Mathematics for Computer Science
 
-**Courses:** [[02 - Courses/32]]
+**Courses:** [[02 - Courses/18.062J - Mathematics for Computer Science]]
 
 ## Focus
-Linear first-order equations, exact equations, and qualitative analysis.
+Number theory, divisibility, modular arithmetic, and cryptographic examples.
 
 ## Weekly outcomes
 - [ ] Complete assigned lectures and readings.
 - [ ] Solve problems independently before consulting solutions.
-- [ ] Write at least one proof, derivation, or technical explanation from memory.
-- [ ] Implement or verify a computational example where relevant.
+- [ ] Write explanations, derivations, or proofs from memory.
+- [ ] Complete the week's mathematical deliverable.
 - [ ] Update course notes and mistake log.
 - [ ] Complete retrieval practice and weekly review.
 
@@ -29,7 +29,7 @@ Linear first-order equations, exact equations, and qualitative analysis.
 | Tuesday | Problem solving | 0 | |
 | Wednesday | Lecture and examples | 0 | |
 | Thursday | Problem set / proofs | 0 | |
-| Friday | Implementation / writing | 0 | |
+| Friday | Derivations / applications | 0 | |
 | Saturday | Assessment and review | 0 | |
 | **Total** | | **0 / 25** | |
 
