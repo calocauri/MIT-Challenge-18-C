@@ -1,24 +1,24 @@
 ---
 type: weekly-plan
 week: 40
-theme: "Integrated programming project, code review, and final assessment."
+theme: "Data structures, interfaces, and invariants."
 courses: "6.1010"
 status: planned
 hours_target: 25
 ---
 
-# Week 40 — Fundamentals of programming
+# Week 40 — Fundamentals of Programming
 
-**Courses:** [[02 - Courses/40]]
+**Courses:** [[02 - Courses/6.1010 - Fundamentals of Programming]]
 
 ## Focus
-Integrated programming project, code review, and final assessment.
+Data structures, interfaces, and invariants.
 
 ## Weekly outcomes
 - [ ] Complete assigned lectures and readings.
-- [ ] Solve problems independently before consulting solutions.
-- [ ] Write at least one proof, derivation, or technical explanation from memory.
-- [ ] Implement or verify a computational example where relevant.
+- [ ] Solve problems or programming exercises independently.
+- [ ] Write proofs, derivations, or technical explanations from memory.
+- [ ] Complete the week's modeling or programming deliverable.
 - [ ] Update course notes and mistake log.
 - [ ] Complete retrieval practice and weekly review.
 
@@ -40,7 +40,7 @@ Integrated programming project, code review, and final assessment.
 
 ## Weekly review
 - What can I now do without notes?
-- Which concept or proof remains difficult?
+- Which concept or implementation remains difficult?
 - What mistake repeated?
 - Should I advance, remediate, or extend?
 - Actual hours:
