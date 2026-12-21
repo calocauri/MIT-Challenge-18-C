@@ -38,11 +38,11 @@ The current chart specifies: (1) foundational subjects 18.03 and one linear alge
 | Selected subject | Role |
 |---|---|
 | 18.100P — Real Analysis | Restricted elective; also CI-M Option B |
-| 18.701 — Algebra I | Restricted elective; 18.06 remains the selected linear algebra subject |
+| 18.300 — Principles of Continuum Applied Mathematics | Restricted elective; distinct applied-mathematics content |
 | 18.330 — Introduction to Numerical Analysis | Selected restricted elective; use catalog syllabus and supplemental materials because it is not offered regularly |
 | 18.204 — Undergraduate Seminar in Discrete Mathematics | Restricted elective; CI-M Option A; self-designed seminar format if complete OCW materials are unavailable |
 
-These are intended to be four distinct Course 18 subjects. The catalog lists 18.100P as 15 units, 18.204 as 12 units, 18.330 as 12 units, and 18.701 as 12 units; all meet the subject-size threshold in the chart. 18.701 is also selected as an additional Course 18 subject, not as the linear algebra option. Using current catalog unit values, the selected departmental subjects sum to 168 units, within the chart's 162–168-unit range. These are self-study mappings, not formal credit equivalencies.
+These are intended to be four distinct Course 18 subjects. The catalog lists 18.100P as 15 units, 18.204 as 12 units, 18.330 as 12 units, and 18.300 as 12 units; all meet the subject-size threshold in the chart. 18.701 remains optional enrichment rather than a selected elective, avoiding ambiguity with its role as an approved alternative to 18.06. Using current catalog unit values, the selected departmental subjects sum to 168 units, within the chart's 162–168-unit range. These are self-study mappings, not formal credit equivalencies.
 
 ### C. One additional Course 6 subject
 
@@ -70,6 +70,7 @@ The overall program must include at least five Course 18 subjects with a first d
 - 18.05: additional probability and statistics enrichment; not needed to fill the four selected restricted electives in this mapping.
 - 24.141 Logic I: enrichment. The study material is the historical [24.241 Logic I, Fall 2009 OCW package](https://ocw.mit.edu/courses/24-241-logic-i-fall-2009/). It is not a Course 18 subject and does not count toward the 14.
 - 6.1800 and 6.3900: optional CS enrichment, not counted in the baseline 14.
+- 18.701: optional algebra enrichment; the plan selects 18.06 for linear algebra and uses 18.300 as the fourth Course 18 restricted elective.
 - 6.1910 is counted as the additional Course 6 subject, not merely as an uncounted bridge.
 
 ## Important course-edition caveats
