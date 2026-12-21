@@ -1,18 +1,19 @@
 ---
 type: weekly-plan
 week: 33
-theme: "Computer systems"
-courses: "6.1800"
+theme: "Numerical analysis foundations"
+courses: "18.330"
 status: planned
 hours_target: 42
 ---
 
-# Week 33 — Computer systems
+# Week 33 — Numerical analysis foundations
 
 **Courses:** 6.1800
 
 ## Focus
-Operating systems, networking, distributed systems or course syllabus topics
+Floating-point arithmetic, conditioning, stability, error propagation and root-finding methods.
+
 
 ## Weekly outcomes
 - [ ] Complete assigned lectures/readings.
@@ -35,7 +36,7 @@ Operating systems, networking, distributed systems or course syllabus topics
 | **Total** | | **0** | |
 
 ## Deliverables
-- [ ] Problem-set submission
+- [ ] Course deliverable submitted
 - [ ] Notes updated
 - [ ] Assessment or project milestone
 
