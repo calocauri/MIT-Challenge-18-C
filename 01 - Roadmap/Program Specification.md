@@ -44,7 +44,9 @@ The self-study versions include substantial written work, revision, oral present
 ## Preparatory and enrichment subjects — outside the departmental baseline
 
 - 18.01 — Single Variable Calculus (preparatory).
-- 18.02 — Multivariable Calculus (preparatory).\n- 6.100B — Introduction to Computational Thinking and Data Science (prerequisite bridge for 6.1010; not counted as a separate selected major subject).\n- Physics II and 6.1904 — prerequisites/corequisite preparation for 6.1910; not counted as selected major subjects.
+- 18.02 — Multivariable Calculus (preparatory).
+- 6.100B — Introduction to Computational Thinking and Data Science (prerequisite bridge for 6.1010; not counted as a separate selected major subject).
+- Physics II and 6.1904 — prerequisites/corequisite preparation for 6.1910; not counted as selected major subjects.
 - 24.141 — Logic I, using the historical 24.241 Fall 2009 OCW materials (logic enrichment).
 - 18.05 — Introduction to Probability and Statistics (optional mathematics enrichment).
 - 6.1800 — Computer Systems Engineering (optional enrichment; alternative to 6.1020 only if the requirement mapping is intentionally changed).
