@@ -1,48 +1,33 @@
 ---
 type: weekly-plan
 week: 27
-theme: "Complexity theory"
-courses: "18.400J"
+theme: "Complexity theory and quantified claims"
+courses: "18.400J, 24.141"
 status: planned
 hours_target: 42
 ---
 
-# Week 27 — Complexity theory
+# Week 27 — Complexity theory and quantified claims
 
-**Courses:** 18.400J
+**Courses:** 18.400J, [[02 - Courses/24.141 - Logic I]]
 
 ## Focus
-Complexity classes, reductions, P/NP concepts
+Complexity classes, reductions, P/NP concepts; careful use of quantifiers and logical equivalence in complexity definitions.
+
+## Logic reinforcement
+- Parse definitions with universal and existential quantifiers.
+- Negate quantified statements correctly.
+- Distinguish “for every input” from “there exists an input”.
+- Make the direction of reductions and implications explicit.
 
 ## Weekly outcomes
-- [ ] Complete assigned lectures/readings.
-- [ ] Complete the week's problem-set work.
-- [ ] Write at least one explanation or proof from memory.
-- [ ] Complete a retrieval-practice session.
-- [ ] Update course notes and mistake log.
-- [ ] Complete weekly review.
-
-## Study log
-
-| Day | Focus | Hours | Notes |
-|---|---|---:|---|
-| Monday | Mathematics | 0 | |
-| Tuesday | Programming | 0 | |
-| Wednesday | Mathematics | 0 | |
-| Thursday | Computer science | 0 | |
-| Friday | Integration | 0 | |
-| Saturday | Assessment/project | 0 | |
-| **Total** | | **0** | |
+- [ ] Complete assigned complexity-theory lectures/readings.
+- [ ] Solve complexity and reduction problems.
+- [ ] Translate and negate quantified complexity claims.
+- [ ] Write two proof sketches with explicit quantifier scope.
+- [ ] Update mistake log and weekly review.
 
 ## Deliverables
-- [ ] Problem-set submission
-- [ ] Notes updated
-- [ ] Assessment or project milestone
-
-## Weekly review
-- What did I learn?
-- What remains unclear?
-- What will I review next week?
-- Actual hours:
-- Assessment score:
-- Decision: advance / remediate / defer
+- [ ] Complexity problem set
+- [ ] Quantifier translation worksheet
+- [ ] Weekly review
