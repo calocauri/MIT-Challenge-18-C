@@ -1,18 +1,19 @@
 ---
 type: weekly-plan
 week: 32
-theme: "Software/systems checkpoint"
-courses: "6.1020, 6.1910"
+theme: "Computation structures checkpoint"
+courses: "6.1910"
 status: planned
 hours_target: 42
 ---
 
-# Week 32 — Software/systems checkpoint
+# Week 32 — Computation structures checkpoint
 
 **Courses:** 6.1020, 6.1910
 
 ## Focus
-Software project release; architecture and systems assessment
+Consolidate digital logic, processor design, memory hierarchy and course assessment.
+
 
 ## Weekly outcomes
 - [ ] Complete assigned lectures/readings.
@@ -35,7 +36,7 @@ Software project release; architecture and systems assessment
 | **Total** | | **0** | |
 
 ## Deliverables
-- [ ] Problem-set submission
+- [ ] Course deliverable submitted
 - [ ] Notes updated
 - [ ] Assessment or project milestone
 
