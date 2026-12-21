@@ -1,25 +1,25 @@
 ---
 type: weekly-plan
 week: 85
-theme: "Floating-point arithmetic, conditioning, and stability."
-courses: "18.330"
+theme: "Electric fields, electric potential, and Gauss's law; C pointers and memory layout."
+courses: "Physics II + 6.1904"
 status: planned
 hours_target: 25
 ---
 
-# Week 85 — Introduction to Numerical Analysis
+# Week 85 — Physics II and C/assembly prerequisite bridge
 
-**Courses:** [[02 - Courses/90]]
+**Courses / bridge:** [[01 - Roadmap/6.1910 Prerequisite Bridge]]
 
 ## Focus
-Floating-point arithmetic, conditioning, and stability.
+Electric fields, electric potential, and Gauss's law; C pointers and memory layout.
 
 ## Weekly outcomes
-- [ ] Complete assigned lectures and readings.
+- [ ] Complete assigned readings and lectures.
 - [ ] Solve the week's technical problems independently.
-- [ ] Explain the key derivation or architecture decision from memory.
-- [ ] Complete the lab or numerical implementation.
-- [ ] Update course notes and mistake log.
+- [ ] Complete the programming or physics exercises.
+- [ ] Explain the key derivation or architecture concept from memory.
+- [ ] Update notes and mistake log.
 - [ ] Complete retrieval practice and weekly review.
 
 ## Study log
@@ -29,14 +29,14 @@ Floating-point arithmetic, conditioning, and stability.
 | Tuesday | Problem solving | 0 | |
 | Wednesday | Lecture and examples | 0 | |
 | Thursday | Problem set / proofs | 0 | |
-| Friday | Lab / implementation | 0 | |
+| Friday | Implementation / lab | 0 | |
 | Saturday | Assessment and review | 0 | |
 | **Total** | | **0 / 25** | |
 
 ## Deliverables
-- [ ] Weekly problem-set work
-- [ ] Lab / numerical experiment
+- [ ] Weekly problem-set or lab work
 - [ ] Notes and mistake log updated
+- [ ] Readiness milestone
 
 ## Weekly review
 - What can I now do without notes?
