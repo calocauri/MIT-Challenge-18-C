@@ -1,24 +1,24 @@
 ---
 type: weekly-plan
 week: 79
-theme: "Digital logic, Boolean algebra, and combinational circuits."
-courses: "6.1910"
+theme: "Specifications, abstraction functions, and representation invariants."
+courses: "6.1020"
 status: planned
 hours_target: 25
 ---
 
-# Week 79 — Computation Structures
+# Week 79 — Software Construction
 
-**Courses:** [[02 - Courses/84]]
+**Courses:** [[02 - Courses/6.1020 - Software Construction]]
 
 ## Focus
-Digital logic, Boolean algebra, and combinational circuits.
+Specifications, abstraction functions, and representation invariants.
 
 ## Weekly outcomes
 - [ ] Complete assigned lectures and readings.
-- [ ] Solve the week's technical problems independently.
-- [ ] Explain the key derivation or architecture decision from memory.
-- [ ] Complete the lab or numerical implementation.
+- [ ] Solve problems independently before consulting solutions.
+- [ ] Write rigorous proofs, reductions, or technical design explanations.
+- [ ] Complete the week's written or programming deliverable.
 - [ ] Update course notes and mistake log.
 - [ ] Complete retrieval practice and weekly review.
 
@@ -29,13 +29,13 @@ Digital logic, Boolean algebra, and combinational circuits.
 | Tuesday | Problem solving | 0 | |
 | Wednesday | Lecture and examples | 0 | |
 | Thursday | Problem set / proofs | 0 | |
-| Friday | Lab / implementation | 0 | |
+| Friday | Implementation / writing | 0 | |
 | Saturday | Assessment and review | 0 | |
 | **Total** | | **0 / 25** | |
 
 ## Deliverables
 - [ ] Weekly problem-set work
-- [ ] Lab / numerical experiment
+- [ ] Proof / implementation / tests
 - [ ] Notes and mistake log updated
 
 ## Weekly review
