@@ -1,32 +1,28 @@
 ---
 type: weekly-plan
 week: 10
-theme: "LU factorization, inverses, and subspaces."
-courses: "18.06"
+theme: "Chain rule, directional derivatives, tangent planes, and optimization."
+courses: "18.02"
 status: planned
 hours_target: 25
 ---
 
-# Week 10 — Linear algebra
+# Week 10 — Multivariable calculus preparation
 
-**Courses:** [[02 - Courses/18.06 - Linear Algebra]]
+**Courses:** [[02 - Courses/18.02 - Multivariable Calculus]]
 
 ## Focus
-
-LU factorization, inverses, and subspaces.
+Chain rule, directional derivatives, tangent planes, and optimization.
 
 ## Weekly outcomes
-
 - [ ] Complete assigned lectures and readings.
 - [ ] Solve problems independently before consulting solutions.
-- [ ] Write at least one proof, derivation, or technical explanation from memory.
-- [ ] Implement or verify a computational example where relevant.
+- [ ] Write explanations or derivations from memory.
+- [ ] Complete the week's programming or mathematical deliverable.
 - [ ] Update course notes and mistake log.
 - [ ] Complete retrieval practice and weekly review.
-- [ ] Complete the weekly problem set or written deliverable.
 
 ## Study log
-
 | Day | Focus | Hours | Notes |
 |---|---|---:|---|
 | Monday | Lecture and reading | 0 | |
@@ -38,13 +34,11 @@ LU factorization, inverses, and subspaces.
 | **Total** | | **0 / 25** | |
 
 ## Deliverables
-
 - [ ] Weekly problem-set work
 - [ ] Notes and mistake log updated
 - [ ] Assessment or project milestone
 
 ## Weekly review
-
 - What can I now do without notes?
 - Which concept or proof remains difficult?
 - What mistake repeated?
