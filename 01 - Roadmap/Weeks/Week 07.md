@@ -1,36 +1,54 @@
 ---
 type: weekly-plan
 week: 7
-theme: "Vector spaces, formal derivations, and induction"
-courses: "18.06, 18.062J, 24.141"
+theme: "Double/triple integrals, coordinate changes, and applications."
+courses: "18.02"
 status: planned
-hours_target: 42
+hours_target: 25
 ---
 
-# Week 07 — Vector spaces, formal derivations, and induction
+# Week 07 — Multivariable calculus preparation
 
-**Courses:** 18.06, 18.062J, [[02 - Courses/24.141 - Logic I]]
+**Courses:** [[02 - Courses/18.02 - Multivariable Calculus]]
 
 ## Focus
-Subspaces, basis, dimension; formal derivations in sentential logic; mathematical induction and introductory metatheory.
 
-## Logic I study block
-- Practice formal derivations in sentential logic.
-- Prove short theorems using the course's derivation rules.
-- Study mathematical induction as a proof technique.
-- Understand, at an introductory level, what soundness and completeness say about a proof system.
-- Keep syntax (what can be derived) distinct from semantics (what is true under interpretations).
+Double/triple integrals, coordinate changes, and applications.
 
 ## Weekly outcomes
-- [ ] Complete assigned 18.06 / 18.062J lectures and problem-set work.
-- [ ] Complete Logic I derivation exercises.
-- [ ] Write one induction proof and one formal derivation from memory.
-- [ ] Explain the difference between validity and derivability.
+
+- [ ] Complete assigned lectures and readings.
+- [ ] Solve problems independently before consulting solutions.
+- [ ] Write at least one proof, derivation, or technical explanation from memory.
+- [ ] Implement or verify a computational example where relevant.
 - [ ] Update course notes and mistake log.
-- [ ] Complete weekly review.
+- [ ] Complete retrieval practice and weekly review.
+- [ ] Complete the weekly problem set or written deliverable.
+
+## Study log
+
+| Day | Focus | Hours | Notes |
+|---|---|---:|---|
+| Monday | Lecture and reading | 0 | |
+| Tuesday | Problem solving | 0 | |
+| Wednesday | Lecture and examples | 0 | |
+| Thursday | Problem set / proofs | 0 | |
+| Friday | Implementation / writing | 0 | |
+| Saturday | Assessment and review | 0 | |
+| **Total** | | **0 / 25** | |
 
 ## Deliverables
-- [ ] Linear algebra/discrete problem-set submission
-- [ ] Formal derivation set
-- [ ] One induction proof
-- [ ] Weekly review
+
+- [ ] Weekly problem-set work
+- [ ] Notes and mistake log updated
+- [ ] Assessment or project milestone
+
+## Weekly review
+
+- What can I now do without notes?
+- Which concept or proof remains difficult?
+- What mistake repeated?
+- Should I advance, remediate, or extend?
+- Actual hours:
+- Assessment score:
+- Decision:
