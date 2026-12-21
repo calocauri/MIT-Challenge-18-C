@@ -38,6 +38,12 @@ Select a seminar research question; review logic syntax, semantics, and argument
 - [ ] Written communication / proof milestone
 - [ ] Notes and mistake log updated
 
+
+## Capstone milestone
+
+- [ ] Capstone milestone: prepare the final proof portfolio, report draft, and presentation outline.
+- [ ] Update [[05 - Projects/06 - Capstone_ Computational Mathematics Laboratory]].
+
 ## Weekly review
 - What can I now explain rigorously?
 - Which proof or source remains difficult?
