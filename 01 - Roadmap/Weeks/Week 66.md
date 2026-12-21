@@ -1,23 +1,23 @@
 ---
 type: weekly-plan
 week: 66
-theme: "Context-free grammars, pushdown automata, and language hierarchies."
-courses: "18.400J"
+theme: "Dynamic programming and optimal substructure."
+courses: "18.410J"
 status: planned
 hours_target: 25
 ---
 
-# Week 66 — Computability and Complexity Theory
+# Week 66 — Design and Analysis of Algorithms
 
-**Courses:** [[02 - Courses/72]]
+**Courses:** [[02 - Courses/18.410J - Design and Analysis of Algorithms]]
 
 ## Focus
-Context-free grammars, pushdown automata, and language hierarchies.
+Dynamic programming and optimal substructure.
 
 ## Weekly outcomes
 - [ ] Complete assigned lectures and readings.
 - [ ] Solve problems independently before consulting solutions.
-- [ ] Write rigorous proofs or reductions from memory.
+- [ ] Write rigorous proofs or algorithm analyses from memory.
 - [ ] Complete the week's written or computational deliverable.
 - [ ] Update course notes and mistake log.
 - [ ] Complete retrieval practice and weekly review.
@@ -35,7 +35,7 @@ Context-free grammars, pushdown automata, and language hierarchies.
 
 ## Deliverables
 - [ ] Weekly problem-set work
-- [ ] Proof / reduction / analysis deliverable
+- [ ] Proof / analysis / written communication deliverable
 - [ ] Notes and mistake log updated
 
 ## Weekly review
