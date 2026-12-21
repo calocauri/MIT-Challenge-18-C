@@ -12,7 +12,8 @@ hours_target: 42
 **Courses:** 18.701
 
 ## Focus
-Groups, subgroups, homomorphisms
+Groups, subgroups, homomorphisms, quotient structures and proof techniques.
+
 
 ## Weekly outcomes
 - [ ] Complete assigned lectures/readings.
@@ -35,7 +36,7 @@ Groups, subgroups, homomorphisms
 | **Total** | | **0** | |
 
 ## Deliverables
-- [ ] Problem-set submission
+- [ ] Course deliverable submitted
 - [ ] Notes updated
 - [ ] Assessment or project milestone
 
