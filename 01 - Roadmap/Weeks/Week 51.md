@@ -1,18 +1,18 @@
 ---
 type: weekly-plan
 week: 51
-theme: "Continuity, compactness basics, and uniform continuity."
-courses: "18.100P"
+theme: "Graph traversal, connectivity, and topological ordering."
+courses: "6.1210"
 status: planned
 hours_target: 25
 ---
 
-# Week 51 — Real Analysis — CI-M Option B
+# Week 51 — Introduction to Algorithms
 
-**Courses:** [[02 - Courses/56]]
+**Courses:** [[02 - Courses/6.1210 - Introduction to Algorithms]]
 
 ## Focus
-Continuity, compactness basics, and uniform continuity.
+Graph traversal, connectivity, and topological ordering.
 
 ## Weekly outcomes
 - [ ] Complete assigned lectures and readings.
