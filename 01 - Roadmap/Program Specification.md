@@ -28,7 +28,7 @@ This vault selects:
 - 18.400J — Computability and Complexity Theory.
 - 18.410J — Design and Analysis of Algorithms.
 - 6.1020 — Software Construction (additional CS-area selection).
-- Four additional Course 18 subjects: 18.100P, 18.701, 18.330, and 18.204.
+- Four additional Course 18 subjects: 18.100P, 18.330, 18.300, and 18.204.
 - One additional Course 6 subject: 6.1910 — Computation Structures (12 units).
 
 The 6.100A subject is a 6-unit half-subject; do not treat the checklist as 14 full 12-unit subjects. The current 6.1010 prerequisite also requires 6.100B (or 16.C20[J]) after 6.100A, so 6.100B is included as uncounted prerequisite preparation in Weeks 5–8. See [[01 - Roadmap/Curriculum Audit]] and the official [18-C degree chart](https://catalog.mit.edu/degree-charts/mathematics-computer-science-course-18-c/).
@@ -49,6 +49,7 @@ The self-study versions include substantial written work, revision, oral present
 - Physics II and 6.1904 — prerequisites/corequisite preparation for 6.1910; not counted as selected major subjects.
 - 24.141 — Logic I, using the historical 24.241 Fall 2009 OCW materials (logic enrichment).
 - 18.05 — Introduction to Probability and Statistics (optional mathematics enrichment).
+- 18.701 — Algebra I (optional advanced algebra enrichment; not counted in the baseline because 18.06 is the selected linear algebra subject).
 - 6.1800 — Computer Systems Engineering (optional enrichment; alternative to 6.1020 only if the requirement mapping is intentionally changed).
 - 6.3900 — Introduction to Machine Learning (optional enrichment; alternative to 6.1020 only if the requirement mapping is intentionally changed).
 
