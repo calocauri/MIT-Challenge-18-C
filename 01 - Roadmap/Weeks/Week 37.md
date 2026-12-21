@@ -12,7 +12,8 @@ hours_target: 42
 **Courses:** 18.701
 
 ## Focus
-Group actions, rings/fields or syllabus-specific material
+Group actions, rings, fields and syllabus-specific advanced topics.
+
 
 ## Weekly outcomes
 - [ ] Complete assigned lectures/readings.
@@ -35,7 +36,7 @@ Group actions, rings/fields or syllabus-specific material
 | **Total** | | **0** | |
 
 ## Deliverables
-- [ ] Problem-set submission
+- [ ] Course deliverable submitted
 - [ ] Notes updated
 - [ ] Assessment or project milestone
 
