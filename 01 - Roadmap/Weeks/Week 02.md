@@ -2,31 +2,27 @@
 type: weekly-plan
 week: 2
 theme: "Conditionals, iteration, invariants, and simple program design; limits and continuity review."
-courses: "6.100A, 18.01"
+courses: "6.100A + 18.01"
 status: planned
 hours_target: 25
 ---
 
-# Week 02 — Programming foundations and calculus preparation
+# Week 02 — Programming foundations and calculus refresher
 
 **Courses:** [[02 - Courses/6.100A - Introduction to Computer Science and Programming]], [[02 - Courses/18.01 - Single Variable Calculus]]
 
 ## Focus
-
 Conditionals, iteration, invariants, and simple program design; limits and continuity review.
 
 ## Weekly outcomes
-
 - [ ] Complete assigned lectures and readings.
 - [ ] Solve problems independently before consulting solutions.
-- [ ] Write at least one proof, derivation, or technical explanation from memory.
-- [ ] Implement or verify a computational example where relevant.
+- [ ] Write explanations or derivations from memory.
+- [ ] Complete the week's programming or mathematical deliverable.
 - [ ] Update course notes and mistake log.
 - [ ] Complete retrieval practice and weekly review.
-- [ ] Complete the weekly problem set or written deliverable.
 
 ## Study log
-
 | Day | Focus | Hours | Notes |
 |---|---|---:|---|
 | Monday | Lecture and reading | 0 | |
@@ -38,13 +34,11 @@ Conditionals, iteration, invariants, and simple program design; limits and conti
 | **Total** | | **0 / 25** | |
 
 ## Deliverables
-
 - [ ] Weekly problem-set work
 - [ ] Notes and mistake log updated
 - [ ] Assessment or project milestone
 
 ## Weekly review
-
 - What can I now do without notes?
 - Which concept or proof remains difficult?
 - What mistake repeated?
