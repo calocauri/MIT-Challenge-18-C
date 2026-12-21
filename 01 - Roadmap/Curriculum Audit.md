@@ -78,7 +78,7 @@ The overall program must include at least five Course 18 subjects with a first d
 - The current chart and catalog are authoritative for subject numbers, prerequisites, units, and approved substitutions.
 - An older OCW edition can be a learning resource, but is not automatically identical to the current MIT subject.
 - The current Course 18-C chart lists 18.062J or 18.200 (including 18.200A), 18.400J or 18.404, and the current CS options. This plan selects one option from each group; it does not claim that all alternatives are required.
-- 18.701 is being used as an additional algebra subject, not as the linear algebra substitute, because this plan selects 18.06.
+- 18.701 is retained as optional enrichment, not counted as a restricted elective, because it is also an approved alternative to 18.06 and may create unnecessary content-overlap ambiguity.
 - 18.204 is retained as a CI-M subject. Logic I (24.141/24.241) is separate enrichment and does not replace it.
 
 ## Scope boundary
