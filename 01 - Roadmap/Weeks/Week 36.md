@@ -1,18 +1,19 @@
 ---
 type: weekly-plan
 week: 36
-theme: "Systems/algebra checkpoint"
-courses: "6.1800, 18.701"
+theme: "Algebra I checkpoint"
+courses: "18.701"
 status: planned
 hours_target: 42
 ---
 
-# Week 36 — Systems/algebra checkpoint
+# Week 36 — Algebra I checkpoint
 
 **Courses:** 6.1800, 18.701
 
 ## Focus
-Systems exam; algebra proof assessment
+Timed proof assessment and consolidation of groups and algebraic structures.
+
 
 ## Weekly outcomes
 - [ ] Complete assigned lectures/readings.
@@ -35,7 +36,7 @@ Systems exam; algebra proof assessment
 | **Total** | | **0** | |
 
 ## Deliverables
-- [ ] Problem-set submission
+- [ ] Course deliverable submitted
 - [ ] Notes updated
 - [ ] Assessment or project milestone
 
