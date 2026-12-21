@@ -1,48 +1,54 @@
 ---
 type: weekly-plan
 week: 3
-theme: "Integration and series"
-courses: "18.01, 6.100A"
+theme: "Functions, recursion basics, testing, and debugging; derivatives and applications review."
+courses: "6.100A, 18.01"
 status: planned
-hours_target: 42
+hours_target: 25
 ---
 
-# Week 03 — Integration and series
+# Week 03 — Programming foundations and calculus preparation
 
-**Courses:** 18.01, 6.100A
+**Courses:** [[02 - Courses/6.100A - Introduction to Computer Science and Programming]], [[02 - Courses/18.01 - Single Variable Calculus]]
 
 ## Focus
-Definite integrals; sequences/series overview; functions and testing
+
+Functions, recursion basics, testing, and debugging; derivatives and applications review.
 
 ## Weekly outcomes
-- [ ] Complete assigned lectures/readings.
-- [ ] Complete the week's problem-set work.
-- [ ] Write at least one explanation or proof from memory.
-- [ ] Complete a retrieval-practice session.
+
+- [ ] Complete assigned lectures and readings.
+- [ ] Solve problems independently before consulting solutions.
+- [ ] Write at least one proof, derivation, or technical explanation from memory.
+- [ ] Implement or verify a computational example where relevant.
 - [ ] Update course notes and mistake log.
-- [ ] Complete weekly review.
+- [ ] Complete retrieval practice and weekly review.
+- [ ] Complete the weekly problem set or written deliverable.
 
 ## Study log
 
 | Day | Focus | Hours | Notes |
 |---|---|---:|---|
-| Monday | Mathematics | 0 | |
-| Tuesday | Programming | 0 | |
-| Wednesday | Mathematics | 0 | |
-| Thursday | Computer science | 0 | |
-| Friday | Integration | 0 | |
-| Saturday | Assessment/project | 0 | |
-| **Total** | | **0** | |
+| Monday | Lecture and reading | 0 | |
+| Tuesday | Problem solving | 0 | |
+| Wednesday | Lecture and examples | 0 | |
+| Thursday | Problem set / proofs | 0 | |
+| Friday | Implementation / writing | 0 | |
+| Saturday | Assessment and review | 0 | |
+| **Total** | | **0 / 25** | |
 
 ## Deliverables
-- [ ] Problem-set submission
-- [ ] Notes updated
+
+- [ ] Weekly problem-set work
+- [ ] Notes and mistake log updated
 - [ ] Assessment or project milestone
 
 ## Weekly review
-- What did I learn?
-- What remains unclear?
-- What will I review next week?
+
+- What can I now do without notes?
+- Which concept or proof remains difficult?
+- What mistake repeated?
+- Should I advance, remediate, or extend?
 - Actual hours:
 - Assessment score:
-- Decision: advance / remediate / defer
+- Decision:
