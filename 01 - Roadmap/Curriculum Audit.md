@@ -42,11 +42,12 @@ The current chart specifies: (1) foundational subjects 18.03 and one linear alge
 | 18.330 — Introduction to Numerical Analysis | Proposed restricted elective; add full course materials and assessments |
 | 18.204 — Undergraduate Seminar in Discrete Mathematics | Restricted elective; CI-M Option A; self-designed seminar format if complete OCW materials are unavailable |
 
-These are intended to be four distinct Course 18 subjects. 18.100P carries 15 units in the catalog; the degree chart lists it as an eligible CI-M subject. Confirm the applicable unit treatment and enrollment rules against the current chart before treating this as formal credit equivalence.
+These are intended to be four distinct Course 18 subjects. The catalog lists 18.100P as 15 units, 18.204 as 12 units, and 18.330 as 12 units; all meet the subject-size threshold in the chart. 18.701 is also selected as an additional Course 18 subject, not as the linear algebra option. These are self-study mappings, not formal credit equivalencies.
 
 ### C. One additional Course 6 subject
 
-- **6.1910 — Computation Structures** is selected as the additional Course 6 subject (subject to confirming its current catalog unit value is at least 12).
+- **6.1910 — Computation Structures** is selected as the additional Course 6 subject; the current catalog lists it as 4-0-8 units (12 total), satisfying the minimum.
+- Prerequisite bridge: the current catalog lists 6.100A, Physics II, and 6.1903 or 6.1904 (or instructor permission) as prerequisites. Physics II and 6.1903/6.1904 are not part of the departmental 18-C subject list here, so study the relevant physics and low-level C/assembly material as uncounted preparation before attempting 6.1910.
 - 6.1800 and 6.3900 remain optional enrichment subjects in this vault; they are not counted in the 14-subject baseline.
 
 ## CI-M communication requirement
