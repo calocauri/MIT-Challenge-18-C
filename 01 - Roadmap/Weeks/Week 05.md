@@ -1,48 +1,54 @@
 ---
 type: weekly-plan
 week: 5
-theme: "Linear algebra foundations"
-courses: "18.06, 18.02"
+theme: "Vectors, geometry in R²/R³, partial derivatives, and gradients."
+courses: "18.02"
 status: planned
-hours_target: 42
+hours_target: 25
 ---
 
-# Week 05 — Linear algebra foundations
+# Week 05 — Multivariable calculus preparation
 
-**Courses:** 18.06, 18.02
+**Courses:** [[02 - Courses/18.02 - Multivariable Calculus]]
 
 ## Focus
-Vectors, matrices, systems; partial derivatives and multivariable review
+
+Vectors, geometry in R²/R³, partial derivatives, and gradients.
 
 ## Weekly outcomes
-- [ ] Complete assigned lectures/readings.
-- [ ] Complete the week's problem-set work.
-- [ ] Write at least one explanation or proof from memory.
-- [ ] Complete a retrieval-practice session.
+
+- [ ] Complete assigned lectures and readings.
+- [ ] Solve problems independently before consulting solutions.
+- [ ] Write at least one proof, derivation, or technical explanation from memory.
+- [ ] Implement or verify a computational example where relevant.
 - [ ] Update course notes and mistake log.
-- [ ] Complete weekly review.
+- [ ] Complete retrieval practice and weekly review.
+- [ ] Complete the weekly problem set or written deliverable.
 
 ## Study log
 
 | Day | Focus | Hours | Notes |
 |---|---|---:|---|
-| Monday | Mathematics | 0 | |
-| Tuesday | Programming | 0 | |
-| Wednesday | Mathematics | 0 | |
-| Thursday | Computer science | 0 | |
-| Friday | Integration | 0 | |
-| Saturday | Assessment/project | 0 | |
-| **Total** | | **0** | |
+| Monday | Lecture and reading | 0 | |
+| Tuesday | Problem solving | 0 | |
+| Wednesday | Lecture and examples | 0 | |
+| Thursday | Problem set / proofs | 0 | |
+| Friday | Implementation / writing | 0 | |
+| Saturday | Assessment and review | 0 | |
+| **Total** | | **0 / 25** | |
 
 ## Deliverables
-- [ ] Problem-set submission
-- [ ] Notes updated
+
+- [ ] Weekly problem-set work
+- [ ] Notes and mistake log updated
 - [ ] Assessment or project milestone
 
 ## Weekly review
-- What did I learn?
-- What remains unclear?
-- What will I review next week?
+
+- What can I now do without notes?
+- Which concept or proof remains difficult?
+- What mistake repeated?
+- Should I advance, remediate, or extend?
 - Actual hours:
 - Assessment score:
-- Decision: advance / remediate / defer
+- Decision:
