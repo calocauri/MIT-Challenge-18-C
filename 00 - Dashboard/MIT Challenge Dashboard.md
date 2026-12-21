@@ -54,6 +54,15 @@ WHERE type = "course" AND (ci_m = "Option A" OR ci_m = "Option B")
 SORT requirement_order ASC
 ```
 
+### Prerequisite preparation — not counted as separate 18-C requirements
+
+```dataview
+TABLE course_code AS "Subject", course_name AS "Course", requirement_detail AS "Role", weeks AS "Schedule"
+FROM "02 - Courses"
+WHERE type = "course" AND requirement_group = "Prerequisite preparation"
+SORT requirement_order ASC
+```
+
 ### Enrichment — not counted toward the 18-C departmental baseline
 
 ```dataview
