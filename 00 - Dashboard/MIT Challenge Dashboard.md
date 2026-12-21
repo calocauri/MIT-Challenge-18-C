@@ -30,6 +30,7 @@ TABLE WITHOUT ID
   requirement_group AS "Academic requirement",
   course_code AS "Subject",
   course_name AS "Course",
+  units AS "Units",
   requirement_detail AS "How it counts",
   ci_m AS "CI-M",
   status AS "Progress"
