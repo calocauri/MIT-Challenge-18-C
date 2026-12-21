@@ -1,48 +1,31 @@
 ---
 type: weekly-plan
 week: 41
-theme: "Discrete mathematics seminar"
-courses: "18.204"
+theme: "Logic I consolidation and proof portfolio"
+courses: "24.141"
 status: planned
 hours_target: 42
 ---
 
-# Week 41 — Discrete mathematics seminar
+# Week 41 — Logic I consolidation and proof portfolio
 
-**Courses:** 18.204
+**Course:** [[02 - Courses/24.141 - Logic I]]
 
 ## Focus
-Choose a focused topic; read papers/notes; formulate a question
+Consolidate formal logic and proof-writing; complete the course's final timed assessment and reflect on applications to mathematics and theoretical computer science.
 
-## Weekly outcomes
-- [ ] Complete assigned lectures/readings.
-- [ ] Complete the week's problem-set work.
-- [ ] Write at least one explanation or proof from memory.
-- [ ] Complete a retrieval-practice session.
-- [ ] Update course notes and mistake log.
-- [ ] Complete weekly review.
-
-## Study log
-
-| Day | Focus | Hours | Notes |
-|---|---|---:|---|
-| Monday | Mathematics | 0 | |
-| Tuesday | Programming | 0 | |
-| Wednesday | Mathematics | 0 | |
-| Thursday | Computer science | 0 | |
-| Friday | Integration | 0 | |
-| Saturday | Assessment/project | 0 | |
-| **Total** | | **0** | |
+## Tasks
+- [ ] Review sentential logic: translation, truth tables, validity, entailment.
+- [ ] Review formal derivations and mathematical induction.
+- [ ] Review predicate logic: quantifiers, scope, identity, and interpretations.
+- [ ] Review soundness and completeness at the level covered in the OCW course.
+- [ ] Rework previously incorrect problem-set questions.
+- [ ] Complete a timed cumulative assessment.
+- [ ] Select and polish at least four proofs for the portfolio.
+- [ ] Write a short reflection on how logic supports algorithm correctness and computability proofs.
 
 ## Deliverables
-- [ ] Problem-set submission
-- [ ] Notes updated
-- [ ] Assessment or project milestone
-
-## Weekly review
-- What did I learn?
-- What remains unclear?
-- What will I review next week?
-- Actual hours:
-- Assessment score:
-- Decision: advance / remediate / defer
+- [ ] Cumulative assessment
+- [ ] Proof portfolio
+- [ ] Reflection
+- [ ] Weekly review
