@@ -1,47 +1,47 @@
 ---
 type: weekly-plan
 week: 89
-theme: "Numerical differentiation, integration, and error estimates."
-courses: "18.330"
+theme: "Maxwell's equations overview and mixed Physics II problem solving; C-to-assembly translation."
+courses: "Physics II + 6.1904"
 status: planned
 hours_target: 25
 ---
 
-# Week 89 — Introduction to Numerical Analysis
+# Week 89 — Physics II and C/assembly prerequisite bridge
 
-**Courses:** [[02 - Courses/18.330 - Introduction to Numerical Analysis]]
+**Courses / bridge:** [[01 - Roadmap/6.1910 Prerequisite Bridge]]
 
 ## Focus
-Numerical differentiation, integration, and error estimates.
+Maxwell's equations overview and mixed Physics II problem solving; C-to-assembly translation.
 
 ## Weekly outcomes
-- [ ] Complete assigned lectures and readings.
-- [ ] Solve the week's problems independently.
-- [ ] Develop a proof, mathematical exposition, or research note.
-- [ ] Complete the scheduled written/oral communication milestone.
-- [ ] Update course notes, bibliography, and mistake log.
+- [ ] Complete assigned readings and lectures.
+- [ ] Solve the week's technical problems independently.
+- [ ] Complete the programming or physics exercises.
+- [ ] Explain the key derivation or architecture concept from memory.
+- [ ] Update notes and mistake log.
 - [ ] Complete retrieval practice and weekly review.
 
 ## Study log
 | Day | Focus | Hours | Notes |
 |---|---|---:|---|
-| Monday | Reading and lecture | 0 | |
-| Tuesday | Proofs / problem solving | 0 | |
-| Wednesday | Reading and source analysis | 0 | |
-| Thursday | Writing / derivations | 0 | |
-| Friday | Presentation / revision | 0 | |
+| Monday | Lecture and reading | 0 | |
+| Tuesday | Problem solving | 0 | |
+| Wednesday | Lecture and examples | 0 | |
+| Thursday | Problem set / proofs | 0 | |
+| Friday | Implementation / lab | 0 | |
 | Saturday | Assessment and review | 0 | |
 | **Total** | | **0 / 25** | |
 
 ## Deliverables
-- [ ] Weekly problem-set or seminar work
-- [ ] Written communication / proof milestone
+- [ ] Weekly problem-set or lab work
 - [ ] Notes and mistake log updated
+- [ ] Readiness milestone
 
 ## Weekly review
-- What can I now explain rigorously?
-- Which proof or source remains difficult?
-- What feedback did I receive and how will I use it?
+- What can I now do without notes?
+- Which concept or implementation remains difficult?
+- What mistake repeated?
 - Should I advance, remediate, or extend?
 - Actual hours:
 - Assessment score:
