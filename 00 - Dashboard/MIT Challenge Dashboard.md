@@ -107,6 +107,10 @@ WHERE type = "project"
 SORT start_week ASC
 ```
 
+## Prerequisite bridge
+
+Before 6.1910, complete [[01 - Roadmap/6.1910 Prerequisite Bridge]]. The current catalog expects Physics II and a C/assembly corequisite; these are preparation, not additional 18-C major requirements.
+
 ## Current week and calendar
 
 Open [[01 - Roadmap/Program Settings|Program Settings]] to set or change the start date. Use [[01 - Roadmap/104-Week Calendar|104-Week Calendar]] to locate the current phase.
