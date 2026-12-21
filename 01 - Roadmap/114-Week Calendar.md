@@ -144,12 +144,12 @@ The schedule is relative. Set the start date in [[Program Settings]]. At approxi
 | 85–90 | Physics II + 6.1904 | Uncounted prerequisite bridge for 6.1910 |
 | 91–96 | 6.1910 | Additional Course 6 subject |
 | 97–102 | 18.330 | Course 18 restricted elective |
-| 103–108 | 18.701 | Course 18 restricted elective |
+| 103–108 | 18.300 | Course 18 restricted elective |
 | 109–114 | 18.204 | Course 18 restricted elective and CI-M Option A |
 
 ## Enrichment
 
 - 24.141 Logic I (historical OCW package 24.241) can be studied lightly alongside weeks 109–114, after discrete mathematics and proof-based subjects.
-- 18.05, 6.1800, and 6.3900 are optional enrichment or alternative choices; they are not part of the selected baseline unless the curriculum mapping is deliberately changed.
+- 18.05, 18.701, 6.1800, and 6.3900 are optional enrichment or alternative choices; they are not part of the selected baseline unless the curriculum mapping is deliberately changed.
 - If Physics II is already completed, use a diagnostic to shorten or skip the Physics II portion of weeks 85–90; retain the 6.1904 C/assembly preparation.
 - The calendar does not imply that a self-study activity awards MIT units or CI-M credit.
