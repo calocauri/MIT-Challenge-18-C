@@ -1,18 +1,19 @@
 ---
 type: weekly-plan
 week: 34
-theme: "Systems performance"
-courses: "6.1800"
+theme: "Numerical methods and error analysis"
+courses: "18.330"
 status: planned
 hours_target: 42
 ---
 
-# Week 34 — Systems performance
+# Week 34 — Numerical methods and error analysis
 
 **Courses:** 6.1800
 
 ## Focus
-Performance, resource management, reliability, security concepts
+Numerical linear algebra, interpolation, least squares, numerical integration and convergence.
+
 
 ## Weekly outcomes
 - [ ] Complete assigned lectures/readings.
@@ -35,7 +36,7 @@ Performance, resource management, reliability, security concepts
 | **Total** | | **0** | |
 
 ## Deliverables
-- [ ] Problem-set submission
+- [ ] Course deliverable submitted
 - [ ] Notes updated
 - [ ] Assessment or project milestone
 
