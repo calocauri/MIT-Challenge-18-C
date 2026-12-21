@@ -1,33 +1,48 @@
 ---
 type: weekly-plan
 week: 25
-theme: "Automata, formal languages, and logical specification"
-courses: "18.400J, 24.141"
+theme: "First-order differential equations and modeling."
+courses: "18.03"
 status: planned
-hours_target: 42
+hours_target: 25
 ---
 
-# Week 25 — Automata, formal languages, and logical specification
+# Week 25 — Differential equations
 
-**Courses:** 18.400J, [[02 - Courses/24.141 - Logic I]]
+**Courses:** [[02 - Courses/32]]
 
 ## Focus
-Finite automata, regular languages, grammars; use predicates and quantifiers to state properties of strings, languages, and machines.
-
-## Logic reinforcement
-- Express properties of strings and transitions with quantified statements.
-- Identify assumptions and conclusions in correctness arguments.
-- Distinguish a statement from its converse and contrapositive.
-- Use precise definitions when describing a language or machine.
+First-order differential equations and modeling.
 
 ## Weekly outcomes
-- [ ] Complete assigned theory-of-computation lectures/readings.
-- [ ] Solve automata and formal-language problems.
-- [ ] Write two logically explicit proofs or counterexamples.
-- [ ] Annotate one proof with its assumptions, quantifiers, and inference steps.
-- [ ] Update mistake log and weekly review.
+- [ ] Complete assigned lectures and readings.
+- [ ] Solve problems independently before consulting solutions.
+- [ ] Write at least one proof, derivation, or technical explanation from memory.
+- [ ] Implement or verify a computational example where relevant.
+- [ ] Update course notes and mistake log.
+- [ ] Complete retrieval practice and weekly review.
+
+## Study log
+| Day | Focus | Hours | Notes |
+|---|---|---:|---|
+| Monday | Lecture and reading | 0 | |
+| Tuesday | Problem solving | 0 | |
+| Wednesday | Lecture and examples | 0 | |
+| Thursday | Problem set / proofs | 0 | |
+| Friday | Implementation / writing | 0 | |
+| Saturday | Assessment and review | 0 | |
+| **Total** | | **0 / 25** | |
 
 ## Deliverables
-- [ ] Automata problem set
-- [ ] Two annotated proofs
-- [ ] Weekly review
+- [ ] Weekly problem-set work
+- [ ] Notes and mistake log updated
+- [ ] Assessment or project milestone
+
+## Weekly review
+- What can I now do without notes?
+- Which concept or proof remains difficult?
+- What mistake repeated?
+- Should I advance, remediate, or extend?
+- Actual hours:
+- Assessment score:
+- Decision:
