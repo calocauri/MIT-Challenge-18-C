@@ -1,31 +1,48 @@
 ---
 type: weekly-plan
 week: 41
-theme: "Logic I consolidation and proof portfolio"
-courses: "24.141"
+theme: "Asymptotic notation, correctness, and loop invariants."
+courses: "6.1210"
 status: planned
-hours_target: 42
+hours_target: 25
 ---
 
-# Week 41 — Logic I consolidation and proof portfolio
+# Week 41 — Introduction to Algorithms
 
-**Course:** [[02 - Courses/24.141 - Logic I]]
+**Courses:** [[02 - Courses/6.1210 - Introduction to Algorithms]]
 
 ## Focus
-Consolidate formal logic and proof-writing; complete the course's final timed assessment and reflect on applications to mathematics and theoretical computer science.
+Asymptotic notation, correctness, and loop invariants.
 
-## Tasks
-- [ ] Review sentential logic: translation, truth tables, validity, entailment.
-- [ ] Review formal derivations and mathematical induction.
-- [ ] Review predicate logic: quantifiers, scope, identity, and interpretations.
-- [ ] Review soundness and completeness at the level covered in the OCW course.
-- [ ] Rework previously incorrect problem-set questions.
-- [ ] Complete a timed cumulative assessment.
-- [ ] Select and polish at least four proofs for the portfolio.
-- [ ] Write a short reflection on how logic supports algorithm correctness and computability proofs.
+## Weekly outcomes
+- [ ] Complete assigned lectures and readings.
+- [ ] Solve algorithmic problems independently.
+- [ ] Prove correctness and analyze time/space complexity.
+- [ ] Implement representative algorithms and test edge cases.
+- [ ] Update course notes and mistake log.
+- [ ] Complete retrieval practice and weekly review.
+
+## Study log
+| Day | Focus | Hours | Notes |
+|---|---|---:|---|
+| Monday | Lecture and reading | 0 | |
+| Tuesday | Algorithm problems | 0 | |
+| Wednesday | Lecture and examples | 0 | |
+| Thursday | Proofs and analysis | 0 | |
+| Friday | Implementation | 0 | |
+| Saturday | Assessment and review | 0 | |
+| **Total** | | **0 / 25** | |
 
 ## Deliverables
-- [ ] Cumulative assessment
-- [ ] Proof portfolio
-- [ ] Reflection
-- [ ] Weekly review
+- [ ] Problem-set submission
+- [ ] Correctness proof and complexity analysis
+- [ ] Implementation and tests
+
+## Weekly review
+- What can I now do without notes?
+- Which proof or algorithm remains difficult?
+- What mistake repeated?
+- Should I advance, remediate, or extend?
+- Actual hours:
+- Assessment score:
+- Decision:
