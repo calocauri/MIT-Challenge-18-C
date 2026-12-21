@@ -38,6 +38,12 @@ Continuum models, conservation laws, and derivation of PDEs.
 - [ ] PDE derivation or modeling milestone
 - [ ] Notes and mistake log updated
 
+
+## Capstone milestone
+
+- [ ] Capstone milestone: formulate the continuum/PDE model, assumptions, initial/boundary conditions, and analytical expectations.
+- [ ] Update [[05 - Projects/06 - Capstone_ Computational Mathematics Laboratory]].
+
 ## Weekly review
 - What can I now derive and explain without notes?
 - Which model or proof remains difficult?
