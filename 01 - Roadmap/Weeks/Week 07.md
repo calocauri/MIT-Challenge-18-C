@@ -1,48 +1,36 @@
 ---
 type: weekly-plan
 week: 7
-theme: "Vector spaces and proof"
-courses: "18.06, 18.062J"
+theme: "Vector spaces, formal derivations, and induction"
+courses: "18.06, 18.062J, 24.141"
 status: planned
 hours_target: 42
 ---
 
-# Week 07 — Vector spaces and proof
+# Week 07 — Vector spaces, formal derivations, and induction
 
-**Courses:** 18.06, 18.062J
+**Courses:** 18.06, 18.062J, [[02 - Courses/24.141 - Logic I]]
 
 ## Focus
-Subspaces, basis, dimension; induction and contradiction
+Subspaces, basis, dimension; formal derivations in sentential logic; mathematical induction and introductory metatheory.
+
+## Logic I study block
+- Practice formal derivations in sentential logic.
+- Prove short theorems using the course's derivation rules.
+- Study mathematical induction as a proof technique.
+- Understand, at an introductory level, what soundness and completeness say about a proof system.
+- Keep syntax (what can be derived) distinct from semantics (what is true under interpretations).
 
 ## Weekly outcomes
-- [ ] Complete assigned lectures/readings.
-- [ ] Complete the week's problem-set work.
-- [ ] Write at least one explanation or proof from memory.
-- [ ] Complete a retrieval-practice session.
+- [ ] Complete assigned 18.06 / 18.062J lectures and problem-set work.
+- [ ] Complete Logic I derivation exercises.
+- [ ] Write one induction proof and one formal derivation from memory.
+- [ ] Explain the difference between validity and derivability.
 - [ ] Update course notes and mistake log.
 - [ ] Complete weekly review.
 
-## Study log
-
-| Day | Focus | Hours | Notes |
-|---|---|---:|---|
-| Monday | Mathematics | 0 | |
-| Tuesday | Programming | 0 | |
-| Wednesday | Mathematics | 0 | |
-| Thursday | Computer science | 0 | |
-| Friday | Integration | 0 | |
-| Saturday | Assessment/project | 0 | |
-| **Total** | | **0** | |
-
 ## Deliverables
-- [ ] Problem-set submission
-- [ ] Notes updated
-- [ ] Assessment or project milestone
-
-## Weekly review
-- What did I learn?
-- What remains unclear?
-- What will I review next week?
-- Actual hours:
-- Assessment score:
-- Decision: advance / remediate / defer
+- [ ] Linear algebra/discrete problem-set submission
+- [ ] Formal derivation set
+- [ ] One induction proof
+- [ ] Weekly review
