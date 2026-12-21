@@ -14,9 +14,9 @@ The schedule is relative. Add actual dates after setting your start date in [[Pr
 | 03 | Integration and series | [[Week 03]] |
 | 04 | Calculus readiness checkpoint | [[Week 04]] |
 | 05 | Linear algebra foundations | [[Week 05]] |
-| 06 | Linear transformations | [[Week 06]] |
-| 07 | Vector spaces and proof | [[Week 07]] |
-| 08 | Linear algebra/discrete checkpoint | [[Week 08]] |
+| 06 | Linear transformations + Logic I: sentential logic | [[Week 06]] |
+| 07 | Vector spaces + Logic I: derivations and induction | [[Week 07]] |
+| 08 | Linear algebra/discrete checkpoint + Logic I: predicate logic | [[Week 08]] |
 | 09 | Differential equations I | [[Week 09]] |
 | 10 | Differential equations II | [[Week 10]] |
 | 11 | Programming design | [[Week 11]] |
@@ -33,10 +33,10 @@ The schedule is relative. Add actual dates after setting your start date in [[Pr
 | 22 | Advanced algorithms | [[Week 22]] |
 | 23 | Algorithm applications | [[Week 23]] |
 | 24 | Advanced algorithms checkpoint | [[Week 24]] |
-| 25 | Automata and formal languages | [[Week 25]] |
-| 26 | Computability | [[Week 26]] |
-| 27 | Complexity theory | [[Week 27]] |
-| 28 | Theory checkpoint | [[Week 28]] |
+| 25 | Automata and formal languages + logic reinforcement | [[Week 25]] |
+| 26 | Computability + proof structure | [[Week 26]] |
+| 27 | Complexity theory + proof structure | [[Week 27]] |
+| 28 | Theory checkpoint + logic reinforcement | [[Week 28]] |
 | 29 | Software construction | [[Week 29]] |
 | 30 | Software engineering project | [[Week 30]] |
 | 31 | Computation structures bridge | [[Week 31]] |
@@ -49,7 +49,7 @@ The schedule is relative. Add actual dates after setting your start date in [[Pr
 | 38 | Machine learning foundations | [[Week 38]] |
 | 39 | Machine learning methods | [[Week 39]] |
 | 40 | ML/algebra checkpoint | [[Week 40]] |
-| 41 | Discrete mathematics seminar | [[Week 41]] |
+| 41 | Logic I consolidation and proof portfolio | [[Week 41]] |
 | 42 | Capstone proposal | [[Week 42]] |
 | 43 | Capstone implementation | [[Week 43]] |
 | 44 | Capstone analysis | [[Week 44]] |
