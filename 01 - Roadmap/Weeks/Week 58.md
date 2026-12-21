@@ -1,18 +1,18 @@
 ---
 type: weekly-plan
 week: 58
-theme: "Advanced graph algorithms and shortest-path methods."
-courses: "18.410J"
+theme: "Differentiation, mean value theorem, and applications."
+courses: "18.100P"
 status: planned
 hours_target: 25
 ---
 
-# Week 58 — Design and Analysis of Algorithms
+# Week 58 — Real Analysis — CI-M Option B
 
-**Courses:** [[02 - Courses/64]]
+**Courses:** [[02 - Courses/18.100P - Real Analysis]]
 
 ## Focus
-Advanced graph algorithms and shortest-path methods.
+Differentiation, mean value theorem, and applications.
 
 ## Weekly outcomes
 - [ ] Complete assigned lectures and readings.
