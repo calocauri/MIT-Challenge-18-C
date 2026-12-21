@@ -14,22 +14,20 @@ Build a rigorous, balanced self-study curriculum aligned with the **departmental
 
 This is an independent curriculum. It does not grant MIT credit, constitute admission to MIT, or reproduce the full bachelor's degree and its General Institute Requirements.
 
-## Departmental 14-subject baseline
+## Departmental curriculum structure
 
-The current Course 18-C chart contains 14 departmental subjects: six required subjects, one selection from each of three groups, and five restricted electives.
+The current Course 18-C chart is organized into foundational mathematics, discrete mathematics, computation and algorithms, one additional computer-science area, four additional Course 18 restricted electives, and one additional Course 6 subject. It is not best represented as 14 full subjects because 6.100A is a 6-unit half-subject.
 
-### Six required subjects
+### Foundational and computation-and-algorithms subjects
 - 18.03 — Differential Equations
 - 18.06 — Linear Algebra
-- 6.100A — Introduction to Computer Science and Programming
+- 18.062J — Mathematics for Computer Science (selected discrete mathematics option)
+- 6.100A — Introduction to Computer Science Programming in Python (6 units)
 - 6.1010 — Fundamentals of Programming
 - 6.1210 — Introduction to Algorithms
-- 18.410J — Design and Analysis of Algorithms
-
-### One selection from each group
-- 18.062J — Mathematics for Computer Science
 - 18.400J — Computability and Complexity Theory
-- 6.1020 — Software Construction
+- 18.410J — Design and Analysis of Algorithms
+- 6.1020 — Software Construction (selected additional CS-area option)
 
 ### Four additional Course 18 subjects
 - 18.100P — Real Analysis (also selected as CI-M Option B)
@@ -40,7 +38,7 @@ The current Course 18-C chart contains 14 departmental subjects: six required su
 ### One additional Course 6 subject
 - 6.1910 — Computation Structures (verify current catalog unit value; selected as the additional Course 6 subject)
 
-See [[01 - Roadmap/Curriculum Audit]] for the category-by-category mapping and caveats.
+See [[01 - Roadmap/Curriculum Audit]] for the category-by-category mapping, units, and caveats.
 
 ## CI-M communication experiences
 
