@@ -9,7 +9,7 @@ weekly_hours_target: 25
 
 # MIT Challenge 18-C
 
-> A two-year independent self-study curriculum aligned with the departmental structure of MIT Course 18-C. It does not award MIT credit or reproduce the full SB degree and its General Institute Requirements.
+> An approximately 26-month independent self-study curriculum aligned with the departmental structure of MIT Course 18-C. It does not award MIT credit or reproduce the full SB degree and its General Institute Requirements.
 
 ## At a glance
 
@@ -138,7 +138,7 @@ Open [[01 - Roadmap/Program Settings|Program Settings]] to set or change the sta
 
 - [[01 - Roadmap/Program Specification|Program Specification]]
 - [[01 - Roadmap/Curriculum Audit|Curriculum Audit]]
-- [[01 - Roadmap/104-Week Calendar|104-Week Calendar]]
+- [[01 - Roadmap/114-Week Calendar|114-Week Calendar]]
 - [[01 - Roadmap/Weekly Study System|Weekly Study System]]
 - [[02 - Courses/Course Index|Course Index]]
 - [[06 - Knowledge Base/Knowledge Base Index|Knowledge Base]]
