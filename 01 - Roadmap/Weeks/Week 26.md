@@ -1,48 +1,33 @@
 ---
 type: weekly-plan
 week: 26
-theme: "Computability"
-courses: "18.400J"
+theme: "Computability and proof structure"
+courses: "18.400J, 24.141"
 status: planned
 hours_target: 42
 ---
 
-# Week 26 — Computability
+# Week 26 — Computability and proof structure
 
-**Courses:** 18.400J
+**Courses:** 18.400J, [[02 - Courses/24.141 - Logic I]]
 
 ## Focus
-Turing machines, decidability, reductions
+Turing machines, decidability, reductions; formalize proof assumptions and use contradiction and induction carefully.
+
+## Logic reinforcement
+- Identify the exact proposition being proved in a decidability argument.
+- Separate definitions, lemmas, and conclusions.
+- Practice proof by contradiction and contrapositive.
+- Use quantified statements precisely when defining a machine's behavior.
 
 ## Weekly outcomes
-- [ ] Complete assigned lectures/readings.
-- [ ] Complete the week's problem-set work.
-- [ ] Write at least one explanation or proof from memory.
-- [ ] Complete a retrieval-practice session.
-- [ ] Update course notes and mistake log.
-- [ ] Complete weekly review.
-
-## Study log
-
-| Day | Focus | Hours | Notes |
-|---|---|---:|---|
-| Monday | Mathematics | 0 | |
-| Tuesday | Programming | 0 | |
-| Wednesday | Mathematics | 0 | |
-| Thursday | Computer science | 0 | |
-| Friday | Integration | 0 | |
-| Saturday | Assessment/project | 0 | |
-| **Total** | | **0** | |
+- [ ] Complete assigned computability lectures/readings.
+- [ ] Solve Turing-machine and decidability problems.
+- [ ] Write at least two complete proofs with explicit logical structure.
+- [ ] Annotate one reduction proof, identifying each implication.
+- [ ] Update mistake log and weekly review.
 
 ## Deliverables
-- [ ] Problem-set submission
-- [ ] Notes updated
-- [ ] Assessment or project milestone
-
-## Weekly review
-- What did I learn?
-- What remains unclear?
-- What will I review next week?
-- Actual hours:
-- Assessment score:
-- Decision: advance / remediate / defer
+- [ ] Computability problem set
+- [ ] Annotated reduction proof
+- [ ] Weekly review
