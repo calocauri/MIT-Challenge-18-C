@@ -1,7 +1,7 @@
 ---
 type: weekly-plan
 week: 15
-theme: "Orthogonality, projections, least squares, and singular value decomposition."
+theme: "Systems of linear equations, elimination, pivots, and matrix operations."
 courses: "18.06"
 status: planned
 hours_target: 25
@@ -9,16 +9,16 @@ hours_target: 25
 
 # Week 15 — Linear algebra
 
-**Courses:** [[02 - Courses/16]]
+**Courses:** [[02 - Courses/18.06 - Linear Algebra]]
 
 ## Focus
-Orthogonality, projections, least squares, and singular value decomposition.
+Systems of linear equations, elimination, pivots, and matrix operations.
 
 ## Weekly outcomes
 - [ ] Complete assigned lectures and readings.
 - [ ] Solve problems independently before consulting solutions.
-- [ ] Write at least one proof, derivation, or technical explanation from memory.
-- [ ] Implement or verify a computational example where relevant.
+- [ ] Write explanations, derivations, or proofs from memory.
+- [ ] Complete the week's mathematical deliverable.
 - [ ] Update course notes and mistake log.
 - [ ] Complete retrieval practice and weekly review.
 
@@ -29,7 +29,7 @@ Orthogonality, projections, least squares, and singular value decomposition.
 | Tuesday | Problem solving | 0 | |
 | Wednesday | Lecture and examples | 0 | |
 | Thursday | Problem set / proofs | 0 | |
-| Friday | Implementation / writing | 0 | |
+| Friday | Derivations / applications | 0 | |
 | Saturday | Assessment and review | 0 | |
 | **Total** | | **0 / 25** | |
 
