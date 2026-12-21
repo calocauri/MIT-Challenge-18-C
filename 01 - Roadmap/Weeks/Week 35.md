@@ -1,24 +1,24 @@
 ---
 type: weekly-plan
 week: 35
-theme: "Recursion, trees, and recursive data processing."
-courses: "6.1010"
+theme: "Laplace transforms and initial-value problems."
+courses: "18.03"
 status: planned
 hours_target: 25
 ---
 
-# Week 35 — Fundamentals of programming
+# Week 35 — Differential equations
 
-**Courses:** [[02 - Courses/40]]
+**Courses:** [[02 - Courses/18.03 - Differential Equations]]
 
 ## Focus
-Recursion, trees, and recursive data processing.
+Laplace transforms and initial-value problems.
 
 ## Weekly outcomes
 - [ ] Complete assigned lectures and readings.
-- [ ] Solve problems independently before consulting solutions.
-- [ ] Write at least one proof, derivation, or technical explanation from memory.
-- [ ] Implement or verify a computational example where relevant.
+- [ ] Solve problems or programming exercises independently.
+- [ ] Write proofs, derivations, or technical explanations from memory.
+- [ ] Complete the week's modeling or programming deliverable.
 - [ ] Update course notes and mistake log.
 - [ ] Complete retrieval practice and weekly review.
 
@@ -40,7 +40,7 @@ Recursion, trees, and recursive data processing.
 
 ## Weekly review
 - What can I now do without notes?
-- Which concept or proof remains difficult?
+- Which concept or implementation remains difficult?
 - What mistake repeated?
 - Should I advance, remediate, or extend?
 - Actual hours:
