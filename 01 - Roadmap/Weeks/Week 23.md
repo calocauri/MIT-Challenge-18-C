@@ -1,48 +1,48 @@
 ---
 type: weekly-plan
 week: 23
-theme: "Algorithm applications"
-courses: "18.410J"
+theme: "Graphs, trees, connectivity, matchings, and graph arguments."
+courses: "18.062J"
 status: planned
-hours_target: 42
+hours_target: 25
 ---
 
-# Week 23 — Algorithm applications
+# Week 23 — Mathematics for Computer Science
 
-**Courses:** 18.410J
+**Courses:** [[02 - Courses/24]]
 
 ## Focus
-Optimization, graph algorithms, randomized or advanced topics per syllabus
+Graphs, trees, connectivity, matchings, and graph arguments.
 
 ## Weekly outcomes
-- [ ] Complete assigned lectures/readings.
-- [ ] Complete the week's problem-set work.
-- [ ] Write at least one explanation or proof from memory.
-- [ ] Complete a retrieval-practice session.
+- [ ] Complete assigned lectures and readings.
+- [ ] Solve problems independently before consulting solutions.
+- [ ] Write at least one proof, derivation, or technical explanation from memory.
+- [ ] Implement or verify a computational example where relevant.
 - [ ] Update course notes and mistake log.
-- [ ] Complete weekly review.
+- [ ] Complete retrieval practice and weekly review.
 
 ## Study log
-
 | Day | Focus | Hours | Notes |
 |---|---|---:|---|
-| Monday | Mathematics | 0 | |
-| Tuesday | Programming | 0 | |
-| Wednesday | Mathematics | 0 | |
-| Thursday | Computer science | 0 | |
-| Friday | Integration | 0 | |
-| Saturday | Assessment/project | 0 | |
-| **Total** | | **0** | |
+| Monday | Lecture and reading | 0 | |
+| Tuesday | Problem solving | 0 | |
+| Wednesday | Lecture and examples | 0 | |
+| Thursday | Problem set / proofs | 0 | |
+| Friday | Implementation / writing | 0 | |
+| Saturday | Assessment and review | 0 | |
+| **Total** | | **0 / 25** | |
 
 ## Deliverables
-- [ ] Problem-set submission
-- [ ] Notes updated
+- [ ] Weekly problem-set work
+- [ ] Notes and mistake log updated
 - [ ] Assessment or project milestone
 
 ## Weekly review
-- What did I learn?
-- What remains unclear?
-- What will I review next week?
+- What can I now do without notes?
+- Which concept or proof remains difficult?
+- What mistake repeated?
+- Should I advance, remediate, or extend?
 - Actual hours:
 - Assessment score:
-- Decision: advance / remediate / defer
+- Decision:
