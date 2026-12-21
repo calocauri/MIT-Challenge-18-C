@@ -1,48 +1,34 @@
 ---
 type: weekly-plan
 week: 28
-theme: "Theory checkpoint"
-courses: "18.400J"
+theme: "Theory checkpoint and Logic I consolidation"
+courses: "18.400J, 24.141"
 status: planned
 hours_target: 42
 ---
 
-# Week 28 — Theory checkpoint
+# Week 28 — Theory checkpoint and Logic I consolidation
 
-**Courses:** 18.400J
+**Courses:** 18.400J, [[02 - Courses/24.141 - Logic I]]
 
 ## Focus
-Proof-based exam and Turing-machine simulator
+Proof-based theory-of-computation exam; cumulative Logic I review.
+
+## Logic I reinforcement
+- Review truth tables, sentential derivations, quantifier translation, and predicate semantics.
+- Revisit errors from Weeks 6–8.
+- Complete a timed cumulative set using the OCW problem sets/exam material.
+- Add at least two proofs from the theory block to the Logic I proof portfolio.
 
 ## Weekly outcomes
-- [ ] Complete assigned lectures/readings.
-- [ ] Complete the week's problem-set work.
-- [ ] Write at least one explanation or proof from memory.
-- [ ] Complete a retrieval-practice session.
-- [ ] Update course notes and mistake log.
+- [ ] Complete theory-of-computation checkpoint.
+- [ ] Complete timed Logic I retrieval assessment.
+- [ ] Explain validity, derivability, soundness, and completeness accurately.
+- [ ] Review all unresolved errors.
 - [ ] Complete weekly review.
 
-## Study log
-
-| Day | Focus | Hours | Notes |
-|---|---|---:|---|
-| Monday | Mathematics | 0 | |
-| Tuesday | Programming | 0 | |
-| Wednesday | Mathematics | 0 | |
-| Thursday | Computer science | 0 | |
-| Friday | Integration | 0 | |
-| Saturday | Assessment/project | 0 | |
-| **Total** | | **0** | |
-
 ## Deliverables
-- [ ] Problem-set submission
-- [ ] Notes updated
-- [ ] Assessment or project milestone
-
-## Weekly review
-- What did I learn?
-- What remains unclear?
-- What will I review next week?
-- Actual hours:
-- Assessment score:
-- Decision: advance / remediate / defer
+- [ ] Theory checkpoint
+- [ ] Logic I cumulative assessment
+- [ ] Proof portfolio updated
+- [ ] Weekly review
