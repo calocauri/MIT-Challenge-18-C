@@ -91,6 +91,10 @@ The 6.1910 prerequisite bridge (Physics II plus 6.1904-style C/assembly preparat
 | 103–108 | 18.701 algebra I |
 | 109–114 | 18.204 discrete mathematics seminar (CI-M Option A); optional Logic I alongside |
 
+## Capstone integration
+
+The Computational Mathematics Laboratory capstone is developed progressively during Weeks 79–114: proposal and architecture (79–84), computational core (91–96), numerical methods and experiments (97–102), continuum/PDE model (103–108), and final report and defense (109–114). It is a separate project from the 18.204 seminar deliverables, although the two may share a mathematical theme.
+
 ## Learning outcomes
 
 By the end of the challenge, aim to:
