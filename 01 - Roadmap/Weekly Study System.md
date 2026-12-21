@@ -23,7 +23,7 @@ type: guide
 - 4 hours: programming, mathematical writing, or project work.
 - 3 hours: retrieval practice, assessment, and review.
 
-The balance may change during a seminar or project week, but independent problem solving must remain the largest component.
+The balance may change during a seminar, prerequisite-bridge, or project week, but independent problem solving must remain the largest component. The plan now includes dedicated 6.100B and Physics II/C/assembly prerequisite blocks.
 
 ## Daily session template
 
