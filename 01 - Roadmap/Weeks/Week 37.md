@@ -1,24 +1,24 @@
 ---
 type: weekly-plan
 week: 37
-theme: "Search, sorting, and implementation trade-offs."
-courses: "6.1010"
+theme: "Numerical solutions, stability, and modeling project."
+courses: "18.03"
 status: planned
 hours_target: 25
 ---
 
-# Week 37 — Fundamentals of programming
+# Week 37 — Differential equations
 
-**Courses:** [[02 - Courses/40]]
+**Courses:** [[02 - Courses/18.03 - Differential Equations]]
 
 ## Focus
-Search, sorting, and implementation trade-offs.
+Numerical solutions, stability, and modeling project.
 
 ## Weekly outcomes
 - [ ] Complete assigned lectures and readings.
-- [ ] Solve problems independently before consulting solutions.
-- [ ] Write at least one proof, derivation, or technical explanation from memory.
-- [ ] Implement or verify a computational example where relevant.
+- [ ] Solve problems or programming exercises independently.
+- [ ] Write proofs, derivations, or technical explanations from memory.
+- [ ] Complete the week's modeling or programming deliverable.
 - [ ] Update course notes and mistake log.
 - [ ] Complete retrieval practice and weekly review.
 
@@ -40,7 +40,7 @@ Search, sorting, and implementation trade-offs.
 
 ## Weekly review
 - What can I now do without notes?
-- Which concept or proof remains difficult?
+- Which concept or implementation remains difficult?
 - What mistake repeated?
 - Should I advance, remediate, or extend?
 - Actual hours:
