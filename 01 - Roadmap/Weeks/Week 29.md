@@ -1,24 +1,24 @@
 ---
 type: weekly-plan
 week: 29
-theme: "Laplace transforms and initial-value problems."
-courses: "18.03"
+theme: "Graphs, trees, connectivity, matchings, and graph arguments."
+courses: "18.062J"
 status: planned
 hours_target: 25
 ---
 
-# Week 29 — Differential equations
+# Week 29 — Mathematics for Computer Science
 
-**Courses:** [[02 - Courses/32]]
+**Courses:** [[02 - Courses/18.062J - Mathematics for Computer Science]]
 
 ## Focus
-Laplace transforms and initial-value problems.
+Graphs, trees, connectivity, matchings, and graph arguments.
 
 ## Weekly outcomes
 - [ ] Complete assigned lectures and readings.
 - [ ] Solve problems independently before consulting solutions.
-- [ ] Write at least one proof, derivation, or technical explanation from memory.
-- [ ] Implement or verify a computational example where relevant.
+- [ ] Write explanations, derivations, or proofs from memory.
+- [ ] Complete the week's mathematical deliverable.
 - [ ] Update course notes and mistake log.
 - [ ] Complete retrieval practice and weekly review.
 
@@ -29,7 +29,7 @@ Laplace transforms and initial-value problems.
 | Tuesday | Problem solving | 0 | |
 | Wednesday | Lecture and examples | 0 | |
 | Thursday | Problem set / proofs | 0 | |
-| Friday | Implementation / writing | 0 | |
+| Friday | Derivations / applications | 0 | |
 | Saturday | Assessment and review | 0 | |
 | **Total** | | **0 / 25** | |
 
