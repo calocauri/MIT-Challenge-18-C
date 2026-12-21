@@ -1,7 +1,7 @@
 ---
 type: weekly-plan
 week: 32
-theme: "Synthesis, problem set review, and differential equations assessment."
+theme: "Linear first-order equations, exact equations, and qualitative analysis."
 courses: "18.03"
 status: planned
 hours_target: 25
@@ -9,16 +9,16 @@ hours_target: 25
 
 # Week 32 — Differential equations
 
-**Courses:** [[02 - Courses/32]]
+**Courses:** [[02 - Courses/18.03 - Differential Equations]]
 
 ## Focus
-Synthesis, problem set review, and differential equations assessment.
+Linear first-order equations, exact equations, and qualitative analysis.
 
 ## Weekly outcomes
 - [ ] Complete assigned lectures and readings.
-- [ ] Solve problems independently before consulting solutions.
-- [ ] Write at least one proof, derivation, or technical explanation from memory.
-- [ ] Implement or verify a computational example where relevant.
+- [ ] Solve problems or programming exercises independently.
+- [ ] Write proofs, derivations, or technical explanations from memory.
+- [ ] Complete the week's modeling or programming deliverable.
 - [ ] Update course notes and mistake log.
 - [ ] Complete retrieval practice and weekly review.
 
@@ -40,7 +40,7 @@ Synthesis, problem set review, and differential equations assessment.
 
 ## Weekly review
 - What can I now do without notes?
-- Which concept or proof remains difficult?
+- Which concept or implementation remains difficult?
 - What mistake repeated?
 - Should I advance, remediate, or extend?
 - Actual hours:
