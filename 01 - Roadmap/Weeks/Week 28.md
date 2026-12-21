@@ -1,34 +1,48 @@
 ---
 type: weekly-plan
 week: 28
-theme: "Theory checkpoint and Logic I consolidation"
-courses: "18.400J, 24.141"
+theme: "Forced oscillations, resonance, and mechanical/electrical models."
+courses: "18.03"
 status: planned
-hours_target: 42
+hours_target: 25
 ---
 
-# Week 28 — Theory checkpoint and Logic I consolidation
+# Week 28 — Differential equations
 
-**Courses:** 18.400J, [[02 - Courses/24.141 - Logic I]]
+**Courses:** [[02 - Courses/32]]
 
 ## Focus
-Proof-based theory-of-computation exam; cumulative Logic I review.
-
-## Logic I reinforcement
-- Review truth tables, sentential derivations, quantifier translation, and predicate semantics.
-- Revisit errors from Weeks 6–8.
-- Complete a timed cumulative set using the OCW problem sets/exam material.
-- Add at least two proofs from the theory block to the Logic I proof portfolio.
+Forced oscillations, resonance, and mechanical/electrical models.
 
 ## Weekly outcomes
-- [ ] Complete theory-of-computation checkpoint.
-- [ ] Complete timed Logic I retrieval assessment.
-- [ ] Explain validity, derivability, soundness, and completeness accurately.
-- [ ] Review all unresolved errors.
-- [ ] Complete weekly review.
+- [ ] Complete assigned lectures and readings.
+- [ ] Solve problems independently before consulting solutions.
+- [ ] Write at least one proof, derivation, or technical explanation from memory.
+- [ ] Implement or verify a computational example where relevant.
+- [ ] Update course notes and mistake log.
+- [ ] Complete retrieval practice and weekly review.
+
+## Study log
+| Day | Focus | Hours | Notes |
+|---|---|---:|---|
+| Monday | Lecture and reading | 0 | |
+| Tuesday | Problem solving | 0 | |
+| Wednesday | Lecture and examples | 0 | |
+| Thursday | Problem set / proofs | 0 | |
+| Friday | Implementation / writing | 0 | |
+| Saturday | Assessment and review | 0 | |
+| **Total** | | **0 / 25** | |
 
 ## Deliverables
-- [ ] Theory checkpoint
-- [ ] Logic I cumulative assessment
-- [ ] Proof portfolio updated
-- [ ] Weekly review
+- [ ] Weekly problem-set work
+- [ ] Notes and mistake log updated
+- [ ] Assessment or project milestone
+
+## Weekly review
+- What can I now do without notes?
+- Which concept or proof remains difficult?
+- What mistake repeated?
+- Should I advance, remediate, or extend?
+- Actual hours:
+- Assessment score:
+- Decision:
