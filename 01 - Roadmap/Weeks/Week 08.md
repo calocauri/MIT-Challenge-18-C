@@ -1,37 +1,54 @@
 ---
 type: weekly-plan
 week: 8
-theme: "Linear algebra/discrete checkpoint and predicate logic"
-courses: "18.06, 18.062J, 24.141"
+theme: "Vector fields, line/surface integrals overview, and multivariable calculus checkpoint."
+courses: "18.02"
 status: planned
-hours_target: 42
+hours_target: 25
 ---
 
-# Week 08 — Linear algebra/discrete checkpoint and predicate logic
+# Week 08 — Multivariable calculus preparation
 
-**Courses:** 18.06, 18.062J, [[02 - Courses/24.141 - Logic I]]
+**Courses:** [[02 - Courses/18.02 - Multivariable Calculus]]
 
 ## Focus
-Midterm-style checkpoint; predicate logic, quantifiers, variables, identity, scope, translation, and interpretations.
 
-## Logic I study block
-- Translate quantified statements into predicate logic and back into ordinary language.
-- Distinguish free and bound variables.
-- Analyze scope and multiply quantified statements.
-- Work with identity, relations, and interpretations.
-- Practice predicate-logic derivations and semantic evaluation.
-- Complete a short cumulative assessment on sentential and predicate logic.
+Vector fields, line/surface integrals overview, and multivariable calculus checkpoint.
 
 ## Weekly outcomes
-- [ ] Complete the linear algebra/discrete checkpoint.
-- [ ] Complete assigned Logic I readings and exercises.
-- [ ] Translate quantified statements accurately.
-- [ ] Evaluate formulas under simple interpretations.
-- [ ] Record errors and topics requiring review.
-- [ ] Complete weekly review.
+
+- [ ] Complete assigned lectures and readings.
+- [ ] Solve problems independently before consulting solutions.
+- [ ] Write at least one proof, derivation, or technical explanation from memory.
+- [ ] Implement or verify a computational example where relevant.
+- [ ] Update course notes and mistake log.
+- [ ] Complete retrieval practice and weekly review.
+- [ ] Complete course-level assessment and retrospective.
+
+## Study log
+
+| Day | Focus | Hours | Notes |
+|---|---|---:|---|
+| Monday | Lecture and reading | 0 | |
+| Tuesday | Problem solving | 0 | |
+| Wednesday | Lecture and examples | 0 | |
+| Thursday | Problem set / proofs | 0 | |
+| Friday | Implementation / writing | 0 | |
+| Saturday | Assessment and review | 0 | |
+| **Total** | | **0 / 25** | |
 
 ## Deliverables
-- [ ] Midterm-style checkpoint
-- [ ] Predicate-logic problem set
-- [ ] Proof/derivation portfolio updated
-- [ ] Weekly review
+
+- [ ] Weekly problem-set work
+- [ ] Notes and mistake log updated
+- [ ] Assessment or project milestone
+
+## Weekly review
+
+- What can I now do without notes?
+- Which concept or proof remains difficult?
+- What mistake repeated?
+- Should I advance, remediate, or extend?
+- Actual hours:
+- Assessment score:
+- Decision:
