@@ -38,6 +38,12 @@ Floating-point arithmetic, conditioning, and stability.
 - [ ] Lab / numerical experiment
 - [ ] Notes and mistake log updated
 
+
+## Capstone milestone
+
+- [ ] Capstone milestone: select numerical methods and define error, convergence, and stability metrics.
+- [ ] Update [[05 - Projects/06 - Capstone_ Computational Mathematics Laboratory]].
+
 ## Weekly review
 - What can I now do without notes?
 - Which concept or implementation remains difficult?
