@@ -1,7 +1,7 @@
 ---
 type: weekly-plan
 week: 56
-theme: "Final assessment, oral presentation, and CI-M communication portfolio."
+theme: "Series, convergence tests, and proof techniques."
 courses: "18.100P"
 status: planned
 hours_target: 25
@@ -9,10 +9,10 @@ hours_target: 25
 
 # Week 56 — Real Analysis — CI-M Option B
 
-**Courses:** [[02 - Courses/56]]
+**Courses:** [[02 - Courses/18.100P - Real Analysis]]
 
 ## Focus
-Final assessment, oral presentation, and CI-M communication portfolio.
+Series, convergence tests, and proof techniques.
 
 ## Weekly outcomes
 - [ ] Complete assigned lectures and readings.
