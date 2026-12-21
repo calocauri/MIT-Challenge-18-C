@@ -1,23 +1,23 @@
 ---
 type: weekly-plan
 week: 65
-theme: "Finite automata, regular languages, and regular expressions."
-courses: "18.400J"
+theme: "Minimum spanning trees, flows, and cuts."
+courses: "18.410J"
 status: planned
 hours_target: 25
 ---
 
-# Week 65 — Computability and Complexity Theory
+# Week 65 — Design and Analysis of Algorithms
 
-**Courses:** [[02 - Courses/72]]
+**Courses:** [[02 - Courses/18.410J - Design and Analysis of Algorithms]]
 
 ## Focus
-Finite automata, regular languages, and regular expressions.
+Minimum spanning trees, flows, and cuts.
 
 ## Weekly outcomes
 - [ ] Complete assigned lectures and readings.
 - [ ] Solve problems independently before consulting solutions.
-- [ ] Write rigorous proofs or reductions from memory.
+- [ ] Write rigorous proofs or algorithm analyses from memory.
 - [ ] Complete the week's written or computational deliverable.
 - [ ] Update course notes and mistake log.
 - [ ] Complete retrieval practice and weekly review.
@@ -35,7 +35,7 @@ Finite automata, regular languages, and regular expressions.
 
 ## Deliverables
 - [ ] Weekly problem-set work
-- [ ] Proof / reduction / analysis deliverable
+- [ ] Proof / analysis / written communication deliverable
 - [ ] Notes and mistake log updated
 
 ## Weekly review
