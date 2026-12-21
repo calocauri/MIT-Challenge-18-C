@@ -38,6 +38,12 @@ Integrated software project, code review, and release.
 - [ ] Notes and mistake log updated
 - [ ] Readiness milestone
 
+
+## Capstone milestone
+
+- [ ] Capstone milestone: submit the proposal, architecture, bibliography, and test plan.
+- [ ] Update [[05 - Projects/06 - Capstone_ Computational Mathematics Laboratory]].
+
 ## Weekly review
 - What can I now do without notes?
 - Which concept or implementation remains difficult?
