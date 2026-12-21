@@ -1,24 +1,24 @@
 ---
 type: weekly-plan
 week: 69
-theme: "Reductions and classic undecidability proofs."
-courses: "18.400J"
+theme: "Approximation, online algorithms, and amortized analysis."
+courses: "18.410J"
 status: planned
 hours_target: 25
 ---
 
-# Week 69 — Computability and Complexity Theory
+# Week 69 — Design and Analysis of Algorithms
 
-**Courses:** [[02 - Courses/72]]
+**Courses:** [[02 - Courses/18.410J - Design and Analysis of Algorithms]]
 
 ## Focus
-Reductions and classic undecidability proofs.
+Approximation, online algorithms, and amortized analysis.
 
 ## Weekly outcomes
 - [ ] Complete assigned lectures and readings.
 - [ ] Solve problems independently before consulting solutions.
-- [ ] Write rigorous proofs or technical design explanations.
-- [ ] Complete the week's programming deliverable and tests.
+- [ ] Write rigorous proofs or algorithm analyses from memory.
+- [ ] Complete the week's written or computational deliverable.
 - [ ] Update course notes and mistake log.
 - [ ] Complete retrieval practice and weekly review.
 
@@ -28,19 +28,19 @@ Reductions and classic undecidability proofs.
 | Monday | Lecture and reading | 0 | |
 | Tuesday | Problem solving | 0 | |
 | Wednesday | Lecture and examples | 0 | |
-| Thursday | Problem set / design | 0 | |
-| Friday | Implementation / testing | 0 | |
+| Thursday | Problem set / proofs | 0 | |
+| Friday | Writing / implementation | 0 | |
 | Saturday | Assessment and review | 0 | |
 | **Total** | | **0 / 25** | |
 
 ## Deliverables
 - [ ] Weekly problem-set work
-- [ ] Implementation / design / testing milestone
+- [ ] Proof / analysis / written communication deliverable
 - [ ] Notes and mistake log updated
 
 ## Weekly review
 - What can I now do without notes?
-- Which concept or implementation remains difficult?
+- Which concept or proof remains difficult?
 - What mistake repeated?
 - Should I advance, remediate, or extend?
 - Actual hours:
