@@ -1,24 +1,24 @@
 ---
 type: weekly-plan
 week: 36
-theme: "Testing, debugging, exceptions, and defensive programming."
-courses: "6.1010"
+theme: "Systems of ODEs, eigenvalues, and phase portraits."
+courses: "18.03"
 status: planned
 hours_target: 25
 ---
 
-# Week 36 — Fundamentals of programming
+# Week 36 — Differential equations
 
-**Courses:** [[02 - Courses/40]]
+**Courses:** [[02 - Courses/18.03 - Differential Equations]]
 
 ## Focus
-Testing, debugging, exceptions, and defensive programming.
+Systems of ODEs, eigenvalues, and phase portraits.
 
 ## Weekly outcomes
 - [ ] Complete assigned lectures and readings.
-- [ ] Solve problems independently before consulting solutions.
-- [ ] Write at least one proof, derivation, or technical explanation from memory.
-- [ ] Implement or verify a computational example where relevant.
+- [ ] Solve problems or programming exercises independently.
+- [ ] Write proofs, derivations, or technical explanations from memory.
+- [ ] Complete the week's modeling or programming deliverable.
 - [ ] Update course notes and mistake log.
 - [ ] Complete retrieval practice and weekly review.
 
@@ -40,7 +40,7 @@ Testing, debugging, exceptions, and defensive programming.
 
 ## Weekly review
 - What can I now do without notes?
-- Which concept or proof remains difficult?
+- Which concept or implementation remains difficult?
 - What mistake repeated?
 - Should I advance, remediate, or extend?
 - Actual hours:
