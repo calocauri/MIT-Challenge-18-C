@@ -1,0 +1,48 @@
+---
+type: weekly-plan
+week: 107
+theme: "Rings, ideals, fields, and polynomial structures."
+courses: "18.701"
+status: planned
+hours_target: 25
+---
+
+# Week 107 — Algebra I
+
+**Courses:** [[02 - Courses/18.701 - Algebra I]]
+
+## Focus
+Rings, ideals, fields, and polynomial structures.
+
+## Weekly outcomes
+- [ ] Complete assigned readings and lectures.
+- [ ] Solve the week's problems independently.
+- [ ] Develop a proof, mathematical exposition, or research note.
+- [ ] Complete the scheduled written/oral communication milestone.
+- [ ] Update course notes, bibliography, and mistake log.
+- [ ] Complete retrieval practice and weekly review.
+
+## Study log
+| Day | Focus | Hours | Notes |
+|---|---|---:|---|
+| Monday | Reading and lecture | 0 | |
+| Tuesday | Proofs / problem solving | 0 | |
+| Wednesday | Reading and source analysis | 0 | |
+| Thursday | Writing / derivations | 0 | |
+| Friday | Presentation / revision | 0 | |
+| Saturday | Assessment and review | 0 | |
+| **Total** | | **0 / 25** | |
+
+## Deliverables
+- [ ] Weekly problem-set or seminar work
+- [ ] Written communication / proof milestone
+- [ ] Notes and mistake log updated
+
+## Weekly review
+- What can I now explain rigorously?
+- Which proof or source remains difficult?
+- What feedback did I receive and how will I use it?
+- Should I advance, remediate, or extend?
+- Actual hours:
+- Assessment score:
+- Decision:
