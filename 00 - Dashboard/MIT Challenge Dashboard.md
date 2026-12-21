@@ -30,6 +30,7 @@ TABLE WITHOUT ID
   requirement_group AS "Academic requirement",
   course_code AS "Subject",
   course_name AS "Course",
+  file.link AS "Course note",
   units AS "Units",
   requirement_detail AS "How it counts",
   ci_m AS "CI-M",
@@ -47,6 +48,8 @@ The selected combination is **Option B**: one subject from Option A plus one fro
 TABLE WITHOUT ID
   course_code AS "Subject",
   course_name AS "Course",
+  file.link AS "Course note",
+  units AS "Units",
   ci_m AS "Selected CI-M option",
   weeks AS "Scheduled weeks",
   status AS "Progress"
@@ -58,7 +61,7 @@ SORT requirement_order ASC
 ### Prerequisite preparation — not counted as separate 18-C requirements
 
 ```dataview
-TABLE course_code AS "Subject", course_name AS "Course", requirement_detail AS "Role", weeks AS "Schedule"
+TABLE course_code AS "Subject", course_name AS "Course", file.link AS "Course note", units AS "Units", requirement_detail AS "Role", weeks AS "Schedule"
 FROM "02 - Courses"
 WHERE type = "course" AND requirement_group = "Prerequisite preparation"
 SORT requirement_order ASC
