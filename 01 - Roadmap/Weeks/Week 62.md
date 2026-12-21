@@ -1,23 +1,23 @@
 ---
 type: weekly-plan
 week: 62
-theme: "Randomized algorithms and probabilistic analysis."
-courses: "18.410J"
+theme: "Final assessment, oral presentation, and CI-M communication portfolio."
+courses: "18.100P"
 status: planned
 hours_target: 25
 ---
 
-# Week 62 — Design and Analysis of Algorithms
+# Week 62 — Real Analysis — CI-M Option B
 
-**Courses:** [[02 - Courses/64]]
+**Courses:** [[02 - Courses/18.100P - Real Analysis]]
 
 ## Focus
-Randomized algorithms and probabilistic analysis.
+Final assessment, oral presentation, and CI-M communication portfolio.
 
 ## Weekly outcomes
 - [ ] Complete assigned lectures and readings.
 - [ ] Solve problems independently before consulting solutions.
-- [ ] Write rigorous proofs or reductions from memory.
+- [ ] Write rigorous proofs or algorithm analyses from memory.
 - [ ] Complete the week's written or computational deliverable.
 - [ ] Update course notes and mistake log.
 - [ ] Complete retrieval practice and weekly review.
@@ -35,7 +35,7 @@ Randomized algorithms and probabilistic analysis.
 
 ## Deliverables
 - [ ] Weekly problem-set work
-- [ ] Proof / reduction / analysis deliverable
+- [ ] Proof / analysis / written communication deliverable
 - [ ] Notes and mistake log updated
 
 ## Weekly review
