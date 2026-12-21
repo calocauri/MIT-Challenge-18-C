@@ -3,7 +3,7 @@ type: dashboard
 program: MIT-18C-inspired
 status: active
 start_date: 2027-01-04
-target_weeks: 104
+target_weeks: 114
 weekly_hours_target: 25
 ---
 
@@ -13,7 +13,7 @@ weekly_hours_target: 25
 
 ## At a glance
 
-- **Duration:** 24 months / 104 study weeks
+- **Duration:** approximately 26 months / 114 study weeks
 - **Target workload:** 25 hours per week
 - **Primary language:** English
 - **Method:** lectures/readings → independent problem solving → proofs/implementation → assessment → review
@@ -107,13 +107,14 @@ WHERE type = "project"
 SORT start_week ASC
 ```
 
-## Prerequisite bridge
+## Prerequisite bridges
 
-Before 6.1910, complete [[01 - Roadmap/6.1910 Prerequisite Bridge]]. The current catalog expects Physics II and a C/assembly corequisite; these are preparation, not additional 18-C major requirements.
+- Complete 6.100B in Weeks 5–8 before 6.1010; it is prerequisite preparation, not a separate 18-C major requirement.
+- Complete [[01 - Roadmap/6.1910 Prerequisite Bridge]] in Weeks 85–90 before 6.1910. Physics II and C/assembly are preparation, not additional 18-C major requirements.
 
 ## Current week and calendar
 
-Open [[01 - Roadmap/Program Settings|Program Settings]] to set or change the start date. Use [[01 - Roadmap/104-Week Calendar|104-Week Calendar]] to locate the current phase.
+Open [[01 - Roadmap/Program Settings|Program Settings]] to set or change the start date. Use [[01 - Roadmap/114-Week Calendar|114-Week Calendar]] to locate the current phase.
 
 ## Weekly routine
 
