@@ -1,47 +1,47 @@
 ---
 type: weekly-plan
 week: 108
-theme: "Proof portfolio, algebra applications, and final assessment."
-courses: "18.701"
+theme: "Mathematical modeling project, synthesis, and final assessment."
+courses: "18.300"
 status: planned
 hours_target: 25
 ---
 
-# Week 108 — Algebra I
+# Week 108 — Principles of Continuum Applied Mathematics
 
-**Courses:** [[02 - Courses/18.701 - Algebra I]]
+**Courses:** [[02 - Courses/18.300 - Principles of Continuum Applied Mathematics]]
 
 ## Focus
-Proof portfolio, algebra applications, and final assessment.
+Mathematical modeling project, synthesis, and final assessment.
 
 ## Weekly outcomes
-- [ ] Complete assigned readings and lectures.
-- [ ] Solve the week's problems independently.
-- [ ] Develop a proof, mathematical exposition, or research note.
-- [ ] Complete the scheduled written/oral communication milestone.
-- [ ] Update course notes, bibliography, and mistake log.
+- [ ] Complete assigned lectures and readings.
+- [ ] Derive and interpret the relevant continuum models.
+- [ ] Solve the week's PDE and mathematical modeling problems independently.
+- [ ] Explain assumptions, boundary conditions, and solution behavior.
+- [ ] Update course notes and mistake log.
 - [ ] Complete retrieval practice and weekly review.
 
 ## Study log
 | Day | Focus | Hours | Notes |
 |---|---|---:|---|
-| Monday | Reading and lecture | 0 | |
-| Tuesday | Proofs / problem solving | 0 | |
-| Wednesday | Reading and source analysis | 0 | |
-| Thursday | Writing / derivations | 0 | |
-| Friday | Presentation / revision | 0 | |
+| Monday | Lecture and reading | 0 | |
+| Tuesday | Problem solving | 0 | |
+| Wednesday | Derivations and examples | 0 | |
+| Thursday | Problem set / proofs | 0 | |
+| Friday | Modeling / computation | 0 | |
 | Saturday | Assessment and review | 0 | |
 | **Total** | | **0 / 25** | |
 
 ## Deliverables
-- [ ] Weekly problem-set or seminar work
-- [ ] Written communication / proof milestone
+- [ ] Weekly problem-set work
+- [ ] PDE derivation or modeling milestone
 - [ ] Notes and mistake log updated
 
 ## Weekly review
-- What can I now explain rigorously?
-- Which proof or source remains difficult?
-- What feedback did I receive and how will I use it?
+- What can I now derive and explain without notes?
+- Which model or proof remains difficult?
+- What mistake repeated?
 - Should I advance, remediate, or extend?
 - Actual hours:
 - Assessment score:
