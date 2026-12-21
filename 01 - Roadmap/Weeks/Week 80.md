@@ -1,24 +1,24 @@
 ---
 type: weekly-plan
 week: 80
-theme: "Sequential logic, state machines, and timing."
-courses: "6.1910"
+theme: "Abstract data types, interfaces, and modular design."
+courses: "6.1020"
 status: planned
 hours_target: 25
 ---
 
-# Week 80 — Computation Structures
+# Week 80 — Software Construction
 
-**Courses:** [[02 - Courses/84]]
+**Courses:** [[02 - Courses/6.1020 - Software Construction]]
 
 ## Focus
-Sequential logic, state machines, and timing.
+Abstract data types, interfaces, and modular design.
 
 ## Weekly outcomes
 - [ ] Complete assigned lectures and readings.
-- [ ] Solve the week's technical problems independently.
-- [ ] Explain the key derivation or architecture decision from memory.
-- [ ] Complete the lab or numerical implementation.
+- [ ] Solve problems independently before consulting solutions.
+- [ ] Write rigorous proofs, reductions, or technical design explanations.
+- [ ] Complete the week's written or programming deliverable.
 - [ ] Update course notes and mistake log.
 - [ ] Complete retrieval practice and weekly review.
 
@@ -29,13 +29,13 @@ Sequential logic, state machines, and timing.
 | Tuesday | Problem solving | 0 | |
 | Wednesday | Lecture and examples | 0 | |
 | Thursday | Problem set / proofs | 0 | |
-| Friday | Lab / implementation | 0 | |
+| Friday | Implementation / writing | 0 | |
 | Saturday | Assessment and review | 0 | |
 | **Total** | | **0 / 25** | |
 
 ## Deliverables
 - [ ] Weekly problem-set work
-- [ ] Lab / numerical experiment
+- [ ] Proof / implementation / tests
 - [ ] Notes and mistake log updated
 
 ## Weekly review
