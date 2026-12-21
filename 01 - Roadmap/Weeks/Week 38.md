@@ -1,18 +1,19 @@
 ---
 type: weekly-plan
 week: 38
-theme: "Machine learning foundations"
-courses: "6.3900"
+theme: "Discrete mathematics seminar: research"
+courses: "18.204"
 status: planned
 hours_target: 42
 ---
 
-# Week 38 — Machine learning foundations
+# Week 38 — Discrete mathematics seminar: research
 
 **Courses:** 6.3900
 
 ## Focus
-Linear models, loss functions, optimization, generalization
+Choose a research question, build an annotated bibliography and analyze primary mathematical sources.
+
 
 ## Weekly outcomes
 - [ ] Complete assigned lectures/readings.
@@ -35,9 +36,10 @@ Linear models, loss functions, optimization, generalization
 | **Total** | | **0** | |
 
 ## Deliverables
-- [ ] Problem-set submission
-- [ ] Notes updated
-- [ ] Assessment or project milestone
+- [ ] Research/writing milestone for 18.204
+- [ ] Mathematical sources and proof notes updated
+- [ ] Presentation, critique, or revision milestone
+
 
 ## Weekly review
 - What did I learn?
