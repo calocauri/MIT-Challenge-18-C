@@ -1,8 +1,8 @@
 ---
 type: program
 program: MIT-18C-departmental-self-study
-duration_months: 24
-study_weeks: 104
+duration_months: 26
+study_weeks: 114
 weekly_hours_target: 25
 ---
 
@@ -31,7 +31,7 @@ This vault selects:
 - Four additional Course 18 subjects: 18.100P, 18.701, 18.330, and 18.204.
 - One additional Course 6 subject: 6.1910 — Computation Structures (12 units).
 
-The 6.100A subject is a 6-unit half-subject; do not treat the checklist as 14 full 12-unit subjects. See [[01 - Roadmap/Curriculum Audit]] and the official [18-C degree chart](https://catalog.mit.edu/degree-charts/mathematics-computer-science-course-18-c/).
+The 6.100A subject is a 6-unit half-subject; do not treat the checklist as 14 full 12-unit subjects. The current 6.1010 prerequisite also requires 6.100B (or 16.C20[J]) after 6.100A, so 6.100B is included as uncounted prerequisite preparation in Weeks 5–8. See [[01 - Roadmap/Curriculum Audit]] and the official [18-C degree chart](https://catalog.mit.edu/degree-charts/mathematics-computer-science-course-18-c/).
 
 ## CI-M communication experiences
 
@@ -44,7 +44,7 @@ The self-study versions include substantial written work, revision, oral present
 ## Preparatory and enrichment subjects — outside the departmental baseline
 
 - 18.01 — Single Variable Calculus (preparatory).
-- 18.02 — Multivariable Calculus (preparatory).
+- 18.02 — Multivariable Calculus (preparatory).\n- 6.100B — Introduction to Computational Thinking and Data Science (prerequisite bridge for 6.1010; not counted as a separate selected major subject).\n- Physics II and 6.1904 — prerequisites/corequisite preparation for 6.1910; not counted as selected major subjects.
 - 24.141 — Logic I, using the historical 24.241 Fall 2009 OCW materials (logic enrichment).
 - 18.05 — Introduction to Probability and Statistics (optional mathematics enrichment).
 - 6.1800 — Computer Systems Engineering (optional enrichment; alternative to 6.1020 only if the requirement mapping is intentionally changed).
@@ -54,9 +54,9 @@ Logic I supports proof literacy but does not replace 18.062J, 18.204, algorithms
 
 ## Duration and workload
 
-- **Duration:** 104 weeks (approximately 24 months).
+- **Duration:** 114 weeks (approximately 26 months).
 - **Target workload:** 25 focused hours/week, over six days.
-- **Estimated total:** approximately 2,600 study hours, including preparatory work, assessment, and the capstone.
+- **Estimated total:** approximately 2,850 study hours, including preparatory work, assessment, and the capstone.
 
 Suggested weekly distribution:
 - 8 hours lectures/readings.
@@ -64,9 +64,9 @@ Suggested weekly distribution:
 - 4 hours programming, writing, or project work.
 - 3 hours retrieval practice, assessment, and review.
 
-The 6.1910 prerequisite bridge (Physics II plus C/assembly preparation) is scheduled alongside Weeks 77–78 of 6.1020. If Physics II is entirely new, extend the program by 4–8 weeks. This is still a demanding program. Extend it if work, health, or difficult subjects require it; do not protect the end date at the expense of depth.
+The 6.1910 prerequisite bridge (Physics II plus 6.1904-style C/assembly preparation) is scheduled in Weeks 85–90. If Physics II is entirely new and the diagnostic is weak, extend the program by 4–8 weeks. This is still a demanding program. Extend it if work, health, or difficult subjects require it; do not protect the end date at the expense of depth.
 
-## 104-week sequence
+## 114-week sequence
 
 | Weeks | Subject / phase |
 |---|---|
