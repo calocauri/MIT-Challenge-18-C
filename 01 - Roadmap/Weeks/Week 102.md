@@ -1,47 +1,48 @@
 ---
 type: weekly-plan
 week: 102
-theme: "Present, critique, revise report, and complete seminar portfolio."
-courses: "18.204 + 24.141"
+theme: "Convergence analysis, computational experiments, and assessment."
+courses: "18.330"
 status: planned
 hours_target: 25
 ---
 
-# Week 102 — Discrete mathematics seminar and logic enrichment
+# Week 102 — Introduction to Numerical Analysis
 
-**Courses / project:** [[02 - Courses/18.204 - Undergraduate Seminar in Discrete Mathematics]], [[02 - Courses/24.141 - Logic I]]
+**Courses:** [[02 - Courses/18.330 - Introduction to Numerical Analysis]]
 
 ## Focus
-Present, critique, revise report, and complete seminar portfolio.
+Convergence analysis, computational experiments, and assessment.
 
 ## Weekly outcomes
-- [ ] Complete assigned readings and review relevant course notes.
-- [ ] Solve remaining problems independently and close outstanding gaps.
-- [ ] Produce a rigorous proof, written exposition, or reproducible implementation.
-- [ ] Complete the scheduled presentation, revision, or capstone milestone.
-- [ ] Update the portfolio and mistake log.
+- [ ] Complete assigned lectures and readings.
+- [ ] Solve the week's problems independently.
+- [ ] Write rigorous proofs or derivations from memory.
+- [ ] Complete the week's written or computational deliverable.
+- [ ] Update course notes and mistake log.
 - [ ] Complete retrieval practice and weekly review.
 
 ## Study log
 | Day | Focus | Hours | Notes |
 |---|---|---:|---|
-| Monday | Reading and planning | 0 | |
-| Tuesday | Proofs / implementation | 0 | |
-| Wednesday | Analysis and experiments | 0 | |
-| Thursday | Writing and revision | 0 | |
-| Friday | Presentation / integration | 0 | |
+| Monday | Lecture and reading | 0 | |
+| Tuesday | Problem solving | 0 | |
+| Wednesday | Lecture and examples | 0 | |
+| Thursday | Problem set / proofs | 0 | |
+| Friday | Writing / implementation | 0 | |
 | Saturday | Assessment and review | 0 | |
 | **Total** | | **0 / 25** | |
 
 ## Deliverables
-- [ ] Final written / computational deliverable
-- [ ] Portfolio and notes updated
-- [ ] Presentation / defense / retrospective completed
+- [ ] Weekly problem-set work
+- [ ] Proof / implementation / written milestone
+- [ ] Notes and mistake log updated
 
 ## Weekly review
-- What can I now explain and demonstrate independently?
-- Which gaps remain?
-- What did the feedback reveal?
+- What can I now do without notes?
+- Which concept or proof remains difficult?
+- What mistake repeated?
+- Should I advance, remediate, or extend?
 - Actual hours:
 - Assessment score:
 - Decision:
