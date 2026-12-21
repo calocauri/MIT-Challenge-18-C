@@ -1,25 +1,25 @@
 ---
 type: weekly-plan
 week: 82
-theme: "Processor implementation, pipelining, and control."
-courses: "6.1910"
+theme: "Concurrency, synchronization, and shared-state correctness."
+courses: "6.1020"
 status: planned
 hours_target: 25
 ---
 
-# Week 82 — Computation Structures
+# Week 82 — Software Construction
 
-**Courses:** [[02 - Courses/84]]
+**Courses / bridge:** [[02 - Courses/6.1020 - Software Construction]]
 
 ## Focus
-Processor implementation, pipelining, and control.
+Concurrency, synchronization, and shared-state correctness.
 
 ## Weekly outcomes
-- [ ] Complete assigned lectures and readings.
+- [ ] Complete assigned readings and lectures.
 - [ ] Solve the week's technical problems independently.
-- [ ] Explain the key derivation or architecture decision from memory.
-- [ ] Complete the lab or numerical implementation.
-- [ ] Update course notes and mistake log.
+- [ ] Complete the programming or physics exercises.
+- [ ] Explain the key derivation or architecture concept from memory.
+- [ ] Update notes and mistake log.
 - [ ] Complete retrieval practice and weekly review.
 
 ## Study log
@@ -29,14 +29,14 @@ Processor implementation, pipelining, and control.
 | Tuesday | Problem solving | 0 | |
 | Wednesday | Lecture and examples | 0 | |
 | Thursday | Problem set / proofs | 0 | |
-| Friday | Lab / implementation | 0 | |
+| Friday | Implementation / lab | 0 | |
 | Saturday | Assessment and review | 0 | |
 | **Total** | | **0 / 25** | |
 
 ## Deliverables
-- [ ] Weekly problem-set work
-- [ ] Lab / numerical experiment
+- [ ] Weekly problem-set or lab work
 - [ ] Notes and mistake log updated
+- [ ] Readiness milestone
 
 ## Weekly review
 - What can I now do without notes?
