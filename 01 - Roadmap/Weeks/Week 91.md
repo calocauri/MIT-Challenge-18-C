@@ -38,6 +38,12 @@ Digital logic, Boolean algebra, and combinational circuits.
 - [ ] Lab / numerical experiment
 - [ ] Notes and mistake log updated
 
+
+## Capstone milestone
+
+- [ ] Capstone milestone: establish the computational core and repository structure; define unit and integration tests.
+- [ ] Update [[05 - Projects/06 - Capstone_ Computational Mathematics Laboratory]].
+
 ## Weekly review
 - What can I now do without notes?
 - Which concept or implementation remains difficult?
