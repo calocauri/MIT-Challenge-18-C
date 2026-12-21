@@ -1,18 +1,18 @@
 ---
 type: weekly-plan
 week: 53
-theme: "Riemann integration and the fundamental theorem."
-courses: "18.100P"
+theme: "Dynamic programming and optimization problems."
+courses: "6.1210"
 status: planned
 hours_target: 25
 ---
 
-# Week 53 — Real Analysis — CI-M Option B
+# Week 53 — Introduction to Algorithms
 
-**Courses:** [[02 - Courses/56]]
+**Courses:** [[02 - Courses/6.1210 - Introduction to Algorithms]]
 
 ## Focus
-Riemann integration and the fundamental theorem.
+Dynamic programming and optimization problems.
 
 ## Weekly outcomes
 - [ ] Complete assigned lectures and readings.
