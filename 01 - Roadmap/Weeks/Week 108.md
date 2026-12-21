@@ -38,6 +38,12 @@ Mathematical modeling project, synthesis, and final assessment.
 - [ ] PDE derivation or modeling milestone
 - [ ] Notes and mistake log updated
 
+
+## Capstone milestone
+
+- [ ] Capstone milestone: validate the continuum model and integrate results into the technical report.
+- [ ] Update [[05 - Projects/06 - Capstone_ Computational Mathematics Laboratory]].
+
 ## Weekly review
 - What can I now derive and explain without notes?
 - Which model or proof remains difficult?
