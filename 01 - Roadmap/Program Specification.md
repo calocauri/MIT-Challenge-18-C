@@ -70,22 +70,23 @@ The 6.1910 prerequisite bridge (Physics II plus 6.1904-style C/assembly preparat
 
 | Weeks | Subject / phase |
 |---|---|
-| 1–4 | 6.100A + 18.01 calculus preparation |
-| 5–8 | 18.02 multivariable calculus preparation |
-| 9–16 | 18.06 linear algebra |
-| 17–24 | 18.062J discrete mathematics |
-| 25–32 | 18.03 differential equations |
-| 33–40 | 6.1010 fundamentals of programming |
-| 41–48 | 6.1210 introduction to algorithms |
-| 49–56 | 18.100P real analysis (CI-M Option B) |
-| 57–64 | 18.410J design and analysis of algorithms |
-| 65–72 | 18.400J computability and complexity |
-| 73–78 | 6.1020 software construction |
-| 79–84 | 6.1910 computation structures |
-| 85–90 | 18.330 numerical analysis |
-| 91–96 | 18.701 algebra I |
-| 97–102 | 18.204 discrete mathematics seminar (CI-M Option A); optional Logic I alongside |
-| 103–104 | Capstone integration, final review, and defense |
+| 1–4 | 6.100A + 18.01 calculus refresher |
+| 5–8 | 6.100B prerequisite bridge for 6.1010 |
+| 9–14 | 18.02 multivariable calculus preparation |
+| 15–22 | 18.06 linear algebra |
+| 23–30 | 18.062J discrete mathematics |
+| 31–38 | 18.03 differential equations |
+| 39–46 | 6.1010 fundamentals of programming |
+| 47–54 | 6.1210 introduction to algorithms |
+| 55–62 | 18.100P real analysis (CI-M Option B) |
+| 63–70 | 18.410J design and analysis of algorithms |
+| 71–78 | 18.400J computability and complexity |
+| 79–84 | 6.1020 software construction |
+| 85–90 | Physics II + 6.1904 prerequisite bridge |
+| 91–96 | 6.1910 computation structures |
+| 97–102 | 18.330 numerical analysis |
+| 103–108 | 18.701 algebra I |
+| 109–114 | 18.204 discrete mathematics seminar (CI-M Option A); optional Logic I alongside |
 
 ## Learning outcomes
 
