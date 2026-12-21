@@ -1,33 +1,48 @@
 ---
 type: weekly-plan
 week: 27
-theme: "Complexity theory and quantified claims"
-courses: "18.400J, 24.141"
+theme: "Second-order linear ODEs and characteristic equations."
+courses: "18.03"
 status: planned
-hours_target: 42
+hours_target: 25
 ---
 
-# Week 27 — Complexity theory and quantified claims
+# Week 27 — Differential equations
 
-**Courses:** 18.400J, [[02 - Courses/24.141 - Logic I]]
+**Courses:** [[02 - Courses/32]]
 
 ## Focus
-Complexity classes, reductions, P/NP concepts; careful use of quantifiers and logical equivalence in complexity definitions.
-
-## Logic reinforcement
-- Parse definitions with universal and existential quantifiers.
-- Negate quantified statements correctly.
-- Distinguish “for every input” from “there exists an input”.
-- Make the direction of reductions and implications explicit.
+Second-order linear ODEs and characteristic equations.
 
 ## Weekly outcomes
-- [ ] Complete assigned complexity-theory lectures/readings.
-- [ ] Solve complexity and reduction problems.
-- [ ] Translate and negate quantified complexity claims.
-- [ ] Write two proof sketches with explicit quantifier scope.
-- [ ] Update mistake log and weekly review.
+- [ ] Complete assigned lectures and readings.
+- [ ] Solve problems independently before consulting solutions.
+- [ ] Write at least one proof, derivation, or technical explanation from memory.
+- [ ] Implement or verify a computational example where relevant.
+- [ ] Update course notes and mistake log.
+- [ ] Complete retrieval practice and weekly review.
+
+## Study log
+| Day | Focus | Hours | Notes |
+|---|---|---:|---|
+| Monday | Lecture and reading | 0 | |
+| Tuesday | Problem solving | 0 | |
+| Wednesday | Lecture and examples | 0 | |
+| Thursday | Problem set / proofs | 0 | |
+| Friday | Implementation / writing | 0 | |
+| Saturday | Assessment and review | 0 | |
+| **Total** | | **0 / 25** | |
 
 ## Deliverables
-- [ ] Complexity problem set
-- [ ] Quantifier translation worksheet
-- [ ] Weekly review
+- [ ] Weekly problem-set work
+- [ ] Notes and mistake log updated
+- [ ] Assessment or project milestone
+
+## Weekly review
+- What can I now do without notes?
+- Which concept or proof remains difficult?
+- What mistake repeated?
+- Should I advance, remediate, or extend?
+- Actual hours:
+- Assessment score:
+- Decision:
