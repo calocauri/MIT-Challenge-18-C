@@ -38,6 +38,12 @@ Integrated architecture lab, performance analysis, and assessment.
 - [ ] Lab / numerical experiment
 - [ ] Notes and mistake log updated
 
+
+## Capstone milestone
+
+- [ ] Capstone milestone: demonstrate a working prototype with tests and a short architecture/performance report.
+- [ ] Update [[05 - Projects/06 - Capstone_ Computational Mathematics Laboratory]].
+
 ## Weekly review
 - What can I now do without notes?
 - Which concept or implementation remains difficult?
