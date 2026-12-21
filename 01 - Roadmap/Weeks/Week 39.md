@@ -1,18 +1,19 @@
 ---
 type: weekly-plan
 week: 39
-theme: "Machine learning methods"
-courses: "6.3900"
+theme: "Discrete mathematics seminar: writing"
+courses: "18.204"
 status: planned
 hours_target: 42
 ---
 
-# Week 39 — Machine learning methods
+# Week 39 — Discrete mathematics seminar: writing
 
 **Courses:** 6.3900
 
 ## Focus
-Classification, regularization, evaluation, model selection
+Develop definitions, propositions and proofs; draft an 8–12 page mathematical report.
+
 
 ## Weekly outcomes
 - [ ] Complete assigned lectures/readings.
@@ -35,9 +36,10 @@ Classification, regularization, evaluation, model selection
 | **Total** | | **0** | |
 
 ## Deliverables
-- [ ] Problem-set submission
-- [ ] Notes updated
-- [ ] Assessment or project milestone
+- [ ] Research/writing milestone for 18.204
+- [ ] Mathematical sources and proof notes updated
+- [ ] Presentation, critique, or revision milestone
+
 
 ## Weekly review
 - What did I learn?
