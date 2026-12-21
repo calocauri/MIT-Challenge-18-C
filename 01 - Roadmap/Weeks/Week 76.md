@@ -1,24 +1,24 @@
 ---
 type: weekly-plan
 week: 76
-theme: "Concurrency, synchronization, and shared-state correctness."
-courses: "6.1020"
+theme: "Complexity classes, P, NP, co-NP, and completeness."
+courses: "18.400J"
 status: planned
 hours_target: 25
 ---
 
-# Week 76 — Software Construction
+# Week 76 — Computability and Complexity Theory
 
-**Courses:** [[02 - Courses/78]]
+**Courses:** [[02 - Courses/18.400J - Computability and Complexity Theory]]
 
 ## Focus
-Concurrency, synchronization, and shared-state correctness.
+Complexity classes, P, NP, co-NP, and completeness.
 
 ## Weekly outcomes
 - [ ] Complete assigned lectures and readings.
 - [ ] Solve problems independently before consulting solutions.
-- [ ] Write rigorous proofs or technical design explanations.
-- [ ] Complete the week's programming deliverable and tests.
+- [ ] Write rigorous proofs, reductions, or technical design explanations.
+- [ ] Complete the week's written or programming deliverable.
 - [ ] Update course notes and mistake log.
 - [ ] Complete retrieval practice and weekly review.
 
@@ -28,14 +28,14 @@ Concurrency, synchronization, and shared-state correctness.
 | Monday | Lecture and reading | 0 | |
 | Tuesday | Problem solving | 0 | |
 | Wednesday | Lecture and examples | 0 | |
-| Thursday | Problem set / design | 0 | |
-| Friday | Implementation / testing | 0 | |
+| Thursday | Problem set / proofs | 0 | |
+| Friday | Implementation / writing | 0 | |
 | Saturday | Assessment and review | 0 | |
 | **Total** | | **0 / 25** | |
 
 ## Deliverables
 - [ ] Weekly problem-set work
-- [ ] Implementation / design / testing milestone
+- [ ] Proof / implementation / tests
 - [ ] Notes and mistake log updated
 
 ## Weekly review
