@@ -1,7 +1,7 @@
 ---
 type: weekly-plan
 week: 63
-theme: "Approximation, online algorithms, and amortized analysis."
+theme: "Algorithm design methodology and proof of correctness."
 courses: "18.410J"
 status: planned
 hours_target: 25
@@ -9,15 +9,15 @@ hours_target: 25
 
 # Week 63 — Design and Analysis of Algorithms
 
-**Courses:** [[02 - Courses/64]]
+**Courses:** [[02 - Courses/18.410J - Design and Analysis of Algorithms]]
 
 ## Focus
-Approximation, online algorithms, and amortized analysis.
+Algorithm design methodology and proof of correctness.
 
 ## Weekly outcomes
 - [ ] Complete assigned lectures and readings.
 - [ ] Solve problems independently before consulting solutions.
-- [ ] Write rigorous proofs or reductions from memory.
+- [ ] Write rigorous proofs or algorithm analyses from memory.
 - [ ] Complete the week's written or computational deliverable.
 - [ ] Update course notes and mistake log.
 - [ ] Complete retrieval practice and weekly review.
@@ -35,7 +35,7 @@ Approximation, online algorithms, and amortized analysis.
 
 ## Deliverables
 - [ ] Weekly problem-set work
-- [ ] Proof / reduction / analysis deliverable
+- [ ] Proof / analysis / written communication deliverable
 - [ ] Notes and mistake log updated
 
 ## Weekly review
