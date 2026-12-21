@@ -1,24 +1,24 @@
 ---
 type: weekly-plan
 week: 41
-theme: "Asymptotic notation, correctness, and loop invariants."
-courses: "6.1210"
+theme: "Testing, debugging, exceptions, and defensive programming."
+courses: "6.1010"
 status: planned
 hours_target: 25
 ---
 
-# Week 41 — Introduction to Algorithms
+# Week 41 — Fundamentals of Programming
 
-**Courses:** [[02 - Courses/6.1210 - Introduction to Algorithms]]
+**Courses:** [[02 - Courses/6.1010 - Fundamentals of Programming]]
 
 ## Focus
-Asymptotic notation, correctness, and loop invariants.
+Testing, debugging, exceptions, and defensive programming.
 
 ## Weekly outcomes
 - [ ] Complete assigned lectures and readings.
-- [ ] Solve algorithmic problems independently.
-- [ ] Prove correctness and analyze time/space complexity.
-- [ ] Implement representative algorithms and test edge cases.
+- [ ] Solve exercises independently before consulting solutions.
+- [ ] Write correctness proofs or technical explanations from memory.
+- [ ] Implement and test the week's algorithms or programming techniques.
 - [ ] Update course notes and mistake log.
 - [ ] Complete retrieval practice and weekly review.
 
@@ -26,21 +26,21 @@ Asymptotic notation, correctness, and loop invariants.
 | Day | Focus | Hours | Notes |
 |---|---|---:|---|
 | Monday | Lecture and reading | 0 | |
-| Tuesday | Algorithm problems | 0 | |
+| Tuesday | Problem solving | 0 | |
 | Wednesday | Lecture and examples | 0 | |
-| Thursday | Proofs and analysis | 0 | |
-| Friday | Implementation | 0 | |
+| Thursday | Problem set / proofs | 0 | |
+| Friday | Implementation / testing | 0 | |
 | Saturday | Assessment and review | 0 | |
 | **Total** | | **0 / 25** | |
 
 ## Deliverables
-- [ ] Problem-set submission
-- [ ] Correctness proof and complexity analysis
-- [ ] Implementation and tests
+- [ ] Weekly problem-set work
+- [ ] Proof / implementation / tests
+- [ ] Notes and mistake log updated
 
 ## Weekly review
 - What can I now do without notes?
-- Which proof or algorithm remains difficult?
+- Which concept or implementation remains difficult?
 - What mistake repeated?
 - Should I advance, remediate, or extend?
 - Actual hours:
