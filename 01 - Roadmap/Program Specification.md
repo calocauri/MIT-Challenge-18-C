@@ -64,7 +64,7 @@ Suggested weekly distribution:
 - 4 hours programming, writing, or project work.
 - 3 hours retrieval practice, assessment, and review.
 
-This is still a demanding program. Extend it if work, health, or difficult subjects require it; do not protect the end date at the expense of depth.
+The 6.1910 prerequisite bridge (Physics II plus C/assembly preparation) is scheduled alongside Weeks 77–78 of 6.1020. If Physics II is entirely new, extend the program by 4–8 weeks. This is still a demanding program. Extend it if work, health, or difficult subjects require it; do not protect the end date at the expense of depth.
 
 ## 104-week sequence
 
