@@ -1,48 +1,48 @@
 ---
 type: weekly-plan
 week: 48
-theme: "Final defense and retrospective"
-courses: "All courses"
+theme: "Algorithm design portfolio, timed assessment, and review."
+courses: "6.1210"
 status: planned
-hours_target: 42
+hours_target: 25
 ---
 
-# Week 48 — Final defense and retrospective
+# Week 48 — Introduction to Algorithms
 
-**Courses:** All courses
+**Courses:** [[02 - Courses/6.1210 - Introduction to Algorithms]]
 
 ## Focus
-Oral defense, portfolio audit, next learning plan
+Algorithm design portfolio, timed assessment, and review.
 
 ## Weekly outcomes
-- [ ] Complete assigned lectures/readings.
-- [ ] Complete the week's problem-set work.
-- [ ] Write at least one explanation or proof from memory.
-- [ ] Complete a retrieval-practice session.
+- [ ] Complete assigned lectures and readings.
+- [ ] Solve algorithmic problems independently.
+- [ ] Prove correctness and analyze time/space complexity.
+- [ ] Implement representative algorithms and test edge cases.
 - [ ] Update course notes and mistake log.
-- [ ] Complete weekly review.
+- [ ] Complete retrieval practice and weekly review.
 
 ## Study log
-
 | Day | Focus | Hours | Notes |
 |---|---|---:|---|
-| Monday | Mathematics | 0 | |
-| Tuesday | Programming | 0 | |
-| Wednesday | Mathematics | 0 | |
-| Thursday | Computer science | 0 | |
-| Friday | Integration | 0 | |
-| Saturday | Assessment/project | 0 | |
-| **Total** | | **0** | |
+| Monday | Lecture and reading | 0 | |
+| Tuesday | Algorithm problems | 0 | |
+| Wednesday | Lecture and examples | 0 | |
+| Thursday | Proofs and analysis | 0 | |
+| Friday | Implementation | 0 | |
+| Saturday | Assessment and review | 0 | |
+| **Total** | | **0 / 25** | |
 
 ## Deliverables
 - [ ] Problem-set submission
-- [ ] Notes updated
-- [ ] Assessment or project milestone
+- [ ] Correctness proof and complexity analysis
+- [ ] Implementation and tests
 
 ## Weekly review
-- What did I learn?
-- What remains unclear?
-- What will I review next week?
+- What can I now do without notes?
+- Which proof or algorithm remains difficult?
+- What mistake repeated?
+- Should I advance, remediate, or extend?
 - Actual hours:
 - Assessment score:
-- Decision: advance / remediate / defer
+- Decision:
