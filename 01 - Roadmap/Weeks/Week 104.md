@@ -1,24 +1,24 @@
 ---
 type: weekly-plan
 week: 104
-theme: "Subgroups, cyclic groups, and permutation groups."
-courses: "18.701"
+theme: "Laplace and Poisson equations; boundary-value problems."
+courses: "18.300"
 status: planned
 hours_target: 25
 ---
 
-# Week 104 — Algebra I
+# Week 104 — Principles of Continuum Applied Mathematics
 
-**Courses:** [[02 - Courses/18.701 - Algebra I]]
+**Courses:** [[02 - Courses/18.300 - Principles of Continuum Applied Mathematics]]
 
 ## Focus
-Subgroups, cyclic groups, and permutation groups.
+Laplace and Poisson equations; boundary-value problems.
 
 ## Weekly outcomes
 - [ ] Complete assigned lectures and readings.
-- [ ] Solve the week's problems independently.
-- [ ] Write rigorous proofs or derivations from memory.
-- [ ] Complete the week's written or computational deliverable.
+- [ ] Derive and interpret the relevant continuum models.
+- [ ] Solve the week's PDE and mathematical modeling problems independently.
+- [ ] Explain assumptions, boundary conditions, and solution behavior.
 - [ ] Update course notes and mistake log.
 - [ ] Complete retrieval practice and weekly review.
 
@@ -27,20 +27,20 @@ Subgroups, cyclic groups, and permutation groups.
 |---|---|---:|---|
 | Monday | Lecture and reading | 0 | |
 | Tuesday | Problem solving | 0 | |
-| Wednesday | Lecture and examples | 0 | |
+| Wednesday | Derivations and examples | 0 | |
 | Thursday | Problem set / proofs | 0 | |
-| Friday | Writing / implementation | 0 | |
+| Friday | Modeling / computation | 0 | |
 | Saturday | Assessment and review | 0 | |
 | **Total** | | **0 / 25** | |
 
 ## Deliverables
 - [ ] Weekly problem-set work
-- [ ] Proof / implementation / written milestone
+- [ ] PDE derivation or modeling milestone
 - [ ] Notes and mistake log updated
 
 ## Weekly review
-- What can I now do without notes?
-- Which concept or proof remains difficult?
+- What can I now derive and explain without notes?
+- Which model or proof remains difficult?
 - What mistake repeated?
 - Should I advance, remediate, or extend?
 - Actual hours:
