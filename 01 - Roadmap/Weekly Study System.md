@@ -4,17 +4,26 @@ type: guide
 
 # Weekly Study System
 
-## Suggested six-day structure
+## Six-day structure — approximately 25 hours
 
-| Day | Primary focus | Suggested work |
-|---|---|---|
-| Monday | Mathematics | Lecture, notes, problem set |
-| Tuesday | Programming | Lecture, lab, implementation |
-| Wednesday | Mathematics | Proofs and problem solving |
-| Thursday | Computer science | Algorithms, systems, or theory |
-| Friday | Integration | Mixed exercises and retrieval practice |
-| Saturday | Assessment | Timed quiz, project, weekly review |
-| Sunday | Rest | No scheduled study |
+| Day | Focus | Suggested time |
+|---|---|---:|
+| Monday | Lecture and reading | 4 h |
+| Tuesday | Problem set / proofs | 4 h |
+| Wednesday | Lecture and worked examples | 4 h |
+| Thursday | Independent problem solving | 4 h |
+| Friday | Programming, writing, or seminar work | 4 h |
+| Saturday | Retrieval, assessment, and weekly review | 5 h |
+| Sunday | Rest | 0 h |
+
+## Weekly allocation
+
+- 8 hours: lectures and readings.
+- 10 hours: independent problem solving and proofs.
+- 4 hours: programming, mathematical writing, or project work.
+- 3 hours: retrieval practice, assessment, and review.
+
+The balance may change during a seminar or project week, but independent problem solving must remain the largest component.
 
 ## Daily session template
 
@@ -34,6 +43,15 @@ type: guide
 - Write the final solution cleanly.
 - Add a reflection: what was the key idea?
 
+## Course completion standard
+
+A course is complete only after:
+- Lectures/readings are covered.
+- Required problem sets have been attempted and reviewed.
+- Proofs or implementations are independently reproducible.
+- Midterm/final assessments are completed.
+- Mistake log and course retrospective are updated.
+
 ## Weekly review
 
 Use [[Templates/Weekly Review Template|Weekly Review Template]].
@@ -44,3 +62,4 @@ Questions:
 - What mistake repeated?
 - What needs spaced review?
 - Is the next week realistic?
+- Should I advance, remediate, or extend the schedule?
