@@ -5,6 +5,6 @@ status: superseded
 
 # Calendar archive
 
-The 48-week version has been superseded by the revised two-year plan.
+The original 48-week calendar is superseded by the prerequisite-complete 114-week plan.
 
-Open [[01 - Roadmap/104-Week Calendar]] for the active 104-week calendar.
+Open [[01 - Roadmap/114-Week Calendar|114-Week Calendar]].
