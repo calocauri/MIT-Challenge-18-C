@@ -1,25 +1,25 @@
 ---
 type: weekly-plan
 week: 88
-theme: "Interpolation, approximation, and least squares."
-courses: "18.330"
+theme: "Inductance and basic AC circuits; assembly instructions, registers, and addressing modes."
+courses: "Physics II + 6.1904"
 status: planned
 hours_target: 25
 ---
 
-# Week 88 — Introduction to Numerical Analysis
+# Week 88 — Physics II and C/assembly prerequisite bridge
 
-**Courses:** [[02 - Courses/90]]
+**Courses / bridge:** [[01 - Roadmap/6.1910 Prerequisite Bridge]]
 
 ## Focus
-Interpolation, approximation, and least squares.
+Inductance and basic AC circuits; assembly instructions, registers, and addressing modes.
 
 ## Weekly outcomes
-- [ ] Complete assigned lectures and readings.
+- [ ] Complete assigned readings and lectures.
 - [ ] Solve the week's technical problems independently.
-- [ ] Explain the key derivation or architecture decision from memory.
-- [ ] Complete the lab or numerical implementation.
-- [ ] Update course notes and mistake log.
+- [ ] Complete the programming or physics exercises.
+- [ ] Explain the key derivation or architecture concept from memory.
+- [ ] Update notes and mistake log.
 - [ ] Complete retrieval practice and weekly review.
 
 ## Study log
@@ -29,14 +29,14 @@ Interpolation, approximation, and least squares.
 | Tuesday | Problem solving | 0 | |
 | Wednesday | Lecture and examples | 0 | |
 | Thursday | Problem set / proofs | 0 | |
-| Friday | Lab / implementation | 0 | |
+| Friday | Implementation / lab | 0 | |
 | Saturday | Assessment and review | 0 | |
 | **Total** | | **0 / 25** | |
 
 ## Deliverables
-- [ ] Weekly problem-set work
-- [ ] Lab / numerical experiment
+- [ ] Weekly problem-set or lab work
 - [ ] Notes and mistake log updated
+- [ ] Readiness milestone
 
 ## Weekly review
 - What can I now do without notes?
